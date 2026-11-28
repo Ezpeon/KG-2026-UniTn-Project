@@ -1,0 +1,1115 @@
+stop_id,stop_name,stop_lat,stop_lon,wheelchair_boarding
+U1,Baselga Del Bondone,46.078354,11.047183,2
+U2,Baselga Del Bondone,46.078528,11.047586,1
+U3,Belvedere,46.044409,11.105369,
+U4,Lamar Ponte Avisio,46.134568,11.111001,1
+U5,Sp 85 Bivio Sopramonte,46.085069,11.069564,2
+U7,Maso Bolleri,46.102457,11.124144,2
+U8,Maso Bolleri,46.102269,11.123991,2
+U9,Borino,46.067127,11.165537,1
+U10,Cadine Strada Gardesana,46.088578,11.065061,1
+U11,Cadine Strada Gardesana,46.088767,11.064526,1
+U12,Canova Paludi,46.099273,11.109269,1
+U13,"Gardolo ""Materna Paludi""",46.103917,11.108166,2
+U15,Asiago S.Bartolameo,46.047706,11.137591,1
+U17,"Cognola ""Toresela""",46.078890,11.153522,2
+U18,"Cognola ""Toresela""",46.078916,11.154062,2
+U19,Cognola Bivio Civezzano,46.080507,11.158307,2
+U20,Cognola Bivio Civezzano,46.080506,11.158409,2
+U21,"Cognola ""Centro Civico""",46.076440,11.141608,1
+U22,Cognola Grezoni,46.075937,11.146884,2
+U23,Cognola Grezoni,46.075967,11.146580,2
+U24,San Vito,46.075378,11.139504,1
+U25,Cognola S.Vito,46.075681,11.140770,2
+U26,Cognola S.Vito,46.075653,11.141776,2
+U27,San Vito,46.075399,11.138890,1
+U28,"Cognola ""Scuole""",46.075713,11.144004,2
+U29,"Cognola ""Scuole""",46.075819,11.144105,2
+U30,"Cognola Alla Veduta ""Roza""",46.077643,11.151166,1
+U31,"Cognola Alla Veduta ""Roza""",46.078022,11.151578,2
+U32,"Brescia ""Villa Salvotti""",46.076115,11.101057,2
+U37,Degli Alpini Oberziner,46.079109,11.118075,2
+U38,Cortesano,46.124661,11.133726,
+U39,Vigo Meano Alle Gorghe,46.129695,11.134602,1
+U40,Vigo Meano Alle Gorghe,46.129572,11.134665,2
+U43,Forte Bus De Vela,46.085345,11.069798,
+U46,"Gabbiolo ""Campo Sportivo""",46.055301,11.148990,1
+U47,"Gabbiolo ""Campo Sportivo""",46.055279,11.148843,1
+U48,Sp 76 Carpenedi,46.117667,11.110047,2
+U49,Sp 76 Carpenedi,46.117278,11.108621,2
+U50,Gardolo S.Anna,46.111157,11.109534,1
+U51,Gardolo S.Anna,46.111087,11.109494,1
+U52,Gardolo P.Le Neufahrn Sud,46.106607,11.111622,1
+U53,Gardolo P.Le Neufahrn Nord,46.106673,11.111580,1
+U54,Gardolo Piazza,46.108364,11.111681,1
+U55,Gardolo Piazza,46.108465,11.111514,2
+U56,Canova Aichner,46.101923,11.103255,2
+U57,Canova Via Della Canova,46.100323,11.106659,1
+U58,Gardolo Don Milani 8 Marzo,46.103947,11.117561,2
+U59,"Gardolo D.Milani ""Piscina""",46.106710,11.114353,2
+U60,"Gardolo D.Milani ""Piscina""",46.106764,11.114361,2
+U61,Gardolo Don Milani 8 Marzo,46.104154,11.117338,2
+U62,Gardolo S.Anna Carpenedi,46.113334,11.107735,1
+U63,Gardolo S.Anna Carpenedi,46.113375,11.107612,1
+U64,Gardolo Svincolo Ss.12,46.106196,11.109014,1
+U65,Gazzadina Strada Vecchia,46.130110,11.126402,2
+U66,Gazzadina Al Pontat,46.128896,11.128728,2
+U67,Gazzadina Al Pontat,46.128751,11.129085,2
+U68,Gazzadina Strada Vecchia,46.130171,11.126098,2
+U69,Grotta Piazza,46.045775,11.151173,2
+U70,Grotta Bindesi,46.043306,11.151756,2
+U71,Grotta Bindesi,46.043679,11.151494,2
+U72,"Ss 12 ""Zona Ind.Le Ftm""",46.119198,11.106145,1
+U73,"Lamar ""Ftm""",46.125847,11.107861,1
+U74,"Lamar ""Ftm""",46.125967,11.107596,1
+U75,"Lamar ""Sottostazione Enel""",46.129144,11.109752,1
+U76,Largo Sauro,46.074753,11.125004,
+U77,Lavis Nazionale,46.138580,11.109069,2
+U78,Lavis Piazza Caduti,46.138061,11.115898,2
+U79,"Lavis ""Municipio""",46.139289,11.112161,2
+U80,Lavis Rosmini Segantini,46.142225,11.108496,1
+U85,Centochiavi Dalla Fior,46.094565,11.120643,1
+U87,"Melta ""Case Itea""",46.102356,11.118127,1
+U88,Parco di Melta,46.097301,11.119758,
+U89,Melta Centro,46.099084,11.119185,2
+U90,Melta Centro,46.100097,11.118761,1
+U91,Parco di Melta,46.097222,11.119861,
+U92,"Bettini ""Madonna Bianca""",46.042380,11.132874,2
+U93,"Stella ""S.Gaetano""",46.036419,11.130430,2
+U94,"Ss 12 ""Casteller""",46.025382,11.132726,2
+U95,"Ss 12 ""Casteller""",46.025655,11.132788,2
+U96,"Madonna Bianca ""S.Gaetano""",46.037978,11.130660,1
+U97,Stella Marighetto,46.034240,11.131449,1
+U98,"Madonna Bianca ""Man""",46.040233,11.130440,2
+U99,"Ss 12 ""Le Caverne""",46.031037,11.132709,2
+U100,"Ss 12 ""Le Caverne""",46.030059,11.132908,1
+U101,Martignano Formigheta,46.089145,11.133132,1
+U102,Martignano Formigheta,46.088977,11.133177,1
+U103,"Martignano ""Chiesa""",46.088719,11.130593,2
+U104,"Sp 131 ""Maso Pradiscola""",46.083248,11.135662,2
+U105,"Sp 131 ""Maso Pradiscola""",46.083257,11.135788,1
+U106,Martignano P.Zza Menghin,46.090133,11.131586,2
+U107,Martignano P.Zza Menghin,46.090206,11.131471,2
+U108,Martignano Piazza Canopi,46.089258,11.130976,1
+U109,"Sp 131 ""Res. Silvana""",46.097640,11.126986,2
+U110,"Sp 131 ""Res. Silvana""",46.097687,11.126830,2
+U111,Martignano Ai Bolleri,46.094528,11.130103,2
+U112,Martignano Ai Bolleri,46.094843,11.129425,2
+U113,"Sopramonte ""Maso Banal""",46.069001,11.063551,2
+U115,Sp 131 Al Maso Specchio,46.104490,11.123519,2
+U116,Sp 131 Al Maso Specchio,46.104411,11.123396,2
+U117,"Ravina ""Maso Stella""",46.032327,11.112713,2
+U118,"Ravina ""Maso Stella""",46.032559,11.112917,2
+U119,Mattarello Piazza Perini,46.006910,11.128386,2
+U120,Mattarello Via Nazionale,46.012398,11.130600,1
+U121,Mattarello Via Nazionale,46.011656,11.130383,2
+U122,Mattarello Pomeranos,46.013587,11.131547,1
+U123,"Mattarello ""Ronchi""",46.017229,11.132453,2
+U124,"Mattarello ""Ronchi""",46.017316,11.132591,2
+U125,Mattarello S.Leonardo,46.006539,11.127593,2
+U127,Mattarello Catoni,46.009422,11.128968,1
+U128,Mattarello Rio Stolzano,46.002959,11.126782,2
+U129,Meano Bivio S.Lazzaro,46.128153,11.115200,2
+U130,Meano Bivio S.Lazzaro,46.127618,11.115305,2
+U131,"Sp 76 ""Piac""",46.126807,11.114628,1
+U133,"Sp 76 ""Maregioli""",46.130566,11.121651,2
+U134,"Sp 76 ""Maregioli""",46.130305,11.121329,1
+U135,"Meano ""Campo Sportivo""",46.128287,11.120321,1
+U136,"Meano ""Campo Sportivo""",46.128357,11.119865,1
+U137,"Meano ""Cimitero""",46.125734,11.118399,1
+U138,"Meano ""Cimitero""",46.125503,11.118357,1
+U139,"Sp 76 ""Via Rossa""",46.119793,11.111463,2
+U140,"Sp 76 ""Via Rossa""",46.119650,11.111323,2
+U141,Meano Piazza Dell'assunta,46.122693,11.116859,2
+U142,Meano Portoni,46.123508,11.116937,2
+U143,Sp 76 Dos di Lamar,46.124991,11.113511,2
+U144,Sp 76 Dos di Lamar,46.124688,11.112827,1
+U145,"Mesiano ""Fac. Ingegneria""",46.067111,11.139552,1
+U146,"Mesiano ""Fac. Ingegneria""",46.067201,11.139594,1
+U147,"Mesiano ""Stazione Fs""",46.064922,11.141795,1
+U148,"Mesiano ""Stazione Fs""",46.065054,11.141743,1
+U149,Povo Valoni,46.065426,11.146084,1
+U150,Povo Valoni,46.065751,11.146343,1
+U151,Montevaccino,46.108248,11.142670,
+U152,Montevaccino di Sotto,46.109413,11.140128,2
+U153,Montevaccino di Sotto,46.109498,11.140077,2
+U154,"Sp 131 ""Paganin""",46.106369,11.137467,2
+U155,"Sp 131 ""Paganin""",46.106393,11.137553,2
+U156,"M.Vaccino ""Maso Librar""",46.110410,11.138496,2
+U157,"M.Vaccino ""Maso Librar""",46.110514,11.138462,2
+U158,"Ss 45 ""Montevideo""",46.080315,11.098555,2
+U159,Villazzano Valnigra,46.052083,11.146588,1
+U160,Villazzano Valnigra,46.052091,11.146369,1
+U161,Oltrecastello,46.072734,11.161992,
+U162,F.Lli Fontana Gen. Cantore,46.076884,11.118989,1
+U163,"Piazza Dante ""Palazzo Pat""",46.072301,11.120437,1
+U165,Piazza di Fiera,46.065117,11.123289,
+U166,S.Francesco Porta Nuova,46.066890,11.126409,1
+U167,Piazza Vicenza,46.062096,11.132883,
+U168,Piazza Vicenza,46.062261,11.132819,
+U171,"Brescia ""Piedicastello""",46.070815,11.113433,1
+U172,"Brescia ""Piedicastello""",46.070531,11.111447,1
+U173,Tangenziale Ovest Pezcoller,46.047882,11.113460,2
+U174,Ponte Lodovico,46.069376,11.138945,
+U175,Ponte Lodovico,46.069514,11.140184,
+U176,"Venezia ""Port'aquila""",46.069863,11.128240,2
+U177,"Cervara ""Port'aquila""",46.070192,11.128072,2
+U178,"Cervara ""Port'aquila""",46.070054,11.127910,1
+U179,Spré Pinara,46.067490,11.161268,1
+U180,Spré Pinara,46.067189,11.160763,1
+U181,"Povo ""Casa di Riposo""",46.065739,11.159706,1
+U182,"Povo ""Casa di Riposo""",46.065543,11.159557,1
+U183,"Povo ""Centro Civico""",46.064110,11.151992,1
+U184,"Povo ""Centro Civico""",46.063870,11.151952,2
+U185,Povo S.Agata,46.066341,11.156734,1
+U186,Povo Piazza Manci,46.065879,11.154677,1
+U187,Povo Piazza Manci,46.065939,11.154528,2
+U188,"Povo ""Fac. Scienze""",46.063156,11.150091,1
+U189,"Povo ""Fac. Scienze""",46.063282,11.150174,1
+U190,"Povo ""Polo Sociale""",46.065460,11.158013,2
+U191,"Povo ""Polo Sociale""",46.065689,11.157889,1
+U192,Ravina Masere,46.039007,11.111595,2
+U193,Ravina Masere,46.039311,11.112405,1
+U194,"Ravina ""Case Itea""",46.037329,11.114055,1
+U195,"Ravina ""Case Itea""",46.037956,11.114081,2
+U196,Ravina Chiesa,46.037730,11.107763,2
+U197,Ravina Piazza,46.038007,11.108836,1
+U198,Ravina Per Belvedere,46.041470,11.106068,2
+U199,Ravina Per Belvedere,46.040947,11.106338,1
+U200,Ravina Del Ponte,46.041069,11.113113,
+U201,Ravina Del Ponte,46.041193,11.113139,2
+U202,"Piazza Dante ""Pal. Regione""",46.071751,11.121400,1
+U203,Romagnano Nord,46.020118,11.110866,2
+U204,Romagnano Nord,46.020034,11.110896,2
+U205,Romagnano Fontanelle,46.015241,11.107137,2
+U206,Romagnano Fontanelle,46.014549,11.106708,2
+U207,Romagnano 7 Fontane,46.014708,11.105053,2
+U208,Romagnano Piazza Condini,46.017727,11.105870,1
+U209,Romagnano Sud,46.013013,11.105542,2
+U210,Romagnano Sud,46.012130,11.104968,2
+U211,Romagnano Rimoni,46.016805,11.108328,1
+U212,Romagnano Rimoni,46.016465,11.108234,1
+U213,Roncafort,46.101226,11.101583,
+U214,"Ss 12 ""Zona Ind.Le Ftm""",46.120375,11.105848,1
+U215,Povo Salé,46.062025,11.151318,1
+U216,Povo Salé,46.062005,11.150887,2
+U217,"Verona ""S.Bartolameo""",46.050654,11.130531,1
+U218,"Verona ""S.Bartolameo""",46.051053,11.130406,1
+U219,San Donà,46.071570,11.138357,1
+U220,"San Donà ""Chiesa""",46.072151,11.138386,2
+U222,San Donà,46.070882,11.139489,2
+U223,Lamar Sponda Trentina,46.134482,11.111548,1
+U224,San Lazzaro Ponte Avisio,46.137891,11.118434,1
+U226,San Rocco Torricelle,46.038494,11.145576,2
+U227,San Rocco Piazza,46.036260,11.146204,1
+U228,Piazza Madonna Delle Laste,46.074105,11.135279,
+U229,Sopramonte Piazza Oveno,46.071342,11.059187,2
+U230,Sopramonte Bivio Baselga,46.075550,11.058451,2
+U231,Sopramonte Bivio Baselga,46.075587,11.058645,2
+U232,"Sopramonte ""Valle""",46.075888,11.055913,2
+U233,"Sopramonte ""Valle""",46.075948,11.055750,2
+U234,"Sopramonte ""Novai""",46.067712,11.061514,1
+U235,Sopramonte Piazza Oveno,46.071176,11.059527,2
+U236,"Sopramonte ""Bunaga""",46.069285,11.057070,1
+U237,"Sopramonte ""Bunaga""",46.069969,11.057969,1
+U238,Spini di Gardolo,46.121625,11.090102,
+U239,Spini Linz,46.118514,11.096121,2
+U240,Spini Linz,46.118533,11.096514,2
+U241,Spini Monaco,46.118740,11.092667,2
+U242,Spini Monaco,46.118457,11.092762,2
+U243,Spré S.Lucia,46.069410,11.161625,2
+U244,Spré S.Lucia,46.069213,11.161184,2
+U245,"Sp 85 ""Soraval""",46.083412,11.064273,1
+U246,"Sp 85 ""Soraval""",46.083174,11.064109,2
+U247,"Piazza Dante ""Stazione Fs""",46.071756,11.119511,1
+U248,Tavernaro Centro,46.081409,11.154945,2
+U249,Tavernaro Centro,46.081506,11.155013,1
+U250,"Tavernaro ""Salet""",46.081825,11.157904,1
+U251,"Tavernaro ""Salet""",46.081977,11.158399,1
+U252,"Tavernaro ""Villa Clementi""",46.080892,11.157486,2
+U253,"Tavernaro ""Villa Clementi""",46.081286,11.156045,2
+U255,Vela Alla Scala,46.078838,11.103643,1
+U256,Vela Alla Scala,46.079042,11.103420,1
+U257,Gardolo 4 Nov. Canova,46.098824,11.112888,1
+U258,"Gardolo 4 Nov. ""Piscina""",46.104302,11.112908,1
+U259,Gardolo 4 Nov. Soprasasso,46.106596,11.112223,2
+U260,Adamello Gorizia,46.059886,11.132267,2
+U261,"Gardolo ""Stazione Ftm""",46.107233,11.103845,2
+U262,"M. Rossi ""Stella D.Mattino""",46.107391,11.101207,1
+U263,"M. Rossi ""Stella D.Mattino""",46.107354,11.100457,1
+U265,Al Desert Muredei,46.050958,11.117076,1
+U269,"Apuleio ""Case Degasperi""",46.073543,11.115546,1
+U270,"Apuleio ""Ponte S.Giorgio""",46.076349,11.114967,2
+U271,"Asiago ""Cernidor""",46.050295,11.137240,2
+U272,"Asiago ""Bellevue""",46.053211,11.136383,2
+U273,"Asiago ""Bellevue""",46.053087,11.136438,2
+U274,"Asiago ""Cernidor""",46.049614,11.137304,2
+U275,Castello Buonconsiglio,46.070388,11.126826,
+U276,"Sanzio ""Castello""",46.071903,11.126008,1
+U277,"Barbacovi ""Itg Pozzo""",46.064413,11.129850,1
+U278,Ss 47 Muralta,46.077053,11.131799,2
+U279,Martignano Capitel,46.082249,11.127221,2
+U280,Martignano Capitel,46.081680,11.126846,1
+U281,"Bettini ""Nido Mad. Bianca""",46.040445,11.135356,1
+U282,"Bettini ""Nido Mad. Bianca""",46.040111,11.135449,1
+U283,Bezzi Filzi,46.058483,11.119231,1
+U284,"Bolghera ""S.Antonio""",46.058168,11.131200,1
+U285,"Lamar ""Sottostazione Enel""",46.131117,11.110231,1
+U286,"Ss 12 ""Pioppeto""",46.108373,11.108551,1
+U287,Ss 12 Bivio Meano,46.115871,11.106240,1
+U288,Ss 12 Canova,46.098968,11.111801,1
+U289,"Ss 12 ""Paludi""",46.102642,11.110517,1
+U290,Ss 12 Canova,46.100402,11.111543,1
+U291,"Brennero ""Bren Center""",46.091515,11.115307,1
+U292,"Brennero ""Bren Center""",46.091499,11.115601,1
+U293,Brennero Marconi,46.083230,11.120204,1
+U294,Brennero Malvasia,46.077968,11.123274,1
+U295,Brennero Marconi,46.083704,11.119817,1
+U296,"Brennero ""Magnete""",46.089309,11.116571,1
+U297,"Brennero ""Ex Scalo Filzi""",46.080071,11.122109,1
+U298,"Brennero ""Ex Scalo Filzi""",46.078474,11.122797,1
+U300,"Brennero ""Tridente""",46.086480,11.118430,1
+U301,"Brigata Acqui ""Ite Tambosi""",46.065447,11.128453,1
+U303,Roncafort Bettine,46.097554,11.102563,2
+U304,Caneppele Goio,46.094442,11.105189,2
+U305,Caneppele Goio,46.094446,11.105080,2
+U306,Cervara Cereria,46.074217,11.128394,2
+U307,Cervara Cereria,46.074148,11.128427,2
+U308,Martignano Cesarini,46.086329,11.129247,2
+U309,Martignano Cesarini,46.087089,11.129618,2
+U310,Conci De Riccabona,46.039514,11.140832,2
+U311,Conci De Riccabona,46.039362,11.140403,1
+U312,Conci Ferrovia,46.039317,11.137726,2
+U313,Conci Ferrovia,46.039824,11.137235,2
+U314,Degasperi Anna Frank,46.050201,11.124067,1
+U315,Degasperi Anna Frank,46.051157,11.122932,1
+U316,"Degasperi ""Palazzo Stella""",46.043100,11.129397,1
+U317,"Degasperi ""Palazzo Stella""",46.042900,11.129774,1
+U318,"Degasperi ""Big Center""",46.044844,11.128022,1
+U319,"Degasperi ""Big Center""",46.045018,11.128138,2
+U320,Degasperi La Clarina,46.048007,11.126793,1
+U321,Degasperi La Clarina,46.048670,11.126205,1
+U322,"Dei Mille ""Villa Igea""",46.062502,11.127822,1
+U323,"Dei Mille ""Villa Igea""",46.062524,11.127957,1
+U324,"Villazzano ""Villa De Mersi""",46.048201,11.143371,1
+U325,Martignano Costiole,46.092338,11.132591,1
+U326,Martignano Costiole,46.092456,11.132500,2
+U327,Martignano Castori,46.083464,11.127864,2
+U328,Martignano Castori,46.083438,11.127722,1
+U329,Dos Trento Mariano,46.074583,11.113420,1
+U330,Dos Trento Apuleio,46.073035,11.114821,1
+U331,Ponte S.Giorgio,46.077012,11.114109,
+U333,F.Lli Fontana Gen. Cantore,46.077014,11.118701,1
+U334,F.Lli Fontana Oberziner,46.077447,11.116780,1
+U335,Fermi La Clarina,46.048694,11.129102,1
+U338,"Fogazzaro ""Piscina""",46.056256,11.130446,1
+U339,"Fogazzaro ""Piscina""",46.055999,11.129676,1
+U340,Ss 349 Pozzata,46.039510,11.144092,2
+U342,"Gandhi ""Parco Anna Frank""",46.051768,11.124369,1
+U344,"Gerola ""Ospedale S.Chiara""",46.058333,11.133082,1
+U345,Ghiaie Monte Baldo,46.056236,11.116120,2
+U346,"Ghiaie ""Giardinerie""",46.053170,11.116794,1
+U347,"Giovanelli ""Osp. S.Camillo""",46.065500,11.131873,1
+U348,Giusti Pascoli,46.060282,11.118954,1
+U349,"Giusti ""Arcivescovile""",46.061521,11.119038,1
+U351,"Gocciadoro ""Poliambulatori""",46.055632,11.132219,1
+U352,Gorizia Adamello,46.059878,11.131346,1
+U353,"Gramsci ""Materna La Clarina""",46.053331,11.125535,1
+U354,Gramsci Einaudi,46.052639,11.128171,2
+U355,Grazioli Brigata Acqui,46.067114,11.128745,1
+U356,Guardini Gilli,46.091908,11.119067,1
+U357,Guardini Gilli,46.091364,11.119265,2
+U358,"Lunelli ""Aci""",46.092684,11.119846,1
+U360,"Maccani ""Rotatoria""",46.082769,11.114889,1
+U361,Maccani Commercio,46.091766,11.107490,1
+U363,Maccani Campotrentino,46.085714,11.112535,1
+U364,Maccani Campotrentino,46.085455,11.112658,2
+U365,Maccani Abondi,46.080884,11.116571,1
+U366,Maccani Abondi,46.080857,11.116496,1
+U368,"Maccani ""Polizia Locale""",46.089845,11.109059,1
+U369,"Maccani ""Polizia Locale""",46.090707,11.108230,1
+U370,"Maccani ""Rotatoria""",46.082986,11.114802,1
+U371,"Maccani ""Ex Sloi""",46.087967,11.110639,1
+U372,"Maccani ""Ex Sloi""",46.087889,11.110606,1
+U374,Marconi Solteri,46.084415,11.121228,2
+U375,Marconi Solteri,46.084529,11.121727,1
+U376,Villazzano Marzola,46.046735,11.148768,2
+U377,Villazzano Marzola,46.046644,11.148990,2
+U378,Villazzano Giordano,46.050762,11.148486,2
+U379,Villazzano Giordano,46.050756,11.148399,2
+U380,Mattioli Vittorio Veneto,46.058788,11.122615,1
+U382,Menguzzato Al Casteller,46.038132,11.134411,2
+U383,"Menguzzato ""Centro Civico""",46.040399,11.131724,1
+U384,"Menguzzato ""Centro Civico""",46.040190,11.132068,1
+U385,Menguzzato Al Casteller,46.038060,11.134171,1
+U386,Milano A Prato,46.060778,11.127597,1
+U387,Milano A Prato,46.060738,11.127737,1
+U388,Missioni Africane,46.076647,11.128205,
+U389,Quattro Strade,46.075498,11.128156,
+U390,Quattro Strade,46.076270,11.128154,
+U391,Missioni Africane,46.078522,11.127220,
+U392,Monte Baldo Ghiaie,46.057187,11.115167,2
+U393,Muredei Prati,46.056933,11.118149,2
+U395,Muredei Benevoli,46.053262,11.118539,2
+U397,Oberziner Alpini,46.078725,11.117620,1
+U400,Pasubio Adamello,46.060039,11.133347,1
+U401,F.Lli Perini 3 Novembre,46.060865,11.124266,1
+U402,"Piave ""Parco S.Chiara""",46.064131,11.127610,2
+U403,Romagnosi Vannetti,46.072966,11.122675,1
+U404,"Rosmini ""Cimitero"" / Muse",46.064014,11.119486,1
+U405,"Rosmini ""Cimitero"" / Muse",46.063777,11.119653,1
+U406,Rosmini S.Maria Maggiore,46.067878,11.118839,1
+U407,Rosmini S.Maria Maggiore,46.068034,11.118702,1
+U408,"3 Nov. ""Centro S.Chiara""",46.062192,11.123797,1
+U409,"3 Nov. ""Centro S.Chiara""",46.062244,11.123946,1
+U410,S.Francesco Porta Nuova,46.066987,11.126230,1
+U412,S.Pio X Matteotti,46.056448,11.119846,1
+U413,S.Pio X Largo Prati,46.056778,11.119278,1
+U414,S.Pio X Benevoli,46.053943,11.120571,1
+U415,S.Pio X Benevoli,46.053836,11.120696,1
+U416,Sanseverino S.Nicolò,46.052370,11.112007,1
+U417,Sanseverino S.Nicolò,46.050945,11.111681,1
+U420,Segantini Centa,46.075533,11.122391,1
+U421,Segantini Dogana,46.073716,11.121165,1
+U422,"Solteri ""Piazzina""",46.085501,11.122560,1
+U423,"Solteri ""Piazzina""",46.085496,11.122474,2
+U424,Solteri Largaiolli,46.089979,11.120936,1
+U425,Solteri Largaiolli,46.090042,11.120820,1
+U426,"Solteri ""Nido La Trottola""",46.087949,11.121282,1
+U427,"Solteri ""Nido La Trottola""",46.087572,11.121396,1
+U428,Gardolo Soprasasso,46.105625,11.107433,2
+U429,Gardolo Soprasasso,46.105498,11.107280,1
+U430,"Gardolo ""Cimitero""",46.106424,11.105638,1
+U431,Parco Del Dos Trent,46.073335,11.107385,
+U432,Parco Del Dos Trent,46.073141,11.107375,
+U433,Brescia Divisioni Alpine,46.071043,11.109667,2
+U434,Brescia Divisioni Alpine,46.070960,11.109664,2
+U435,Vela S.Giorgio,46.076290,11.104958,2
+U436,Vela S.Giorgio,46.076104,11.105151,1
+U437,"Dos Trento ""Centro Sportivo""",46.075623,11.107078,2
+U438,"Dos Trento ""Centro Sportivo""",46.075279,11.107483,2
+U439,"Sp 90 ""Maso Prudenza""",46.028929,11.111593,2
+U440,"Sp 90 ""Maso Prudenza""",46.029257,11.111746,2
+U441,Maso Rossi Aichner,46.105192,11.100545,1
+U443,Torre Verde Galasso,46.070654,11.122776,2
+U444,Travai Al Nuoto / Muse,46.064550,11.120922,1
+U446,"Vittorio Veneto ""S.Giuseppe""",46.057759,11.119314,1
+U447,Vittorio Veneto Lorenzoni,46.058637,11.123793,1
+U448,Largo Prati,46.057498,11.117145,
+U449,Largo Prati,46.057502,11.117642,
+U450,Venezia Cave,46.066640,11.131530,2
+U451,Venezia Cave,46.066443,11.132573,2
+U452,"Venezia ""Corallo""",46.068584,11.136364,1
+U453,"Venezia ""Corallo""",46.069215,11.136423,1
+U454,Vicenza Montello,46.061688,11.135919,1
+U455,Vicenza Montello,46.061756,11.135814,1
+U456,"Zambra ""Ist. D'arte Vittoria""",46.092327,11.116446,1
+U457,Verona Fogazzaro,46.056393,11.128495,1
+U458,Verona Fogazzaro,46.056480,11.128573,1
+U459,"Verona ""Palazzo Stella""",46.043087,11.131261,1
+U460,Verona Menguzzato,46.042627,11.131436,2
+U461,"Verona ""Questura""",46.047729,11.131077,1
+U462,Verona Einaudi,46.052957,11.129723,1
+U463,Verona Einaudi,46.052827,11.129887,1
+U464,"Verona ""Questura""",46.047963,11.131182,2
+U466,"3 Nov. ""Ponte Cavalleggeri""",46.059260,11.126666,1
+U467,Vigo Meano Rio Papa,46.133407,11.132546,2
+U468,Vigo Meano Rio Papa,46.133614,11.132410,2
+U469,Vigo Meano Piazza Stainer,46.131433,11.134609,1
+U470,Vigo Meano Piazza Stainer,46.131968,11.134013,1
+U471,Gazzadina Al Molar,46.130653,11.130774,2
+U472,Gazzadina Al Molar,46.130483,11.130637,2
+U473,Villazzano Villa Belfonte,46.043566,11.149677,1
+U474,Villazzano Villa Belfonte,46.043555,11.149783,1
+U475,"Villazzano ""Villa Tambosi""",46.043932,11.140651,1
+U476,"Villazzano ""Villa Tambosi""",46.043827,11.140139,1
+U477,Villamontagna P.Predaroi,46.086121,11.160453,1
+U478,"Villamontagna ""Michei""",46.084235,11.162880,2
+U479,"Villamontagna ""Michei""",46.084520,11.163106,2
+U481,"Villazzano ""Chiesa""",46.049358,11.143947,2
+U484,Villazzano Piazza Nicolini,46.048996,11.146020,1
+U485,Villazzano Piazza Nicolini,46.049107,11.146087,1
+U486,Villazzano Banala,46.047437,11.142286,1
+U488,"Conci ""Villazzano 3""",46.041035,11.140680,1
+U490,Zell Marnighe,46.080233,11.138364,1
+U491,Zell Marnighe,46.080041,11.138755,1
+U492,"Spini ""Officine""",46.118410,11.100034,2
+U493,"Spini ""Officine""",46.118234,11.100622,2
+U494,"Spini ""Zona Ind.Le Ftm""",46.118168,11.103939,2
+U495,"Spini ""Zona Ind.Le Ftm""",46.118038,11.103650,2
+U496,Spini Klagenfurt,46.117775,11.094238,1
+U497,Spini Klagenfurt,46.117756,11.094421,1
+U524,"3 Nov. ""Ponte Cavalleggeri""",46.059396,11.126384,1
+U527,"Meano ""Centro Civico""",46.126579,11.116760,1
+U1278,Corso Bettini Liceo,45.896301,11.043306,1
+U1279,Corso Bettini Liceo,45.895162,11.043361,1
+U1280,"Corso Bettini ""Mart""",45.892943,11.043667,1
+U1281,"Corso Bettini ""Mart""",45.893097,11.043771,2
+U1282,Corso Rosmini Via Savioli,45.890979,11.038463,1
+U1283,Corso Rosmini Monumento,45.890893,11.042737,1
+U1284,Corso Rosmini Posta,45.890968,11.040933,1
+U1285,Corso Rosmini Via Savioli,45.890912,11.038264,1
+U1286,Corso Verona Ospedale,45.882264,11.040343,1
+U1287,Lizzanella Corso Verona,45.875615,11.034204,2
+U1289,Corso Verona Ospedale,45.881038,11.039613,2
+U1290,Via Vicenza Via Cartiera,45.887177,11.050540,2
+U1291,Via Vicenza Via Cartiera,45.887171,11.050971,2
+U1292,Chiusole,45.925517,11.053040,2
+U1293,Chiusole,45.925428,11.053490,2
+U1295,Costa Capolinea,45.884164,11.072955,2
+U1296,Sp.2 Loc. Beccache',45.882022,11.071445,2
+U1297,Marco Via Pinera,45.847951,11.011766,2
+U1298,Marco Centro,45.843919,11.008619,2
+U1299,Marco Chiesa,45.841814,11.007836,1
+U1300,Marco Via Alla Ghiffa,45.840134,11.009486,2
+U1301,Marco,45.836870,11.011181,
+U1302,Marco Via Alla Ghiffa,45.840200,11.009550,2
+U1303,Marco Chiesa,45.841461,11.008369,2
+U1304,Marco Centro,45.843821,11.008624,1
+U1305,Marco Via Pinera,45.847456,11.011517,2
+U1307,Nogaredo Via Zuccate,45.912242,11.025615,2
+U1308,Nogaredo Via Zuccate,45.912297,11.025602,2
+U1309,"Nomi ""Casa di Riposo""",45.928012,11.076136,2
+U1310,Nomi Piazza Springa,45.928796,11.072447,2
+U1311,Piazzale Orsi Stazione Fs,45.890257,11.034246,1
+U1312,Stazione Fs,45.890549,11.033982,
+U1313,Piazzale S.Giorgio Est,45.895494,11.029596,
+U1314,Piazzale S.Giorgio Ovest,45.895553,11.028781,
+U1315,Piazzale S.Maria Ospedale,45.883528,11.040645,1
+U1316,Piazzale S.Maria Ospedale,45.883611,11.040940,1
+U1318,Piazza Manifattura,45.883841,11.021149,
+U1319,Piazza Manifattura,45.883941,11.021100,
+U1322,Piazza Podestà,45.886579,11.045563,
+U1324,Piazzo,45.921960,11.033338,1
+U1325,Piazzo,45.922086,11.033671,2
+U1326,Pomarolo Chiesa,45.926381,11.045389,2
+U1327,Pomarolo Chiesa,45.926411,11.045788,2
+U1328,Pomarolo Piazza Degasperi,45.926336,11.042267,2
+U1329,Pomarolo Piazza Degasperi,45.926273,11.042520,2
+U1331,S.Ilario Sav,45.908267,11.040545,2
+U1332,S.Ilario Via Monti,45.910928,11.041107,2
+U1333,S.Ilario Sav,45.907900,11.040546,2
+U1334,Sp.2 Loc. Beccache',45.882294,11.072418,2
+U1335,"Viale Dei Colli ""Distributore""",45.887410,11.059524,2
+U1337,"Viale Dei Colli ""Distributore""",45.887476,11.059522,2
+U1338,Sp.2 Fr. Campolongo,45.886965,11.063864,1
+U1339,Sp.2 Noriglio,45.884288,11.070321,2
+U1340,Sp.2 Noriglio,45.884322,11.070080,2
+U1341,Sp.2 Fr. Campolongo,45.886934,11.063942,1
+U1342,Noriglio Via Dei Cimbri,45.884634,11.069729,2
+U1343,Lizzana Cristo,45.866900,11.030821,2
+U1347,Lizzana Cristo,45.867194,11.030778,1
+U1348,Lizzana Scuole Medie,45.870122,11.031121,1
+U1349,Lizzana Scuole Medie,45.870153,11.031031,1
+U1350,Lizzanella Ss.12,45.875541,11.031728,2
+U1351,Lizzanella Ss.12,45.876134,11.032003,2
+U1357,Via Benacense Via Fiume,45.881902,11.038149,1
+U1358,Via Benacense Via Fiume,45.881987,11.038449,1
+U1359,Via Benacense Parco Ferrari,45.877968,11.033225,1
+U1360,Via Benacense Scuole Dante,45.879524,11.034866,1
+U1361,Via Benacense Scuole Dante,45.879687,11.035197,1
+U1362,Via Benacense Parco Ferrari,45.877967,11.033346,1
+U1363,Via Cavour Via Riva,45.887280,11.034509,1
+U1364,Via Cavour,45.887193,11.038491,
+U1365,Via Cavour Via Riva,45.887260,11.034203,1
+U1366,Via Cavour,45.887107,11.038239,
+U1367,Via Cesari Stazione Fs,45.890330,11.035640,2
+U1369,Via Dante Borgo S.Caterina,45.889667,11.040463,2
+U1370,Via Dante Mon. All'alpino,45.886799,11.040419,2
+U1371,Via Dante Mon. All'alpino,45.886264,11.040284,2
+U1372,Viale Dei Colli Sc. Alberghiera,45.891061,11.047352,2
+U1373,Viale Dei Colli Sc. Alberghiera,45.890999,11.047589,2
+U1374,Viale Dei Colli S.Biagio,45.890117,11.050075,2
+U1375,Viale Dei Colli S.Biagio,45.890249,11.050137,2
+U1376,Via Driopozzo Bivio Solatrix,45.899636,11.044399,2
+U1380,Via Giovannini,45.906976,11.043227,
+U1381,Via Magazol Via Cimarosa,45.899840,11.039956,2
+U1383,"Via Manzoni ""Dolomiti En.""",45.893302,11.036155,2
+U1384,"Via Manzoni ""Dolomiti En.""",45.893257,11.036473,2
+U1385,Via Balista,45.894807,11.032744,
+U1386,Via Balista,45.895135,11.032558,
+U1388,Via Manzoni Via Paoli,45.892158,11.039400,1
+U1389,Via Paoli Piazza 25 Aprile,45.893125,11.040071,1
+U1391,Via Paoli,45.891405,11.040044,
+U1392,Via Pasubio Via Unione,45.887436,11.024869,1
+U1393,Via Pasubio Viale Vittoria,45.887203,11.030676,1
+U1394,Via Pasubio Viale Vittoria,45.887291,11.030752,2
+U1395,Via Pasubio Via Unione,45.887527,11.024528,2
+U1397,Via A Prato,45.893472,11.030710,
+U1398,Via Puccini Via Perosi,45.903744,11.044980,1
+U1399,Via Puccini Via Donizetti,45.901260,11.046191,2
+U1400,Via Pellico Brione,45.904405,11.042574,2
+U1401,Via Saibanti,45.888197,11.036753,
+U1402,Via Saibanti,45.887981,11.036659,
+U1404,Piazzale Orsi Ist. Veronesi,45.891409,11.034520,1
+U1405,Via Tiella,45.907639,11.043746,
+U1408,Via Unione Scuole Degasperi,45.885193,11.023238,2
+U1409,Via Unione Scuole Degasperi,45.885611,11.023154,2
+U1410,"Via Zeni ""Meccatronica""",45.890456,11.032678,2
+U1411,"Via Zeni ""Meccatronica""",45.890970,11.032620,1
+U1412,Viale Trento Via Magazol,45.899565,11.042103,1
+U1413,Viale Trento Via Magazol,45.899753,11.042170,1
+U1414,Viale Trento Via Brione,45.901664,11.041509,1
+U1415,Viale Trento Via Brione,45.901469,11.041672,1
+U1416,Viale Trento Via Salvetti,45.906562,11.040032,2
+U1417,Viale Trento Via Salvetti,45.906461,11.040139,2
+U1418,Viale Vittoria Via Zotti,45.885360,11.025501,2
+U1419,Viale Vittoria Fucine,45.886322,11.028863,1
+U1420,Viale Vittoria Via Zotti,45.885258,11.025452,1
+U1421,Viale Vittoria Fucine,45.886323,11.029127,1
+U1422,"Ss.12 ""Rovercenter""",45.864467,11.029238,2
+U1426,Villa Lagarina Via Solari,45.917095,11.028849,1
+U1427,Villa Lagarina Via Solari,45.916967,11.028762,2
+U1431,Via Craffonara,45.886610,11.034168,
+U1433,Via Parteli,45.896415,11.037051,
+U1434,Via Pasqui,45.899131,11.037382,
+U1437,"Viale Caproni ""Sony""",45.865416,11.010790,2
+U1440,Viale Dell'industria,45.871673,11.020696,
+U1442,"Viale Del Lavoro ""Aticarta""",45.866651,11.023470,2
+U1443,"Viale Del Lavoro ""Rovercenter""",45.863651,11.027037,2
+U1444,Via S.Maria,45.884706,11.043090,
+U1446,Via Zotti Via Cevedale,45.885735,11.025638,1
+U1447,Via Zotti,45.886244,11.020845,
+U1504,"Via Fornaci ""Texbond""",45.859884,11.005372,2
+U1685,Via Macello,45.894294,11.032821,
+U2120,"Zambra ""Top Center""",46.091131,11.117806,1
+U2189,"Piazza Dante ""Dogana""",46.072531,11.119934,1
+U2213,Bivio Per Senter,45.881227,11.077484,
+U2214,Bivio Per Senter,45.881368,11.077601,
+U2215,Brancolino,45.902202,11.020328,2
+U2216,Brancolino,45.902262,11.020302,2
+U2217,Brancolino Sp.90,45.900676,11.020450,1
+U2218,Brancolino Sp.90,45.900782,11.020738,1
+U2219,Casa Del Falegname,45.885863,11.076374,
+U2220,Casa Del Falegname,45.885592,11.076418,
+U2221,Casa Nel Bosco,45.882463,11.076427,
+U2222,Casa Nel Bosco,45.882368,11.076445,
+U2223,Castellano Centro,45.923336,11.007800,2
+U2224,Cisterna,45.883095,11.086366,2
+U2225,Cisterna,45.883210,11.086375,2
+U2226,Cornale',45.881595,11.010857,2
+U2227,Cornale',45.881500,11.010617,2
+U2229,Folaso,45.887106,11.001157,2
+U2230,Folaso,45.887198,11.001276,2
+U2231,Isera Via Rosina,45.887495,11.010432,2
+U2232,Isera Via Rosina,45.887748,11.010732,2
+U2233,Isera Cimitero,45.888649,11.011896,2
+U2234,Isera Cimitero,45.888525,11.011727,2
+U2237,Lenzima,45.878365,10.992341,
+U2238,Marano,45.895910,11.015560,2
+U2239,Marano,45.895781,11.015525,2
+U2240,Maso Mortal,45.882697,11.079603,2
+U2241,Maso Mortal,45.882929,11.079489,2
+U2242,Moietto,45.894924,11.085843,
+U2244,Molina,45.855310,10.986379,2
+U2245,Mori Bar Centrale,45.851635,10.978754,2
+U2248,Mori Piazzale Kennedy,45.851649,10.979132,1
+U2249,Mori Via Don Sturzo,45.853242,10.970128,1
+U2253,Noarna,45.911054,11.012437,2
+U2254,Noarna,45.910819,11.012392,2
+U2255,Nogaredo Municipio,45.912024,11.022972,2
+U2256,Nogaredo Municipio,45.911972,11.023030,2
+U2257,Nogaredo Vignai,45.910757,11.019974,2
+U2259,Nogaredo Scuole Elementari,45.909122,11.022514,2
+U2260,Nogaredo Scuole Elementari,45.909039,11.022329,2
+U2261,Villa Lagarina Via Marconi,45.915541,11.027716,2
+U2262,Villa Lagarina Via Marconi,45.914882,11.027749,2
+U2265,Noriglio Cassa Rurale,45.883624,11.069180,2
+U2266,Noriglio Mon. Ai Caduti,45.883660,11.070394,2
+U2267,Patone,45.902576,11.000318,
+U2268,Pedersano Capolinea,45.922601,11.020511,2
+U2271,Pedersano Centro,45.918031,11.019739,2
+U2272,Pedersano Centro,45.917944,11.019758,2
+U2273,Piazza Filzi Via Del Porto,45.884129,11.017931,1
+U2274,Ravazzone,45.859990,10.991196,2
+U2275,Mori Stazione Via Stazione,45.861992,11.000492,2
+U2276,Mori Stazione Via Stazione,45.861915,11.000478,2
+U2277,Reviano,45.891134,11.007297,2
+U2278,Reviano,45.891551,11.007123,2
+U2281,S.Ilario Iti,45.910898,11.041947,2
+U2282,S.Ilario Iti,45.909862,11.041587,2
+U2283,S.Ilario Via Stroperi,45.912522,11.043825,1
+U2284,S.Ilario Via Stroperi,45.912602,11.044046,1
+U2285,Sp.20 S.Sisinio,45.925111,11.021159,2
+U2288,Sp.20 S.Sisinio,45.925088,11.021076,2
+U2289,"Ss.240 ""Millennium Sud""",45.868636,11.014105,2
+U2291,"Ss.240 ""Millennium Sud""",45.868695,11.014031,2
+U2292,Ravazzone,45.858898,10.990652,2
+U2293,"Ss.240 ""Millennium Nord""",45.870196,11.016625,2
+U2294,"Ss.240 ""Millennium Nord""",45.870509,11.017269,2
+U2295,Saltaria,45.895289,11.067315,2
+U2296,Saltaria,45.895198,11.067390,2
+U2297,Sano,45.846311,10.951520,
+U2298,Sasso,45.904083,11.013562,2
+U2299,Sasso,45.903968,11.013639,2
+U2300,Senter,45.877521,11.089343,
+U2301,Tierno Via Cooperazione,45.846080,10.979238,1
+U2302,Tierno Via Battisti,45.848090,10.978170,2
+U2303,Tierno Via Terra Nera,45.848582,10.982899,1
+U2304,Toldi,45.897936,11.061771,
+U2310,Via Driopozzo Bivio Solatrix,45.898904,11.044437,2
+U2311,Via Fedrigotti Chiesa,45.884252,11.020443,2
+U2312,Noriglio Via Fontani,45.884407,11.068670,2
+U2318,Via Lagarina,45.910333,11.039896,
+U2319,Via Magazol Viale Trento,45.899030,11.041963,1
+U2321,Via Lagarina,45.910851,11.039750,
+U2322,Via Puccini Via Donizetti,45.901456,11.046258,1
+U2323,Via Puccini Via Perosi,45.904419,11.044624,1
+U2325,Noriglio Via Valteri,45.886164,11.065291,2
+U2329,Via Vicenza Via Asiago,45.885554,11.059487,2
+U2330,"Viale Caproni ""Chizzola""",45.868392,11.022253,2
+U2331,"Viale Del Lavoro ""Aticarta""",45.866120,11.024025,2
+U2332,Viale Dell'industria,45.871421,11.020859,
+U2333,Villa Lagarina Via Magrè,45.917725,11.033251,1
+U2334,Villa Lagarina Via Magrè,45.917561,11.033477,1
+U2335,Villa Lagarina V.Segantini,45.916364,11.034230,2
+U2336,Villa Lagarina V.Segantini,45.916278,11.034103,1
+U2337,Volano Ss.12,45.917745,11.063440,2
+U2338,Volano Ss.12,45.917925,11.063894,2
+U2339,Volano Via Roma,45.917094,11.069844,1
+U2340,Volano Des Tor,45.917458,11.057496,2
+U2341,Volano Via Europa,45.916520,11.057146,2
+U2342,Zaffoni,45.891310,11.065349,2
+U2343,Zaffoni,45.891331,11.065850,2
+U2354,Via All'adige,45.888316,11.019061,
+U2355,Pomarolo Via Rossaro,45.925699,11.047857,2
+U2356,Pomarolo Via Del Pionte,45.925151,11.048075,2
+U2359,Molini,45.913940,11.021209,2
+U2360,Lago di Cei Bellaria,45.957557,11.032300,2
+U2361,Lago di Cei,45.951116,11.023080,2
+U2362,Lago di Cei Albergo,45.948216,11.015907,2
+U2363,Sp.20 Maso Tiaf,45.936417,11.008581,2
+U2364,Sp.20 Bivio Per Bordala,45.930966,11.007169,2
+U2365,Castellano Centro,45.923288,11.007728,2
+U2367,Sp.20 Bivio Per Bordala,45.930970,11.007246,2
+U2368,Sp.20 Maso Tiaf,45.935860,11.008605,2
+U2369,Lago di Cei Capitello,45.947507,11.014990,2
+U2370,Lago di Cei,45.951215,11.023429,2
+U2372,Molini,45.914296,11.021311,2
+U2377,Sp 76 Bivio S.Lazzaro,46.129000,11.115532,2
+U2380,"Trener ""3 Torri Pat""",46.095078,11.116914,2
+U2383,"Guardini ""Centochiavi""",46.092602,11.118549,1
+U2384,"Zambra ""Top Center""",46.091021,11.117999,2
+U2385,"Zambra ""Ist. D'arte Vittoria""",46.092510,11.116229,2
+U2386,"Meano ""Centro Civico""",46.127450,11.116580,1
+U2389,Centochiavi Lunelli,46.092571,11.120604,1
+U2391,Via Rovigo,45.880506,11.038070,
+U2394,Piazza Guella,45.867289,11.031880,
+U2395,Largo S.Floriano,45.866427,11.032708,
+U2397,Via Cornacalda,45.866829,11.035088,
+U2398,Via Della Cisterna,45.867868,11.034807,
+U2404,Romagnano 7 Fontane,46.014251,11.104356,2
+U2405,Travai Piazza Fiera,46.064755,11.122318,1
+U2406,"Ghiaie ""Giardinerie""",46.052905,11.117040,1
+U2407,Ghiaie Monte Baldo,46.056390,11.116193,2
+U2408,Parcheggio Zuffo,46.074958,11.109709,
+U2409,Cavalcavia S.Lorenzo,46.070362,11.119089,
+U2410,Parcheggio Monte Baldo,46.057099,11.113649,
+U2412,Piazzale A22,46.077321,11.111076,
+U2418,"Ss 12 ""Pioppeto""",46.108607,11.108745,1
+U2419,Ss 12 S.Anna,46.112375,11.107453,1
+U2421,Via A Prato,45.893517,11.030780,
+U2422,"Roncafort ""Asilo""",46.100975,11.101782,1
+U2423,Maso Rossi Aichner,46.105349,11.100544,1
+U2424,"S.Lorenzo ""Funivia""",46.070164,11.116740,2
+U2426,"S.Lorenzo ""Funivia""",46.070285,11.117276,1
+U2430,Sanseverino Monte Baldo,46.057726,11.112549,2
+U2435,"Brescia ""Ca Dei Gai""",46.073480,11.105332,2
+U2437,Ravina Della Croce,46.040932,11.110995,1
+U2438,Ss 12 Talvera,46.103414,11.110516,1
+U2446,"Ghiaie ""Zona Ind.Le Ftm""",46.119112,11.105325,2
+U2447,Ghiaie Salisburgo,46.123098,11.103287,2
+U2448,"Ghiaie ""Sc. Materna""",46.124688,11.099827,2
+U2449,Spini Praga,46.123637,11.097414,2
+U2453,Palazzine Maso S.Antonio,46.115070,11.101847,2
+U2454,Crosare Officina,46.110073,11.105462,2
+U2455,Crosare Parcheggio,46.107957,11.105380,2
+U2457,Gardolo Castel di Gardolo,46.113949,11.110526,2
+U2458,Gardolo Castel di Gardolo,46.113874,11.111170,2
+U2470,Jedin Sanseverino,46.051205,11.114779,2
+U2471,Jedin Sanseverino,46.051314,11.114480,2
+U2472,"Lamar ""Via Rossa""",46.121478,11.106445,1
+U2474,Via Vallunga Bivio M. Pipel,45.895183,11.052100,2
+U2475,Maso Valduga,45.899728,11.054359,2
+U2476,Bosco Della Citta',45.901507,11.055439,
+U2477,Maso Valduga,45.899654,11.054251,2
+U2478,Via Vallunga Bivio M. Pipel,45.895148,11.051957,2
+U2481,Viale Dei Colli Via Vallunga,45.891102,11.049809,2
+U2482,Viale Dei Colli Via Vallunga,45.891319,11.049805,2
+U2483,"Sopramonte ""Campra""",46.078588,11.058123,1
+U2484,"Sopramonte ""Campra""",46.078747,11.058186,1
+U2485,"Brescia ""Ca Dei Gai""",46.073335,11.105624,2
+U2488,"Pranzelores ""Top Center""",46.089831,11.118603,1
+U2489,"Pranzelores ""Tridente""",46.086577,11.120130,1
+U2490,Povo Pantè,46.063986,11.150894,2
+U2491,Roncafort Caproni,46.100072,11.099813,1
+U2492,Roncafort Bettine,46.097604,11.102184,1
+U2494,Corso Verona Via Cainelli,45.877258,11.035978,2
+U2499,"Villazzano ""Chiesa""",46.049327,11.143840,1
+U2500,"Ss 45 ""Scala""",46.077263,11.099858,2
+U2501,"Sopramonte ""M.Petoci""",46.066982,11.059531,2
+U2502,Vigo Meano Don Perugini,46.132978,11.133928,2
+U2504,Mori Via Del Garda,45.851501,10.972743,2
+U2505,"Cognola ""Chiesa""",46.076338,11.141634,1
+U2506,Muralta Valsugana,46.076532,11.130338,2
+U2508,Toldi,45.897853,11.061812,
+U2509,Costa,45.884566,11.072775,
+U2510,Sp.2 Bivio Per Cisterna,45.881195,11.075461,2
+U2511,Isera P.Zza S.Vincenzo,45.885392,11.009090,2
+U2514,Ss.240 Ponte Sull'adige,45.863120,10.997363,2
+U2515,Ss.240 Ponte Sull'adige,45.863104,10.997583,2
+U2518,"Piave ""Parco S.Chiara""",46.063936,11.127641,
+U2520,Verdi Inama,46.066534,11.117868,1
+U2521,Gazzadina Le Case Nòve,46.134055,11.128326,1
+U2522,Gazzadina Del Porfido,46.130527,11.126294,1
+U2524,Cimirlo,46.067728,11.184770,
+U2525,Eremo,46.068285,11.178640,
+U2526,Celva,46.071795,11.176795,
+U2527,Via Eremo,46.067840,11.175508,
+U2528,Maso di Brenz,46.065735,11.172325,
+U2529,Borino Civ.69,46.066021,11.168748,2
+U2530,Borino,46.067029,11.165565,2
+U2532,Borino Civ.69,46.066016,11.168863,2
+U2533,Maso di Brenz,46.065461,11.172052,
+U2534,Via Eremo,46.067848,11.175603,
+U2535,Eremo,46.068223,11.178700,
+U2537,"Verona ""Big Center""",46.045701,11.130926,1
+U2538,"Verona ""Big Center""",46.045723,11.131083,1
+U2540,"Viale Caproni ""Luxottica""",45.864872,11.017777,2
+U2542,Via di Vittorio,45.863063,11.020880,
+U2549,"Povo ""Polo Sociale"" Cap.",46.065718,11.158010,1
+U2660,Patone Gera,45.897931,11.002032,2
+U2662,Patone Gera,45.898129,11.002109,2
+U2663,Gardolo 4 Nov. 2 Giugno,46.101135,11.112927,1
+U2664,Spini Loghét,46.120397,11.091212,1
+U2665,Spini Loghét,46.120478,11.091282,1
+U2670,Piazza Cappuccini,46.073035,11.128400,
+U2671,Avancini Laste,46.071437,11.130726,2
+U2672,Rsa Angeli Custodi,46.069698,11.130962,
+U2673,Giardini Collina,46.068199,11.129707,2
+U2676,Via Cittadella Via Mozart,45.901296,11.040141,1
+U2680,Gazzoletti Piazza Dante,46.071849,11.122012,1
+U2682,Povo Sommarive,46.065493,11.150401,2
+U2683,"Povo ""Polo Scientifico"" Est",46.067131,11.150510,2
+U2686,Isera P.Zza S.Vincenzo,45.885395,11.009226,2
+U2688,"Villazzano ""Stazione Fs""",46.044677,11.139674,1
+U2689,"Villazzano ""Stazione Fs""",46.044632,11.139478,1
+U2699,"Ss.12 ""Rovercenter""",45.864129,11.029039,2
+U2706,Via Pedroni,45.892054,11.032947,
+U2707,"Via Unione ""Residenza Eos""",45.893575,11.027471,2
+U2710,Via Unione Scuole Filzi,45.888851,11.024409,1
+U2713,Dos Trento Mariano,46.073642,11.114545,2
+U2746,Lenzima Via Della Vittoria,45.877341,10.991795,2
+U2747,Lenzima Via Della Vittoria,45.877393,10.991516,2
+U2755,Via Baratieri,45.894959,11.040345,
+U2757,Noriglio Mon. Ai Caduti,45.883883,11.070270,2
+U2758,Viale Vittoria Scuole Degasperi,45.884953,11.023994,1
+U2759,Via Delle Laste,46.072479,11.129844,
+U2760,Savignano,45.938052,11.055978,
+U2763,Gard.D.Mezzo Dos D.La Luna,46.115290,11.117253,2
+U2764,Gard.D.Mezzo Maso Garbini,46.114547,11.116633,2
+U2767,"Vigo Meano ""S.Pietro""",46.128254,11.134672,1
+U2768,Via Unione Scuole Filzi,45.888922,11.024484,2
+U2770,Via Comel,45.903978,11.042051,
+U2775,Via Zigherane,45.879419,11.023347,
+U2776,Via Zigherane,45.879872,11.022909,2
+U2777,Baldresca,45.880234,11.028386,
+U2780,Ss 45 S.Giorgio,46.078559,11.099223,2
+U2782,"Spini ""Pal. Giano""",46.121670,11.095136,1
+U2783,"Spini ""Pal. Giano""",46.121606,11.095087,1
+U2784,Spini Varsavia,46.125528,11.098368,2
+U2785,Spini Varsavia,46.125825,11.098119,2
+U2786,Spini Masadori,46.119932,11.096486,1
+U2787,Spini Masadori,46.120106,11.096254,1
+U2788,Spini Bregenz,46.117063,11.092401,2
+U2789,Spini Bregenz,46.117025,11.092475,2
+U2790,"Spini ""Casa Circondariale""",46.127053,11.096713,1
+U2791,"Interporto ""Interbrennero""",46.111248,11.090882,1
+U2792,"Interporto ""Interbrennero""",46.111195,11.090792,1
+U2793,"Innsbruck ""Trentino Trasporti""",46.101861,11.094798,1
+U2794,"Innsbruck ""Trentino Trasporti""",46.102289,11.094582,1
+U2795,"Interporto ""Logistica 2""",46.106315,11.092329,1
+U2796,"Interporto ""Logistica 2""",46.106112,11.092271,1
+U2797,"Interporto ""Fercam""",46.108338,11.091621,1
+U2798,"Interporto ""Fercam""",46.108429,11.091700,1
+U2799,Spini Praga,46.123565,11.097434,2
+U2800,Pedersano,45.922485,11.020169,
+U2801,"Vela ""Scuole S.Vigilio""",46.081347,11.102631,1
+U2802,"Villa Lagar. ""Bocciodromo""",45.920494,11.031916,2
+U2803,"Villa Lagar. ""Bocciodromo""",45.920164,11.031839,1
+U2804,"Villa Lagarina ""Al Ponte""",45.913403,11.036873,1
+U2805,"Villa Lagarina ""Al Ponte""",45.913209,11.037197,1
+U2806,"Ss.240 ""Alla Staffa""",45.872747,11.024718,2
+U2811,Fermi Volta,46.047137,11.127008,
+U2812,Castellano Don Zanolli,45.926204,11.006070,2
+U2814,Mattarello Gotarda,46.009948,11.128593,2
+U2815,Mattarello Fratte,46.005384,11.126518,2
+U2816,Via Zandonai,45.886686,11.020064,
+U2817,Roncafort Nord,46.103530,11.100099,1
+U2820,Povo Pantè,46.063940,11.150611,2
+U2822,Mori Via Filzi,45.854297,10.972201,2
+U2824,Mori Via Terra Nera,45.850042,10.980950,2
+U2825,Via All'adige,45.888292,11.018708,
+U2826,Mori Via Del Garda,45.851860,10.972114,2
+U2827,Via Monte Pipel,45.895169,11.057150,
+U2828,"Interporto ""Sait""",46.113255,11.090192,1
+U2829,"Interporto ""Sait""",46.113317,11.090281,1
+U2831,Via Balista Ist. Veronesi,45.896006,11.030938,2
+U2832,Viale Vittoria Scuole Degasperi,45.884890,11.024081,1
+U2833,"Povo ""Polo Scientifico"" Ovest",46.067072,11.150437,1
+U2835,Calliano Via Marcolini,45.931762,11.092358,2
+U2836,Calliano Via Marcolini,45.931768,11.092675,2
+U2837,Volano Via Delle Ancone,45.917852,11.076416,2
+U2838,Ss.12 Fornaci,45.919361,11.085082,2
+U2839,Volano Via Roma,45.917223,11.069948,1
+U2840,Nomi Cantina Sociale,45.928305,11.074605,2
+U2841,Nogaredo Via Verdi,45.911561,11.024449,2
+U2843,Sp.20 Bivio Noarna,45.915888,11.016724,2
+U2844,Sp.20 Bivio Noarna,45.915912,11.016946,2
+U2845,Via 13 Settembre,45.908319,11.041670,
+U2848,Campana Dei Caduti,45.874479,11.040900,
+U2849,Marco Parco Ex De Bellat,45.843739,11.007041,2
+U2850,Marco Parco Ex De Bellat,45.843620,11.007289,2
+U2851,Marco Via S.Romedio,45.845993,11.004454,2
+U2852,Marco Via S.Romedio,45.847454,11.003501,2
+U2853,Mori Stazione,45.860779,11.001749,2
+U2854,Mori Stazione,45.860866,11.001649,2
+U2855,Via Salvetti,45.905917,11.042877,
+U2856,Ss.12 Castel Pietra,45.921743,11.091347,2
+U2857,Ss.12 Castel Pietra,45.923644,11.092531,2
+U2858,Ss.12 Campagnole,45.928774,11.092995,2
+U2859,Ss.12 Campagnole,45.928900,11.093196,2
+U2861,Porte di Trambileno,45.883428,11.051695,2
+U2862,Porte di Trambileno,45.883552,11.051972,2
+U2863,Viale Schio,45.883663,11.043848,
+U2864,Viale Schio,45.883793,11.043948,
+U2865,Viale Zugna 13,45.884202,11.046711,2
+U2866,Viale Zugna 13,45.884292,11.046929,2
+U2867,Viale Zugna 48,45.884115,11.049105,2
+U2868,Viale Zugna 48,45.884311,11.049407,2
+U2869,Via Magazol Viale Trento,45.899211,11.041958,1
+U2870,"Ss.240 ""Alla Staffa""",45.872806,11.024445,2
+U2872,Rsa S.Bartolomeo,46.048622,11.134081,
+U2873,Casette,45.880731,11.017788,
+U2874,"Via Fornaci ""Texbond""",45.859154,11.005060,2
+U2875,"Via Fornaci ""Dana""",45.854580,11.004318,2
+U2876,"Via Fornaci ""Dana""",45.854392,11.004105,2
+U2878,Ossario Castel Dante,45.871812,11.035579,
+U2884,Via Bellini,45.899196,11.044612,
+U2886,Via Vicenza Via Asiago,45.885264,11.060081,2
+U2887,Genovesa,45.882824,11.062596,2
+U2888,Genovesa,45.882447,11.062558,2
+U2889,Noriglio Via Jacob,45.883830,11.067469,2
+U2890,Noriglio Via Jacob,45.883735,11.067717,2
+U2891,Noriglio Parco Alle Pozze,45.884320,11.065751,2
+U2892,Nogaredo Vignai,45.910248,11.019374,2
+U2895,Cisterna Capolinea,45.883067,11.087295,2
+U2896,Noriglio Scuole Elementari,45.881841,11.068764,2
+U2897,"Sp.23 ""Nero Cubo""",45.855485,11.002055,2
+U2898,Viale Schio S.Maria,45.884669,11.043457,2
+U2899,"Via Unione ""Residenza Eos""",45.893596,11.027583,2
+U2900,Monte Ghello,45.887321,11.066213,2
+U2901,Monte Ghello,45.886975,11.066337,2
+U2902,"Viale Caproni ""Chizzola""",45.868327,11.021973,2
+U2905,Castellano Don Zanolli,45.926214,11.005916,2
+U2906,Calliano Ss.12,45.934319,11.096026,2
+U2907,Calliano Ss.12,45.934261,11.095767,2
+U2908,Calliano Cimitero,45.936919,11.098758,2
+U2909,Besenello,45.941780,11.109958,2
+U2910,Besenello Nord,45.945755,11.106117,2
+U2911,Besenello Sud,45.937458,11.110910,2
+U2914,Noriglio Parco Alle Pozze,45.884269,11.065384,2
+U2915,Via Dell'artigiano,45.864346,11.017916,
+U2918,Gabbiolo Capolinea,46.055543,11.149154,2
+U2919,Volano Via Spiazze,45.915680,11.051294,2
+U2922,Viale Dei Colli Bertolda,45.888472,11.051778,2
+U2923,Cadine Della Fornas,46.087128,11.068883,2
+U2924,Cadine Della Fornas,46.086991,11.069357,2
+U2925,Spini Palazzine,46.116615,11.100013,2
+U2926,Borgo S.Caterina,45.889827,11.039426,
+U2927,"Venezia ""Port'aquila""",46.069509,11.127874,1
+U2928,Porte Chiesa,45.883426,11.053292,2
+U2929,Porte Via Al Brentegam,45.880779,11.052624,2
+U2930,Porte Via Miravalle,45.879970,11.047061,2
+U2931,Dosso,45.881347,11.054833,2
+U2932,Porte Chiesa,45.883247,11.053675,2
+U2933,Porte Via Al Brentegam,45.880888,11.052701,2
+U2934,Porte Via Miravalle,45.879896,11.046851,2
+U2935,Dosso,45.881423,11.054627,2
+U2936,Sp.89 Maso Brentegam,45.880398,11.050848,2
+U2937,Via Fornaci Via Pineta,45.864929,11.006105,2
+U2938,Via Fornaci Via Pineta,45.864743,11.005587,2
+U2939,Funivia-Staz. di Valle-Trento,46.069594,11.115698,2
+U2940,Funivia-Staz. di Monte-Sardagna,46.065986,11.102699,2
+U2945,Mattarello Rozola,46.012721,11.132160,2
+U2946,Mattarello Rozola,46.012740,11.132017,2
+U2947,Mattarello Regole,46.010984,11.131670,2
+U2948,Mattarello Regole,46.011238,11.131717,2
+U2949,"Mattarello ""Parco""",46.008686,11.131522,2
+U2950,"Mattarello ""Parco""",46.007896,11.131472,1
+U2951,"Mattarello ""Torre Franca""",46.006528,11.131035,2
+U2952,"Mattarello ""Torre Franca""",46.005877,11.129908,2
+U2953,Mattarello Ex Stazione,46.007801,11.126954,2
+U2954,Mattarello Sud,46.002725,11.126310,1
+U2957,Piazza Centa,46.076198,11.123674,
+U2960,Cadine Voltei,46.086415,11.068176,2
+U2961,Centa Brennero,46.075624,11.123987,1
+U2962,Via Brigata Mantova,45.868249,11.036135,
+U2963,Via Brigata Mantova,45.868273,11.036219,
+U2964,Via Cipressi,45.870152,11.032799,
+U2965,Stadio Quercia,45.901153,11.036354,
+U2966,Via Tonetti,45.902780,11.037626,
+U2968,Pomarolo S.Antonio,45.933950,11.047924,2
+U2969,Pomarolo S.Antonio,45.933737,11.047952,2
+U2970,Vigo Meano Don Perugini,46.133146,11.133777,2
+U2971,"Melta ""Case Itea""",46.102310,11.118229,1
+U2973,Piazzale Divisioni Alpine,46.071095,11.109908,1
+U2979,Via Magazol Via Cimarosa,45.899853,11.039703,2
+U2981,Isera Scuole Elementari,45.882633,11.008330,2
+U2982,"Viale Del Lavoro ""Rovercenter""",45.863793,11.026965,2
+U2983,Via Pasqui,45.899327,11.037319,
+U2984,Via Parteli,45.895739,11.038201,
+U2986,Via Circonvallazione,45.883833,11.038545,
+U2987,Stadio Quercia,45.900940,11.036197,
+U2988,Marco Nord,45.849555,11.012767,2
+U2989,Marco Nord,45.849354,11.012560,2
+U2990,Parcheggio Via Lidorno,46.033521,11.125927,
+U2992,Via Del Garda Via Porte Rosse,45.872791,11.028362,2
+U2993,Via Del Garda Via Porte Rosse,45.872854,11.028200,2
+U2994,Clinica Solatrix,45.897743,11.045420,
+U2996,Via Unione Via Zotti,45.886411,11.023182,2
+U2998,Via Campagnole,45.889321,11.037107,
+U2999,Piazza Filzi Via Del Porto,45.884014,11.018082,2
+U3000,Isera Asilo,45.884211,11.008257,2
+U3001,Via Perosi,45.904188,11.044079,
+U3002,Villa Lagarina Sc.Medie,45.917940,11.031650,2
+U3003,Strada Degli Artiglieri,45.869867,11.036383,
+U3004,Castellano Don Zan. Park,45.926251,11.007180,2
+U3005,Stazione Fs,45.891710,11.034206,
+U3006,Via Benacense Scuole Ex Edili,45.880003,11.035388,2
+U3007,Isera Asilo,45.884644,11.007790,2
+U3008,Via Setaioli,45.887242,11.041458,
+U3009,Volano Casa di Riposo,45.920404,11.067034,2
+U3010,Nogaredo Via S.Biagio,45.911889,11.025795,2
+U3011,Viale Dei Colli Campolongo,45.887912,11.057153,2
+U3012,Viale Dei Colli Campolongo,45.887952,11.057521,2
+U3014,Lavis Via Nazionale,46.138664,11.108985,
+U3016,Lavis Piazza Grazioli,46.139472,11.111335,
+U3017,Lavis Via Dei Colli,46.141840,11.112380,
+U3018,Lavis Via Cembra,46.144048,11.112649,
+U3019,Lavis Bivio Fratte,46.146836,11.111036,
+U3020,Lavis Bivio Fratte,46.146734,11.111007,
+U3021,Lavis Strada Fonda,46.145627,11.105818,
+U3022,Lavis Strada Fonda,46.145301,11.106307,
+U3023,Lavis Via Rosmini,46.142197,11.108504,
+U3024,"Lavis ""Municipio""",46.139305,11.112131,
+U3027,"Lavis ""Stazione Fs""",46.147934,11.097347,
+U3028,Lavis Via Filos,46.145584,11.097290,
+U3029,Lavis Via Filos,46.145665,11.097523,
+U3030,Lavis Via di Vittorio 78/84,46.136413,11.086541,
+U3031,Lavis Via di Vittorio 64,46.133537,11.087634,
+U3032,Lavis Via di Vittorio 26,46.134301,11.093436,
+U3033,Lavis Via Fermi,46.136341,11.093358,
+U3034,Lavis Via di Vittorio 6,46.134621,11.097322,
+U3035,Lavis Via Zandonai,46.138874,11.101196,
+U3036,Pressano Piazza,46.153557,11.106927,
+U3037,"Pressano ""Oratorio""",46.152127,11.106138,
+U3038,Pressano Via Cl. Augusta,46.157309,11.107777,
+U3039,Pressano Via Cl. Augusta,46.157338,11.107839,
+U3040,Pressano Via Sant'antonio,46.154093,11.109902,
+U3041,Pressano Via Pilati,46.150030,11.104334,
+U3043,Nave S.Felice Maso Rover,46.161439,11.109306,
+U3044,Nave S.Felice Maso Rover,46.161333,11.109326,
+U3045,Nave S.Felice Zona Stuadri,46.170412,11.118105,
+U3046,Nave S.Felice Case Tenaia,46.162483,11.110392,
+U3047,Sorni,46.172283,11.125893,
+U3048,Sorni Bivio,46.174864,11.122294,
+U3049,Sorni Bivio,46.174341,11.122074,
+U3050,Sorni Bivio Via Toresela,46.174616,11.123075,
+U3051,Sorni Via Dalmaso,46.174676,11.124554,
+U3052,Sorni Via Dalmaso,46.174737,11.124493,
+U3053,Sorni Bivio Maso Zatelli,46.175439,11.125608,
+U3054,Sorni Bivio Maso Zatelli,46.175315,11.125547,
+U3055,Sorni Ss.12,46.174042,11.120670,
+U3056,Maso Zatelli,46.176495,11.125399,
+U3057,Maso Zatelli,46.176515,11.125336,
+U3058,Maso Del Narciso,46.177635,11.127470,
+U3059,Maso Del Narciso,46.177651,11.127542,
+U3060,Maso Rosabel,46.175362,11.131343,
+U3061,Maso Rosabel,46.175400,11.131366,
+U3062,Sp.131 Bivio Laste,46.172498,11.128994,
+U3063,Maso Panizza di Sopra,46.168742,11.125581,
+U3064,Maso Panizza di Sopra,46.168616,11.125299,
+U3065,Maso Zancanar,46.165226,11.121665,
+U3066,Maso Zancanar,46.164958,11.121624,
+U3067,Maso Poli,46.163020,11.118873,
+U3068,Maso Poli,46.163013,11.119002,
+U3069,Maso Luchin,46.160608,11.116311,
+U3070,Maso Luchin,46.160585,11.116362,
+U3071,Maso Tratta,46.159249,11.115103,
+U3072,Maso Spon,46.159065,11.119271,
+U3073,Maso Clinga Via Clinga,46.153691,11.110336,
+U3074,Maso Clinga,46.152243,11.111730,
+U3077,Maso Clinga Via Furli,46.150550,11.108069,
+U3078,Lavis Maso Furli,46.148786,11.109659,
+U3079,Lavis Maso Furli,46.148825,11.109738,
+U3080,Nave S.Felice,46.164561,11.112234,
+U3081,Maso Tratta,46.158507,11.114959,
+U3082,Nave S.Felice,46.164589,11.112097,
+U3083,Pressano Piazza,46.153631,11.107061,
+U3084,Nave S.Felice Stazione Ftm,46.166718,11.113208,
+U3085,Nave S.Felice Case Tenaia,46.162105,11.110088,
+U3086,Sp.131 Bivio Laste,46.173100,11.129881,
+U3087,Sorni Bivio Via Toresela,46.174356,11.122754,
+U3088,Pedersano S.Rocco,45.919576,11.019213,2
+U3089,Pedersano S.Rocco,45.919588,11.019124,2
+U3092,"Cervara ""Scalinata""",46.072081,11.128289,2
+U3094,Lavis Cimitero,46.141564,11.105781,
+U3095,Asiago S. Bartolameo,46.047682,11.137738,1
+U3096,Vela Centro,46.082085,11.102043,2
+U3098,Molina Via Roma,45.856799,10.988958,2
+U3099,Molina Ss.240,45.853729,10.981578,2
+U3100,"Lavoro E Scienza ""Buc""",46.058772,11.115079,1
+U3104,"Sanseverino ""Funivia""",46.067711,11.115188,2
+U3105,"Montegrappa ""Funivia""",46.069134,11.115398,2
+U3107,Mori Via Benedetti,45.852902,10.973215,1
+U3108,"Mori ""Cimitero""",45.850804,10.976969,2
+U3109,"Albere ""Muse""",46.062690,11.113605,1
+U3110,San Lazzaro Ponte Avisio,46.136804,11.116591,1
+U3111,Lamar Sponda Trentina,46.134686,11.111923,1
+U3112,Lavis Piazza Caduti,46.138012,11.114866,1
+U3113,"Lavis ""Municipio""",46.139535,11.111940,2
+U3114,Lavis Rosmini Segantini,46.142856,11.107967,2
+U3115,Lavis Cembra,46.143221,11.106588,1
+U3116,Lavis Cembra,46.142828,11.105090,1
+U3117,"Lavis ""Cimitero""",46.141545,11.105815,1
+U3118,Lavis Stazione Ftm,46.140178,11.106532,2
+U3119,"Cimirlo ""Cabina Elettrica""",46.068314,11.183582,2
+U3120,"Cimirlo ""Parco""",46.070155,11.183772,2
+U3121,"Cimirlo ""B&B""",46.070148,11.182007,2
+U3128,"Dogana ""Stazione Ftm""",46.073852,11.120692,1
+U3129,Sp.20 Navert,45.930042,11.022507,2
+U3130,Castellano Peer,45.924791,11.009407,2
+U3131,Sp.20 Navert,45.930057,11.022375,2
+U3132,Castellano Peer,45.925047,11.009975,2
+U3133,Galassa De Riccabona,46.041497,11.142601,2
+U3134,Galassa De Riccabona,46.041289,11.142599,1
+U3137,Ss 12 Bivio Meano,46.115745,11.106448,1
+U3138,Viale Zugna Via Della Pinera,45.882875,11.048160,2
+U3139,Viale Zugna Via Della Pinera,45.883027,11.049077,2
+U3140,"Ss.240 ""La Favorita""",45.866585,11.009171,1
+U3141,"Ss.240 ""La Favorita""",45.866523,11.009293,1
+U3144,"Orsi ""Ospedale S.Chiara""",46.057568,11.132316,
+U3145,Fermi Volta,46.046989,11.126274,
+U3146,"Fersina ""Campi Da Tennis""",46.044632,11.121690,
+U3147,"Fersina ""Campi Da Tennis""",46.044827,11.122294,
+U3149,"Fersina ""Zona Sportiva""",46.041683,11.123708,
+U3150,Parcheggio Ghiaie,46.038643,11.124383,
+U3151,Parcheggio Ghiaie,46.038208,11.124586,
+U3152,Parcheggio Area Camper,46.034260,11.127221,
+U3153,Calliano Stazione Fs,45.936728,11.095282,
+U3154,Parcheggio Ex Italcementi,46.068688,11.113119,
+U3155,Gocciadoro,46.056371,11.135201,
+U3156,"Centochiavi ""Aci""",46.093919,11.120723,
+U3158,"Villa Lagarina ""Poste""",45.914360,11.033091,
+U3159,Servis,45.938008,11.056053,

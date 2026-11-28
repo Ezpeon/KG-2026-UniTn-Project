@@ -1,0 +1,17 @@
+# Current municipalities (comuni) of the Autonomous Province of Trento, with ISTAT code and
+# centre coordinates. Run at https://query.wikidata.org/ (or its /sparql endpoint).
+#   wd:Q747074 = "comune of Italy", wd:Q16289 = Autonomous Province of Trento,
+#   P635 = ISTAT code, P625 = coordinates, P576 = dissolved (excluded: merged municipalities).
+SELECT ?istat_code ?name ?latitude ?longitude ?item WHERE {
+  ?item p:P31 ?inst .
+  ?inst ps:P31 wd:Q747074 .
+  FILTER NOT EXISTS { ?inst pq:P582 ?instEnd . }   # not "was a comune until ..."
+  FILTER NOT EXISTS { ?item wdt:P576 ?dissolved . }
+  ?item wdt:P131 wd:Q16289 ;
+        wdt:P635 ?istat_code ;
+        wdt:P625 ?coord .
+  BIND(geof:latitude(?coord) AS ?latitude)
+  BIND(geof:longitude(?coord) AS ?longitude)
+  ?item rdfs:label ?name . FILTER(LANG(?name) = "it")
+}
+ORDER BY ?istat_code

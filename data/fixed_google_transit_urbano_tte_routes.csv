@@ -1,0 +1,45 @@
+route_id,route_short_name,route_long_name,route_type,wheelchair_accessible
+U396,3,Cortesano Gardolo P.Dante Villazzano 3,3,1
+U400,5,Piazza Dante P.Fiera Povo Oltrecastello,3,1
+U402,7,Canova Melta Piazza Dante Gocciadoro,3,1
+U404,8,Centochiavi Piazza Dante Mattarello,3,1
+U406,9,P.Dante S.Donà Cognola Villamontagna,3,1
+U408,10,P.Dante Martignano Cognola / Montevaccino,3,1
+U425,11,Dogana Ftm Via Brennero Gardolo Spini,3,1
+U466,13,P.Dante Rosmini S.Rocco Povo Polo Soc.,3,1
+U478,15,Dogana Ftm Interporto Spini Di Gardolo,3,1
+U484,16,Centochiavi Martignano Cognola Povo,3,1
+U512,7,Moietto Rosmini Campana Dei Caduti,3,2
+U531,Fu,Funivia Trento Sardagna,6,1
+U533,C,"Rsa ""S.Bart."" ""Angeli Custodi"" Laste",3,2
+U535,5/,P.Dante P.Fiera Università Mesiano Povo,3,1
+U536,1,Ospedale P.Dante Sopramonte,3,1
+U538,2,Piedic. Stazione Osp.S.Chiara Regione Piedic.,3,1
+U539,4,Gardolo Roncafort Stazione V.Deg. Mad.Bianca,3,1
+U541,6,Vela P.Dante Villazzano Grotta,3,1
+U562,A,Brione Cesari Ospedale Podesta' Brione,3,1
+U563,B,Ossario Osp. S.Giorgio Osp. Ossario,3,1
+U566,AB,Via Magazol S.Giorgio Cornacalda,3,1
+U568,G,Gardolo Gardolo Di Mezzo E Spini,3,2
+U570,CM,Povo Borino Celva Passo Cimirlo,3,2
+U578,1,(Volano) Bettini Staz. Lizzana Marco,3,1
+U580,6,Costa Corso Rosmini S.Giorgio/Ospedale,3,1
+U582,2,Nomi Villa Lagarina Stazione Mori,3,1
+U590,3,03 Peders. Brione Stazione Isera (Lenzima),3,1
+U592,4,Villa Lag. Brione Staz. Isera Lenzima,3,1
+U594,5,Ospedale Stazione Isera Villa Lagar.,3,1
+U598,V,Volano Besen. Call. Nomi Pomarolo,3,2
+U601,P,Castellano Molini Villa Lagarina,3,2
+U602,S,Savignano Pomarolo,3,2
+U607,L1,01 Lavis Pressano Nave S.Felice Sorni,3,
+U610,L3,03 Lavis Stazione Fs,3,
+U612,L4,04 Lavis Zona Industriale Lavis,3,
+U613,L2,02 Lavis Pressano Masi Sp.131 Sorni,3,
+U615,M,Martignano Montevaccino,3,2
+U621,N,Zuffo Via Rosmini Italcementi,3,2
+U623,19,Stazione Buc M.Baldo Muse Regione,3,1
+U624,12,P.Dante V.Ghiaie Ravina Romagnano,3,1
+U626,14,P.Dante Via Sanseverino Belvedere,3,1
+U629,17,Dogana Ftm V.Bolzano Lavis Lavis Ftm,3,1
+U634,18,P.Dante Ospedale V.Fersina Lidorno,3,
+U636,C,Stazione Fs Clinica Solatrix,3,
