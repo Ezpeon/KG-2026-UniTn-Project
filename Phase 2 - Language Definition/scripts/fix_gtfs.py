@@ -17,6 +17,7 @@ def fix(path):
         routes = read_from_zip(archive, "routes.txt")
         trips = read_from_zip(archive, "trips.txt")
         stop_times = read_from_zip(archive, "stop_times.txt")
+        transfers = read_from_zip(archive, "transfers.txt")
 
     fixed_stops = []
     for s in stops:
@@ -53,8 +54,12 @@ def fix(path):
     pairs = sorted({(st["stop_id"], line_of_trip[st["trip_id"]]) for st in stop_times})
     fixed_pairs = [{"stop_id": prefix + s, "route_id": prefix + r} for s, r in pairs]
 
+    # where you can change: a row from a stop to the same stop only sets a waiting time, so it's dropped
+    fixed_transfers = [{"from_stop_id": prefix + t["from_stop_id"], "to_stop_id": prefix + t["to_stop_id"]}
+                       for t in transfers if t["from_stop_id"] != t["to_stop_id"]]
+
     for suffix, rows in [("_stops.csv", fixed_stops), ("_routes.csv", fixed_routes),
-                         ("_stop_routes.csv", fixed_pairs)]:
+                         ("_stop_routes.csv", fixed_pairs), ("_transfers.csv", fixed_transfers)]:
         out = path.with_name("fixed_" + path.stem + suffix)
         with open(out, "w", encoding="utf-8", newline="") as f:
             writer = csv.DictWriter(f, fieldnames=list(rows[0]))

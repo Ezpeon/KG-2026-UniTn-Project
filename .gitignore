@@ -1,6 +1,6 @@
 __pycache__/
 
-data/*
-!data/README.md
-!data/fixed_*
-!data/*.rq
+Phase 2 - Language Definition/data/*
+!Phase 2 - Language Definition/data/README.md
+!Phase 2 - Language Definition/data/fixed_*
+!Phase 2 - Language Definition/data/*.rq

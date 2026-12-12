@@ -17,4 +17,4 @@ The fixed files are modified versions of these datasets and keep their licences,
 licence of the code.
 
 To make them again: save the originals in this folder with the names above, then run
-`python scripts/fix_all.py` from the repository folder.
+`python scripts/fix_all.py` from the `Phase 2 - Language Definition` folder.
