@@ -1,7 +1,11 @@
 import csv
+import math
 import re
 import sys
 from pathlib import Path
+
+NEAR_M = 400  # walking range
+STOPS = ["fixed_google_transit_urbano_tte_stops.csv", "fixed_google_transit_extraurbano_tte_stops.csv"]
 
 KEEP = {
     "OSPEDALI001.csv": [
@@ -55,6 +59,21 @@ def clean_text(value):
     return "" if value == "-" else value          # some files write "-" instead of leaving empty when there is no value
 
 
+def distance_m(lat1, lon1, lat2, lon2):
+    """
+    lat1, lon1: first point, in degrees
+    lat2, lon2: second point, in degrees
+    Returns the distance between them in metres (haversine formula).
+    """
+    lat1 = math.radians(lat1)
+    lon1 = math.radians(lon1)
+    lat2 = math.radians(lat2)
+    lon2 = math.radians(lon2)
+    a = (math.sin((lat2 - lat1) / 2) ** 2
+         + math.cos(lat1) * math.cos(lat2) * math.sin((lon2 - lon1) / 2) ** 2)
+    return 2 * 6371000 * math.asin(math.sqrt(a))
+
+
 def fix(path):
     keep = KEEP[path.name]
     with open(path, encoding="utf-8-sig", newline="") as f:
@@ -68,12 +87,42 @@ def fix(path):
             new["LATITUDINE_P"], new["LONGITUDINE_P"] = lon, lat
         new["COD_COMUNE"] = MERGED.get(new["COD_COMUNE"], new["COD_COMUNE"])
         fixed.append(new)
+
+    # a structure listed on several rows (one per type of care) must have one place:
+    # where its rows disagree, use the first row's coordinates
+    code = keep[0]
+    first_coords = {}  # code: (lat, lon) of its first row
+    for new in fixed:
+        if new[code] not in first_coords:
+            first_coords[new[code]] = (new["LATITUDINE_P"], new["LONGITUDINE_P"])
+        new["LATITUDINE_P"], new["LONGITUDINE_P"] = first_coords[new[code]]
+
+    # Uses the fixed stops files from fix_gtfs.py.
+    stops = []
+    for name in STOPS:
+        with open(path.with_name(name), encoding="utf-8", newline="") as f:
+            stops += [(s["stop_id"], float(s["stop_lat"]), float(s["stop_lon"])) for s in csv.DictReader(f)]
+    near = set()  # a set: SANSTRUT repeats a structure once per type of care
+    for new in fixed:
+        new["within_walking_range"] = ""
+        if new["LATITUDINE_P"]:
+            lat, lon = float(new["LATITUDINE_P"]), float(new["LONGITUDINE_P"])
+            close = [s for s, s_lat, s_lon in stops if distance_m(lat, lon, s_lat, s_lon) <= NEAR_M]
+            near.update((new[code], s) for s in close)
+            new["within_walking_range"] = "true" if close else "false"
+
     out = path.with_name("fixed_" + path.name)
     with open(out, "w", encoding="utf-8", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=keep)
+        writer = csv.DictWriter(f, fieldnames=keep + ["within_walking_range"])
         writer.writeheader()
         writer.writerows(fixed)
     print(f"{path.name}: {len(fixed)} rows -> {out.name}")
+    out = path.with_name("fixed_" + path.stem + "_near_stops.csv")
+    with open(out, "w", encoding="utf-8", newline="") as f:
+        writer = csv.writer(f)
+        writer.writerow([code, "stop_id"])
+        writer.writerows(sorted(near))
+    print(f"{path.name}: {len(near)} rows -> {out.name}")
 
 
 if __name__ == "__main__":

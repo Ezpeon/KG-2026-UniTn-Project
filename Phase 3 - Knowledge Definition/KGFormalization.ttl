@@ -1,0 +1,282 @@
+@prefix : <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix thf: <http://knowdive.disi.unitn.it/etype#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://knowdive.disi.unitn.it/etype> .
+
+<http://knowdive.disi.unitn.it/etype> rdf:type owl:Ontology .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://knowdive.disi.unitn.it/etype#changeTo
+thf:changeTo rdf:type owl:ObjectProperty ;
+             rdfs:domain thf:Stop ;
+             rdfs:range thf:Stop ;
+             rdfs:comment "Relates a stop to another stop (even when it is the same real-life physical entity) to where a transfer can be made." ;
+             rdfs:isDefinedBy "UKC-102962" ;
+             rdfs:label "changeTo" .
+
+
+###  http://knowdive.disi.unitn.it/etype#locatedIn
+thf:locatedIn rdf:type owl:ObjectProperty ;
+              rdfs:domain [ rdf:type owl:Class ;
+                            owl:unionOf ( thf:HealthFacility
+                                          thf:Stop
+                                        )
+                          ] ;
+              rdfs:range thf:Municipality ;
+              rdfs:comment "Relates a health facility or stop to the administrative municipality in which it is geographically located." ;
+              rdfs:isDefinedBy "UKC-85982" ;
+              rdfs:label "locatedIn" .
+
+
+###  http://knowdive.disi.unitn.it/etype#nearStop
+thf:nearStop rdf:type owl:ObjectProperty ;
+             rdfs:domain thf:HealthFacility ;
+             rdfs:range thf:Stop ;
+             rdfs:comment "Relates a health facility to a stop which is located within a certain physical distance from it." ;
+             rdfs:isDefinedBy "UKC-76467" ;
+             rdfs:label "nearStop" .
+
+
+###  http://knowdive.disi.unitn.it/etype#servedBy
+thf:servedBy rdf:type owl:ObjectProperty ;
+             rdfs:domain thf:Stop ;
+             rdfs:range thf:Line ;
+             rdfs:comment "Relates a stop to the public-transport lines that serve it." ;
+             rdfs:isDefinedBy "UKC-105151" ;
+             rdfs:label "servedBy" .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://knowdive.disi.unitn.it/etype#address
+thf:address rdf:type owl:DatatypeProperty ;
+            rdfs:domain thf:HealthFacility ;
+            rdfs:range xsd:string ;
+            rdfs:comment "The street address where a person or organization can be found or communicated with." ;
+            rdfs:isDefinedBy "UKC-45004" ;
+            rdfs:label "address" .
+
+
+###  http://knowdive.disi.unitn.it/etype#careType
+thf:careType rdf:type owl:DatatypeProperty ;
+             rdfs:domain thf:HealthStructure ;
+             rdfs:range xsd:string ;
+             rdfs:comment "A list of all health activities provided by the non-hospital structure." ;
+             rdfs:isDefinedBy "THF26-04" ;
+             rdfs:label "careType" .
+
+
+###  http://knowdive.disi.unitn.it/etype#code
+thf:code rdf:type owl:DatatypeProperty ;
+         rdfs:domain [ rdf:type owl:Class ;
+                       owl:unionOf ( thf:HealthFacility
+                                     thf:Line
+                                     thf:Stop
+                                   )
+                     ] ;
+         rdfs:range xsd:string ;
+         rdfs:comment "A symbol that establishes the identity of the one bearing it." ;
+         rdfs:isDefinedBy "UKC-38423" ;
+         rdfs:label "code" .
+
+
+###  http://knowdive.disi.unitn.it/etype#hospitalType
+thf:hospitalType rdf:type owl:DatatypeProperty ;
+                 rdfs:domain thf:Hospital ;
+                 rdfs:range xsd:string ;
+                 rdfs:comment "A description of the type of administrative management model." ;
+                 rdfs:isDefinedBy "THF26-05" ;
+                 rdfs:label "hospitalType" .
+
+
+###  http://knowdive.disi.unitn.it/etype#istatCode
+thf:istatCode rdf:type owl:DatatypeProperty ;
+              rdfs:domain thf:Municipality ;
+              rdfs:range xsd:string ;
+              rdfs:comment "A numeric identifier used to classify Italian administrative divisions." ;
+              rdfs:isDefinedBy "THF26-07" ;
+              rdfs:label "istatCode" .
+
+
+###  http://knowdive.disi.unitn.it/etype#latitude
+thf:latitude rdf:type owl:DatatypeProperty ;
+             rdfs:domain [ rdf:type owl:Class ;
+                           owl:unionOf ( thf:HealthFacility
+                                         thf:Municipality
+                                         thf:Stop
+                                       )
+                         ] ;
+             rdfs:range xsd:float ;
+             rdfs:comment "The angular distance between an imaginary line around a heavenly body parallel to its equator and the equator itself." ;
+             rdfs:isDefinedBy "UKC-45423" ;
+             rdfs:label "latitude" .
+
+
+###  http://knowdive.disi.unitn.it/etype#longitude
+thf:longitude rdf:type owl:DatatypeProperty ;
+              rdfs:domain [ rdf:type owl:Class ;
+                            owl:unionOf ( thf:HealthFacility
+                                          thf:Municipality
+                                          thf:Stop
+                                        )
+                          ] ;
+              rdfs:range xsd:float ;
+              rdfs:comment "The angular distance between a point on any meridian and the prime meridian at Greenwich." ;
+              rdfs:isDefinedBy "UKC-45429" ;
+              rdfs:label "longitude" .
+
+
+###  http://knowdive.disi.unitn.it/etype#mode
+thf:mode rdf:type owl:DatatypeProperty ;
+         rdfs:domain thf:Line ;
+         rdfs:range xsd:string ;
+         rdfs:comment "The type of vehicle operating on this line." ;
+         rdfs:isDefinedBy "http://vocab.gtfs.org/terms#routeType" ;
+         rdfs:label "mode" .
+
+
+###  http://knowdive.disi.unitn.it/etype#name
+thf:name rdf:type owl:DatatypeProperty ;
+         rdfs:domain [ rdf:type owl:Class ;
+                       owl:unionOf ( thf:HealthFacility
+                                     thf:Line
+                                     thf:Municipality
+                                     thf:Stop
+                                   )
+                     ] ;
+         rdfs:range xsd:string ;
+         rdfs:comment "A language unit by which a person or thing is known." ;
+         rdfs:isDefinedBy "UKC-2" ;
+         rdfs:label "name" .
+
+
+###  http://knowdive.disi.unitn.it/etype#phone
+thf:phone rdf:type owl:DatatypeProperty ;
+          rdfs:domain thf:HealthFacility ;
+          rdfs:range xsd:string ;
+          rdfs:comment "The number used in calling a particular telephone." ;
+          rdfs:isDefinedBy "UKC-34007" ;
+          rdfs:label "phone" .
+
+
+###  http://knowdive.disi.unitn.it/etype#wheelchairAccessible
+thf:wheelchairAccessible rdf:type owl:DatatypeProperty ;
+                         rdfs:domain [ rdf:type owl:Class ;
+                                       owl:unionOf ( thf:Line
+                                                     thf:Stop
+                                                   )
+                                     ] ;
+                         rdfs:range xsd:boolean ;
+                         rdfs:comment "Wheelchair boardings available at a specified stop or station. If this stop is part of a station, there is also a wheelchair accessible path from outside the station towards the stop." ;
+                         rdfs:isDefinedBy "http://vocab.gtfs.org/terms#wheelchairAccessible" ;
+                         rdfs:label "wheelchairAccessible" .
+
+
+###  http://knowdive.disi.unitn.it/etype#wikidataId
+thf:wikidataId rdf:type owl:DatatypeProperty ;
+               rdfs:domain thf:Municipality ;
+               rdfs:range xsd:string ;
+               rdfs:comment "The identifier of a specific entity in the knowledge base Wikidata." ;
+               rdfs:isDefinedBy "THF26-08" ;
+               rdfs:label "wikidataId" .
+
+
+###  http://knowdive.disi.unitn.it/etype#withinWalkingRange
+thf:withinWalkingRange rdf:type owl:DatatypeProperty ;
+                       rdfs:domain thf:HealthFacility ;
+                       rdfs:range xsd:boolean ;
+                       rdfs:comment "An indicator of whether or not a structure is within a certain distance from a given location point." ;
+                       rdfs:isDefinedBy "THF26-06" ;
+                       rdfs:label "withinWalkingRange" .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://knowdive.disi.unitn.it/etype#BloodSamplingPoint
+thf:BloodSamplingPoint rdf:type owl:Class ;
+                       rdfs:subClassOf thf:HealthFacility ;
+                       rdfs:comment "A physical location or clinic station where healthcare staff draw blood samples." ;
+                       rdfs:isDefinedBy "THF26-03" ;
+                       rdfs:label "BloodSamplingPoint" .
+
+
+###  http://knowdive.disi.unitn.it/etype#HealthFacility
+thf:HealthFacility rdf:type owl:Class ;
+                   rdfs:comment "A building where medicine is practiced." ;
+                   rdfs:isDefinedBy "UKC-20121" ;
+                   rdfs:label "HealthFacility" .
+
+
+###  http://knowdive.disi.unitn.it/etype#HealthStructure
+thf:HealthStructure rdf:type owl:Class ;
+                    rdfs:subClassOf thf:HealthFacility ;
+                    rdfs:comment "A non-hospital health structure, such as a clinic, laboratory, care home, or day centre, run by the provincial health agency or under contract with it." ;
+                    rdfs:isDefinedBy "THF26-01" ;
+                    rdfs:label "HealthStructure" .
+
+
+###  http://knowdive.disi.unitn.it/etype#Hospital
+thf:Hospital rdf:type owl:Class ;
+             rdfs:subClassOf thf:HealthFacility ;
+             rdfs:comment "A health facility where patients receive treatment." ;
+             rdfs:isDefinedBy "UKC-18969" ;
+             rdfs:label "Hospital" .
+
+
+###  http://knowdive.disi.unitn.it/etype#Line
+thf:Line rdf:type owl:Class ;
+         rdfs:comment "A commercial route followed entirely or partly by trips." ;
+         rdfs:isDefinedBy "http://vocab.gtfs.org/terms#Route" ;
+         rdfs:label "Line" .
+
+
+###  http://knowdive.disi.unitn.it/etype#MedicineShop
+thf:MedicineShop rdf:type owl:Class ;
+                 rdfs:subClassOf thf:HealthFacility ;
+                 rdfs:comment "A clinic where medicine and medical supplies are dispensed." ;
+                 rdfs:isDefinedBy "UKC-17053" ;
+                 rdfs:label "MedicineShop" .
+
+
+###  http://knowdive.disi.unitn.it/etype#Municipality
+thf:Municipality rdf:type owl:Class ;
+                 rdfs:comment "An urban district having corporate status and powers of self-government." ;
+                 rdfs:isDefinedBy "UKC-45537" ;
+                 rdfs:label "Municipality" .
+
+
+###  http://knowdive.disi.unitn.it/etype#Parapharmacy
+thf:Parapharmacy rdf:type owl:Class ;
+                 rdfs:subClassOf thf:MedicineShop ;
+                 rdfs:comment "A retail shop where medical products and other articles that do not require medical prescription are sold." ;
+                 rdfs:isDefinedBy "THF26-02" ;
+                 rdfs:label "Parapharmacy" .
+
+
+###  http://knowdive.disi.unitn.it/etype#Pharmacy
+thf:Pharmacy rdf:type owl:Class ;
+             rdfs:subClassOf thf:MedicineShop ;
+             rdfs:comment "A retail shop where medicine and other articles are sold." ;
+             rdfs:isDefinedBy "UKC-17277" ;
+             rdfs:label "Pharmacy" .
+
+
+###  http://knowdive.disi.unitn.it/etype#Stop
+thf:Stop rdf:type owl:Class ;
+         rdfs:comment "A location where passengers board or disembark from a transit vehicle." ;
+         rdfs:isDefinedBy "http://vocab.gtfs.org/terms#Stop" ;
+         rdfs:label "Stop" .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
