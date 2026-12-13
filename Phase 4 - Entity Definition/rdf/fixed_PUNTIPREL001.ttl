@@ -1,0 +1,610 @@
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101001> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101001> <http://knowdive.disi.unitn.it/etype#longitude> "11.000795"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101001> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022001> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101001> <http://knowdive.disi.unitn.it/etype#phone> "0464 675859" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101001> <http://knowdive.disi.unitn.it/etype#code> "PP042101001" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101001> <http://knowdive.disi.unitn.it/etype#address> "Piazza S.Giovanni XXII" .
+<http://knowdive.disi.unitn.it/thf/municipality/022001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101001> <http://knowdive.disi.unitn.it/etype#latitude> "45.756172"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/municipality/022002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101002> <http://knowdive.disi.unitn.it/etype#longitude> "11.193329"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101002> <http://knowdive.disi.unitn.it/etype#phone> "0461 220077" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101002> <http://knowdive.disi.unitn.it/etype#latitude> "46.144988"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101002> <http://knowdive.disi.unitn.it/etype#code> "PP042101002" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101002> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101002> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022002> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101002> <http://knowdive.disi.unitn.it/etype#address> "Via S. Antonio, 30" .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101003> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022003> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101003> <http://knowdive.disi.unitn.it/etype#address> "Via Florida, 1" .
+<http://knowdive.disi.unitn.it/thf/municipality/022003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101003> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101003> <http://knowdive.disi.unitn.it/etype#latitude> "45.975733"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101003> <http://knowdive.disi.unitn.it/etype#longitude> "11.092698"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101003> <http://knowdive.disi.unitn.it/etype#phone> "0461 220077" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101003> <http://knowdive.disi.unitn.it/etype#code> "PP042101003" .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101004> <http://knowdive.disi.unitn.it/etype#code> "PP042101004" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101004> <http://knowdive.disi.unitn.it/etype#phone> "0461 231314" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101004> <http://knowdive.disi.unitn.it/etype#latitude> "46.1637596"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101004> <http://knowdive.disi.unitn.it/etype#longitude> "11.003541"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101004> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022005> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101004> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/municipality/022005> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101004> <http://knowdive.disi.unitn.it/etype#address> "Piazza Paganella, 3" .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101005> <http://knowdive.disi.unitn.it/etype#address> "Via Capitelli, 48" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101005> <http://knowdive.disi.unitn.it/etype#code> "PP042101005" .
+<http://knowdive.disi.unitn.it/thf/municipality/022006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101005> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101005> <http://knowdive.disi.unitn.it/etype#phone> "0464 582281" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101005> <http://knowdive.disi.unitn.it/etype#latitude> "45.9192"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101005> <http://knowdive.disi.unitn.it/etype#longitude> "10.8741"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101005> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101005> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022006> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022009> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101006> <http://knowdive.disi.unitn.it/etype#address> "Frazione Montagnaga via 4 Novembre, 29" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101006> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101006> <http://knowdive.disi.unitn.it/etype#latitude> "46.103828"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101006> <http://knowdive.disi.unitn.it/etype#longitude> "11.237955"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101006> <http://knowdive.disi.unitn.it/etype#phone> "0461 559500" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101006> <http://knowdive.disi.unitn.it/etype#code> "PP042101006" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101006> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022009> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022229> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101007> <http://knowdive.disi.unitn.it/etype#phone> "0464 591042" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101007> <http://knowdive.disi.unitn.it/etype#longitude> "10.715561"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101007> <http://knowdive.disi.unitn.it/etype#code> "PP042101007" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101007> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101007> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101007> <http://knowdive.disi.unitn.it/etype#address> "Loc. Bezzecca, 6" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101007> <http://knowdive.disi.unitn.it/etype#latitude> "45.917721"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101007> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022229> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101008> <http://knowdive.disi.unitn.it/etype#code> "PP042101008" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101008> <http://knowdive.disi.unitn.it/etype#address> "Via Vicenza 9" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101008> <http://knowdive.disi.unitn.it/etype#phone> "0461 755204" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101008> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022022> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101008> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101008> <http://knowdive.disi.unitn.it/etype#latitude> "46.0568"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101008> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101008> <http://knowdive.disi.unitn.it/etype#longitude> "11.4646"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101009> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022025> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101009> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101009> <http://knowdive.disi.unitn.it/etype#phone> "0464 395967" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101009> <http://knowdive.disi.unitn.it/etype#address> "Via Balista, 7" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101009> <http://knowdive.disi.unitn.it/etype#longitude> "10.95871"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022025> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101009> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101009> <http://knowdive.disi.unitn.it/etype#code> "PP042101009" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101009> <http://knowdive.disi.unitn.it/etype#latitude> "45.817434"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101010> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022050> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101010> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101010> <http://knowdive.disi.unitn.it/etype#code> "PP042101010" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101010> <http://knowdive.disi.unitn.it/etype#longitude> "11.4551"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101010> <http://knowdive.disi.unitn.it/etype#phone> "0462 242238" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101010> <http://knowdive.disi.unitn.it/etype#address> "Via Dossi, 17" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101010> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101010> <http://knowdive.disi.unitn.it/etype#latitude> "46.2884"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022050> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101011> <http://knowdive.disi.unitn.it/etype#latitude> "46.009362"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022053> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101011> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022053> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101011> <http://knowdive.disi.unitn.it/etype#phone> "0461 231314" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101011> <http://knowdive.disi.unitn.it/etype#longitude> "10.971222"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101011> <http://knowdive.disi.unitn.it/etype#address> "Via Ospedale, 24" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101011> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101011> <http://knowdive.disi.unitn.it/etype#code> "PP042101011" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101011> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101012> <http://knowdive.disi.unitn.it/etype#phone> "0461 220077" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101012> <http://knowdive.disi.unitn.it/etype#address> "P.za G.Marconi, 7" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101012> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101012> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101012> <http://knowdive.disi.unitn.it/etype#code> "PP042101012" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101012> <http://knowdive.disi.unitn.it/etype#longitude> "11.220606"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101012> <http://knowdive.disi.unitn.it/etype#latitude> "46.175263"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022241> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101012> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022241> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101013> <http://knowdive.disi.unitn.it/etype#longitude> "11.0323"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101013> <http://knowdive.disi.unitn.it/etype#phone> "0463 660257" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101013> <http://knowdive.disi.unitn.it/etype#code> "PP042101013" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101013> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101013> <http://knowdive.disi.unitn.it/etype#address> "Via Degasperi, 31" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101013> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022062> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101013> <http://knowdive.disi.unitn.it/etype#latitude> "46.3608"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022062> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101013> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101014> <http://knowdive.disi.unitn.it/etype#address> "Via C.Battisti 38 Ponte Arche" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101014> <http://knowdive.disi.unitn.it/etype#phone> "0465 701063" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101014> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101014> <http://knowdive.disi.unitn.it/etype#latitude> "46.035665"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022228> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101014> <http://knowdive.disi.unitn.it/etype#longitude> "10.873565"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101014> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022228> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101014> <http://knowdive.disi.unitn.it/etype#code> "PP042101014" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101014> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101015> <http://knowdive.disi.unitn.it/etype#longitude> "10.598207"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101015> <http://knowdive.disi.unitn.it/etype#latitude> "45.888917"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101015> <http://knowdive.disi.unitn.it/etype#address> "Via C.Battisti, 6" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101015> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101015> <http://knowdive.disi.unitn.it/etype#code> "PP042101015" .
+<http://knowdive.disi.unitn.it/thf/municipality/022238> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101015> <http://knowdive.disi.unitn.it/etype#phone> "0465 621047" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101015> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022238> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022074> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101016> <http://knowdive.disi.unitn.it/etype#code> "PP042101016" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101016> <http://knowdive.disi.unitn.it/etype#longitude> "11.049016"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101016> <http://knowdive.disi.unitn.it/etype#address> "Piazza Cesare Battisti" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101016> <http://knowdive.disi.unitn.it/etype#latitude> "46.274747"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101016> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022074> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101016> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101016> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101016> <http://knowdive.disi.unitn.it/etype#phone> "0461 655516" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022087> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101017> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101017> <http://knowdive.disi.unitn.it/etype#address> "Via C. Battisti, 24" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101017> <http://knowdive.disi.unitn.it/etype#phone> "0464 421083" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101017> <http://knowdive.disi.unitn.it/etype#longitude> "11.16877"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101017> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022087> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101017> <http://knowdive.disi.unitn.it/etype#code> "PP042101017" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101017> <http://knowdive.disi.unitn.it/etype#latitude> "45.916818"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101017> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101018> <http://knowdive.disi.unitn.it/etype#phone> "0463 831217" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101018> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101018> <http://knowdive.disi.unitn.it/etype#code> "PP042101018" .
+<http://knowdive.disi.unitn.it/thf/municipality/022252> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101018> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022252> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101018> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101018> <http://knowdive.disi.unitn.it/etype#latitude> "46.436885"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101018> <http://knowdive.disi.unitn.it/etype#longitude> "11.138506"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101018> <http://knowdive.disi.unitn.it/etype#address> "Via Cesare Battisti" .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101019> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101019> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022102> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101019> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101019> <http://knowdive.disi.unitn.it/etype#latitude> "45.940547"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101019> <http://knowdive.disi.unitn.it/etype#phone> "0464 783495" .
+<http://knowdive.disi.unitn.it/thf/municipality/022102> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101019> <http://knowdive.disi.unitn.it/etype#address> "Frazione Gionghi Centro della Salute" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101019> <http://knowdive.disi.unitn.it/etype#longitude> "11.269957"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101019> <http://knowdive.disi.unitn.it/etype#code> "PP042101019" .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101020> <http://knowdive.disi.unitn.it/etype#phone> "0461 247044" .
+<http://knowdive.disi.unitn.it/thf/municipality/022103> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101020> <http://knowdive.disi.unitn.it/etype#address> "Via Filzi, 27" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101020> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101020> <http://knowdive.disi.unitn.it/etype#latitude> "46.138426"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101020> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022103> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101020> <http://knowdive.disi.unitn.it/etype#longitude> "11.11308"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101020> <http://knowdive.disi.unitn.it/etype#code> "PP042101020" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101021> <http://knowdive.disi.unitn.it/etype#code> "PP042101021" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101021> <http://knowdive.disi.unitn.it/etype#address> "Via Slucca de Matteoni, 10" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101021> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101021> <http://knowdive.disi.unitn.it/etype#phone> "0461 727815" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101021> <http://knowdive.disi.unitn.it/etype#longitude> "11.305309"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101021> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/municipality/022104> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101021> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022104> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101021> <http://knowdive.disi.unitn.it/etype#latitude> "46.009087"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101022> <http://knowdive.disi.unitn.it/etype#latitude> "45.922499"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101022> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022109> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101022> <http://knowdive.disi.unitn.it/etype#address> "Ambulatorio Comunale" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101022> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101022> <http://knowdive.disi.unitn.it/etype#code> "PP042101022" .
+<http://knowdive.disi.unitn.it/thf/municipality/022109> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101022> <http://knowdive.disi.unitn.it/etype#phone> "0464 789635" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101022> <http://knowdive.disi.unitn.it/etype#longitude> "11.323669"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101023> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101023> <http://knowdive.disi.unitn.it/etype#code> "PP042101023" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101023> <http://knowdive.disi.unitn.it/etype#latitude> "46.350194"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101023> <http://knowdive.disi.unitn.it/etype#longitude> "10.910061"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101023> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101023> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022110> .
+<http://knowdive.disi.unitn.it/thf/municipality/022110> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101023> <http://knowdive.disi.unitn.it/etype#address> "Via 4 Novembre, 8" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101023> <http://knowdive.disi.unitn.it/etype#phone> "0463 909400" .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101024> <http://knowdive.disi.unitn.it/etype#code> "PP042101024" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101024> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022116> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101024> <http://knowdive.disi.unitn.it/etype#address> "Via Fratelli Grandi, 2" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101024> <http://knowdive.disi.unitn.it/etype#phone> "0461 231314" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101024> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101024> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101024> <http://knowdive.disi.unitn.it/etype#longitude> "11.118358"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101024> <http://knowdive.disi.unitn.it/etype#latitude> "46.214878"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022116> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101025> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101025> <http://knowdive.disi.unitn.it/etype#address> "Via degli Alpini, 7" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101025> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/municipality/022117> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101025> <http://knowdive.disi.unitn.it/etype#phone> "0461 611243" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101025> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022117> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101025> <http://knowdive.disi.unitn.it/etype#latitude> "46.213364"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101025> <http://knowdive.disi.unitn.it/etype#code> "PP042101025" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101025> <http://knowdive.disi.unitn.it/etype#longitude> "11.09642"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101026> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022123> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101026> <http://knowdive.disi.unitn.it/etype#longitude> "10.981276"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101026> <http://knowdive.disi.unitn.it/etype#address> "Via Giovanni XXIII, 18" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101026> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101026> <http://knowdive.disi.unitn.it/etype#code> "PP042101026" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101026> <http://knowdive.disi.unitn.it/etype#latitude> "45.851377"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022123> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101026> <http://knowdive.disi.unitn.it/etype#phone> "0464 421083" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101026> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101027> <http://knowdive.disi.unitn.it/etype#phone> "0463 750008" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101027> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101027> <http://knowdive.disi.unitn.it/etype#longitude> "10.758474"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101027> <http://knowdive.disi.unitn.it/etype#address> "Via dei Baschenis, 6" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101027> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022137> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101027> <http://knowdive.disi.unitn.it/etype#latitude> "46.310386"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101027> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/municipality/022137> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101027> <http://knowdive.disi.unitn.it/etype#code> "PP042101027" .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101028> <http://knowdive.disi.unitn.it/etype#latitude> "46.0633"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101028> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022139> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101028> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101028> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101028> <http://knowdive.disi.unitn.it/etype#address> "Via S. Pietro 2," .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101028> <http://knowdive.disi.unitn.it/etype#code> "PP042101028" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101028> <http://knowdive.disi.unitn.it/etype#phone> "0461 515252" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101028> <http://knowdive.disi.unitn.it/etype#longitude> "11.2449"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022139> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101029> <http://knowdive.disi.unitn.it/etype#code> "PP042101029" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101029> <http://knowdive.disi.unitn.it/etype#latitude> "46.159175"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101029> <http://knowdive.disi.unitn.it/etype#address> "Via Genova, 82" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101029> <http://knowdive.disi.unitn.it/etype#phone> "0465 501424" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101029> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/municipality/022143> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101029> <http://knowdive.disi.unitn.it/etype#longitude> "10.76201"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101029> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022143> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101029> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022144> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101030> <http://knowdive.disi.unitn.it/etype#address> "Via III Novembre, 10" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101030> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101030> <http://knowdive.disi.unitn.it/etype#latitude> "45.926398"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101030> <http://knowdive.disi.unitn.it/etype#longitude> "11.042569"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101030> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101030> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022144> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101030> <http://knowdive.disi.unitn.it/etype#code> "PP042101030" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101030> <http://knowdive.disi.unitn.it/etype#phone> "0464 421083" .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101031> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/municipality/022250> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101031> <http://knowdive.disi.unitn.it/etype#phone> "0462 761000" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101031> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022250> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101031> <http://knowdive.disi.unitn.it/etype#code> "PP042101031" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101031> <http://knowdive.disi.unitn.it/etype#longitude> "11.678813"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101031> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101031> <http://knowdive.disi.unitn.it/etype#address> "Strada di Pre' de Gejia, 4" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101031> <http://knowdive.disi.unitn.it/etype#latitude> "46.423312"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101032> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022147> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101032> <http://knowdive.disi.unitn.it/etype#longitude> "11.599532"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101032> <http://knowdive.disi.unitn.it/etype#code> "PP042101032" .
+<http://knowdive.disi.unitn.it/thf/municipality/022147> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101032> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101032> <http://knowdive.disi.unitn.it/etype#address> "Via Degasperi, 12" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101032> <http://knowdive.disi.unitn.it/etype#latitude> "46.311858"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101032> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101032> <http://knowdive.disi.unitn.it/etype#phone> "0462 508800" .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101033> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101033> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101033> <http://knowdive.disi.unitn.it/etype#code> "PP042101033" .
+<http://knowdive.disi.unitn.it/thf/municipality/022153> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101033> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022153> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101033> <http://knowdive.disi.unitn.it/etype#phone> "0464 582709" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101033> <http://knowdive.disi.unitn.it/etype#longitude> "10.841631"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101033> <http://knowdive.disi.unitn.it/etype#latitude> "45.890707"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101033> <http://knowdive.disi.unitn.it/etype#address> "Via Rosmini, 5/B" .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101034> <http://knowdive.disi.unitn.it/etype#code> "PP042101034" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101034> <http://knowdive.disi.unitn.it/etype#phone> "0464 802159" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101034> <http://knowdive.disi.unitn.it/etype#latitude> "45.889594"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101034> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101034> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022135> .
+<http://knowdive.disi.unitn.it/thf/municipality/022135> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101034> <http://knowdive.disi.unitn.it/etype#longitude> "10.950924"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101034> <http://knowdive.disi.unitn.it/etype#address> "Via Don Chiettini 2" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101034> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101035> <http://knowdive.disi.unitn.it/etype#latitude> "45.883398"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101035> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101035> <http://knowdive.disi.unitn.it/etype#phone> "0464 403156" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101035> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022161> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101035> <http://knowdive.disi.unitn.it/etype#longitude> "11.042005"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101035> <http://knowdive.disi.unitn.it/etype#address> "Corso Verona, 4" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101035> <http://knowdive.disi.unitn.it/etype#code> "PP042101035" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101035> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/municipality/022161> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101036> <http://knowdive.disi.unitn.it/etype#latitude> "45.887996"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101036> <http://knowdive.disi.unitn.it/etype#code> "PP042101036" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101036> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022161> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101036> <http://knowdive.disi.unitn.it/etype#address> "Via Francesco Paoli, 15" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101036> <http://knowdive.disi.unitn.it/etype#longitude> "11.03797"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101036> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101036> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/municipality/022161> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101036> <http://knowdive.disi.unitn.it/etype#phone> "0464 421083" .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101037> <http://knowdive.disi.unitn.it/etype#code> "PP042101037" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101037> <http://knowdive.disi.unitn.it/etype#phone> "0461 220077" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101037> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022172> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101037> <http://knowdive.disi.unitn.it/etype#longitude> "11.258576"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101037> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101037> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/municipality/022172> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101037> <http://knowdive.disi.unitn.it/etype#address> "Fraz. Scancio, 26" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101037> <http://knowdive.disi.unitn.it/etype#latitude> "46.187708"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101038> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101038> <http://knowdive.disi.unitn.it/etype#address> "Via S.Vigilio, 13" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101038> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022179> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101038> <http://knowdive.disi.unitn.it/etype#latitude> "46.103980"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101038> <http://knowdive.disi.unitn.it/etype#code> "PP042101038" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101038> <http://knowdive.disi.unitn.it/etype#longitude> "10.736351"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022179> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101038> <http://knowdive.disi.unitn.it/etype#phone> "0465 803111" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101038> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022183> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101039> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101039> <http://knowdive.disi.unitn.it/etype#longitude> "10.574433"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101039> <http://knowdive.disi.unitn.it/etype#code> "PP042101039" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101039> <http://knowdive.disi.unitn.it/etype#address> "Via Sette Pievi, 22" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101039> <http://knowdive.disi.unitn.it/etype#latitude> "45.846926"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101039> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022183> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101039> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101039> <http://knowdive.disi.unitn.it/etype#phone> "0465 331460" .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101040> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022240> .
+<http://knowdive.disi.unitn.it/thf/municipality/022240> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101040> <http://knowdive.disi.unitn.it/etype#latitude> "46.06623"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101040> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101040> <http://knowdive.disi.unitn.it/etype#phone> "0461 762009" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101040> <http://knowdive.disi.unitn.it/etype#address> "Via Borgo Allocco, 2 Strigno" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101040> <http://knowdive.disi.unitn.it/etype#code> "PP042101040" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101040> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101040> <http://knowdive.disi.unitn.it/etype#longitude> "11.524071"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101041> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101041> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022230> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101041> <http://knowdive.disi.unitn.it/etype#code> "PP042101041" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101041> <http://knowdive.disi.unitn.it/etype#address> "VIA THOMAS A. EDISON, 20" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101041> <http://knowdive.disi.unitn.it/etype#longitude> "11.065975"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101041> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101041> <http://knowdive.disi.unitn.it/etype#phone> "0463 467617" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101041> <http://knowdive.disi.unitn.it/etype#latitude> "46.324779"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022230> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101042> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022199> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101042> <http://knowdive.disi.unitn.it/etype#code> "PP042101042" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101042> <http://knowdive.disi.unitn.it/etype#longitude> "10.7244"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101042> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101042> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101042> <http://knowdive.disi.unitn.it/etype#address> "Via Ospedale 11" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101042> <http://knowdive.disi.unitn.it/etype#phone> "0465 331204" .
+<http://knowdive.disi.unitn.it/thf/municipality/022199> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101042> <http://knowdive.disi.unitn.it/etype#latitude> "46.0413"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022245> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101043> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022245> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101043> <http://knowdive.disi.unitn.it/etype#phone> "0439 764444" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101043> <http://knowdive.disi.unitn.it/etype#latitude> "46.177751"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101043> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101043> <http://knowdive.disi.unitn.it/etype#code> "PP042101043" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101043> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101043> <http://knowdive.disi.unitn.it/etype#longitude> "11.831519"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101043> <http://knowdive.disi.unitn.it/etype#address> "Via Roma 1, Tonadico" .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101044> <http://knowdive.disi.unitn.it/etype#longitude> "11.131951"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101044> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101044> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101044> <http://knowdive.disi.unitn.it/etype#code> "PP042101044" .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101044> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101044> <http://knowdive.disi.unitn.it/etype#phone> "0461 903360" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101044> <http://knowdive.disi.unitn.it/etype#address> "Via Gocciadoro, 82" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101044> <http://knowdive.disi.unitn.it/etype#latitude> "46.055726"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101045> <http://knowdive.disi.unitn.it/etype#code> "PP042101045" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101045> <http://knowdive.disi.unitn.it/etype#address> "Viale Verona CSS" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101045> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101045> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101045> <http://knowdive.disi.unitn.it/etype#latitude> "46.0451"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101045> <http://knowdive.disi.unitn.it/etype#longitude> "11.129"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101045> <http://knowdive.disi.unitn.it/etype#phone> "0461 902265" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101045> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101046> <http://knowdive.disi.unitn.it/etype#phone> "0461 903270" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101046> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101046> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101046> <http://knowdive.disi.unitn.it/etype#latitude> "46.055754"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101046> <http://knowdive.disi.unitn.it/etype#longitude> "11.132084"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101046> <http://knowdive.disi.unitn.it/etype#code> "PP042101046" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101046> <http://knowdive.disi.unitn.it/etype#address> "Largo Medaglie d'Oro 9 Santa Chiara" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101046> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101047> <http://knowdive.disi.unitn.it/etype#address> "Via Pranzelores, 68" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101047> <http://knowdive.disi.unitn.it/etype#latitude> "46.089677"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101047> <http://knowdive.disi.unitn.it/etype#code> "PP042101047" .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101047> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101047> <http://knowdive.disi.unitn.it/etype#longitude> "11.118724"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101047> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101047> <http://knowdive.disi.unitn.it/etype#phone> "0461 830180" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101047> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101048> <http://knowdive.disi.unitn.it/etype#address> "Via Gazzoletti, 15 Laboratorio Adige" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101048> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101048> <http://knowdive.disi.unitn.it/etype#phone> "0461 220077" .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101048> <http://knowdive.disi.unitn.it/etype#latitude> "46.07186"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101048> <http://knowdive.disi.unitn.it/etype#longitude> "11.122106"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101048> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101048> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101048> <http://knowdive.disi.unitn.it/etype#code> "PP042101048" .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101049> <http://knowdive.disi.unitn.it/etype#longitude> "11.121496"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101049> <http://knowdive.disi.unitn.it/etype#phone> "0461 231314" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101049> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101049> <http://knowdive.disi.unitn.it/etype#latitude> "46.063952"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101049> <http://knowdive.disi.unitn.it/etype#code> "PP042101049" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101049> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101049> <http://knowdive.disi.unitn.it/etype#address> "Via XXIV Maggio, 2/3" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101049> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101050> <http://knowdive.disi.unitn.it/etype#longitude> "11.1279"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101050> <http://knowdive.disi.unitn.it/etype#code> "PP042101050" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101050> <http://knowdive.disi.unitn.it/etype#latitude> "46.0617"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101050> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101050> <http://knowdive.disi.unitn.it/etype#address> "Via Malta, 16 Villa Igea" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101050> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101050> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101050> <http://knowdive.disi.unitn.it/etype#phone> "0461 904390" .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101051> <http://knowdive.disi.unitn.it/etype#phone> "0461 810688" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101051> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101051> <http://knowdive.disi.unitn.it/etype#longitude> "11.160766"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101051> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101051> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101051> <http://knowdive.disi.unitn.it/etype#code> "PP042101051" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101051> <http://knowdive.disi.unitn.it/etype#address> "Via della Resistenza, 63 Frazione Povo" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101051> <http://knowdive.disi.unitn.it/etype#latitude> "46.068501"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101052> <http://knowdive.disi.unitn.it/etype#phone> "0464 869145" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101052> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/municipality/022210> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101052> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022210> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101052> <http://knowdive.disi.unitn.it/etype#code> "PP042101052" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101052> <http://knowdive.disi.unitn.it/etype#address> "Fraz. Raossi" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101052> <http://knowdive.disi.unitn.it/etype#longitude> "11.115351"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101052> <http://knowdive.disi.unitn.it/etype#latitude> "45.78228"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101052> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101053> <http://knowdive.disi.unitn.it/etype#code> "PP042101053" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101053> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101053> <http://knowdive.disi.unitn.it/etype#latitude> "46.157125"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101053> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022092> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101053> <http://knowdive.disi.unitn.it/etype#longitude> "11.151591"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101053> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101053> <http://knowdive.disi.unitn.it/etype#phone> "0461 220077" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101053> <http://knowdive.disi.unitn.it/etype#address> "Via S. Antonio, 2 Verla di Giovo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022092> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101054> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101054> <http://knowdive.disi.unitn.it/etype#address> "Via San Giorgio, 3 Vigolo Vattaro" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101054> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022236> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101054> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101054> <http://knowdive.disi.unitn.it/etype#latitude> "46.005254"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022236> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101054> <http://knowdive.disi.unitn.it/etype#code> "PP042101054" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101054> <http://knowdive.disi.unitn.it/etype#phone> "0461 848416" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101054> <http://knowdive.disi.unitn.it/etype#longitude> "11.199321"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022222> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101055> <http://knowdive.disi.unitn.it/etype#latitude> "45.914035"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101055> <http://knowdive.disi.unitn.it/etype#code> "PP042101055" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101055> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022222> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101055> <http://knowdive.disi.unitn.it/etype#longitude> "11.032395"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101055> <http://knowdive.disi.unitn.it/etype#phone> "0464 421083" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101055> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101055> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101055> <http://knowdive.disi.unitn.it/etype#address> "Via Damiano Chiesa, 19" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022035> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101056> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101056> <http://knowdive.disi.unitn.it/etype#phone> "0464 834250" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101056> <http://knowdive.disi.unitn.it/etype#longitude> "11.094128"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101056> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101056> <http://knowdive.disi.unitn.it/etype#latitude> "45.933211"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101056> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022035> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101056> <http://knowdive.disi.unitn.it/etype#address> "Via 3 Novembre 35/2" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101056> <http://knowdive.disi.unitn.it/etype#code> "PP042101056" .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101057> <http://knowdive.disi.unitn.it/etype#address> "Via Bellini, 11" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101057> <http://knowdive.disi.unitn.it/etype#longitude> "11.045661"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101057> <http://knowdive.disi.unitn.it/etype#latitude> "45.897836"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101057> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101057> <http://knowdive.disi.unitn.it/etype#code> "PP042101057" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101057> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022161> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101057> <http://knowdive.disi.unitn.it/etype#phone> "0464 491336" .
+<http://knowdive.disi.unitn.it/thf/municipality/022161> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101057> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101058> <http://knowdive.disi.unitn.it/etype#phone> "0464 461644" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101058> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022224> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101058> <http://knowdive.disi.unitn.it/etype#code> "PP042101058" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101058> <http://knowdive.disi.unitn.it/etype#address> "Via 3 Novembre, 5" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101058> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101058> <http://knowdive.disi.unitn.it/etype#latitude> "45.916594"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022224> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101058> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101058> <http://knowdive.disi.unitn.it/etype#longitude> "11.063544"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101059> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101059> <http://knowdive.disi.unitn.it/etype#longitude> "11.339394"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101059> <http://knowdive.disi.unitn.it/etype#latitude> "46.263027"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101059> <http://knowdive.disi.unitn.it/etype#address> "Piazza Roma, 2" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101059> <http://knowdive.disi.unitn.it/etype#phone> "0462 816013" .
+<http://knowdive.disi.unitn.it/thf/municipality/022040> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101059> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022040> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101059> <http://knowdive.disi.unitn.it/etype#code> "PP042101059" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101059> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101060> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022209> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101060> <http://knowdive.disi.unitn.it/etype#address> "localita Casatta di Valfloriana" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101060> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/municipality/022209> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101060> <http://knowdive.disi.unitn.it/etype#longitude> "11.342535"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101060> <http://knowdive.disi.unitn.it/etype#code> "PP042101060" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101060> <http://knowdive.disi.unitn.it/etype#phone> "0462 910123" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101060> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101060> <http://knowdive.disi.unitn.it/etype#latitude> "46.250290"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101061> <http://knowdive.disi.unitn.it/etype#code> "PP042101061" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101061> <http://knowdive.disi.unitn.it/etype#phone> "0461 220077" .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101061> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101061> <http://knowdive.disi.unitn.it/etype#longitude> "11.069808"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101061> <http://knowdive.disi.unitn.it/etype#address> "Via di Coltura, 138 presso RSA \"Casa Famiglia\", Cadine" .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101061> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101061> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+<http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/PP042101061> <http://knowdive.disi.unitn.it/etype#latitude> "46.090670"^^<http://www.w3.org/2001/XMLSchema#float> .
+

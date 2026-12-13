@@ -1,0 +1,366 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1k9nl6j9ax1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "fixed_OSPEDALI001_near_stops.csv" ;
+	km-dev:modelPublicationTime "1797164059944"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"COD_OSP_OD\"}],[{\"columnName\":\"stop_id\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"facility_iri\"}],[{\"columnName\":\"stop_iri\"}]]" ;
+	km-dev:hasModelLabel "fixed_OSPEDALI001_near_stops.csv" ;
+	km-dev:hasBaseURI "http://localhost:8080/source/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"COD_OSP_OD\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"facility_iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"return \\\"http://knowdive.disi.unitn.it/thf/hospital/\\\" + getValue(\\\"COD_OSP_OD\\\")\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"COD_OSP_OD\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"facility_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"stop_id\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"stop_iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"return \\\"http://knowdive.disi.unitn.it/thf/stop/\\\" + getValue(\\\"stop_id\\\")\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"stop_id\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"stop_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"facility_iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Hospital\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Hospital1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Hospital\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Hospital1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thf:Hospital1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"facility_iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"facility_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"stop_iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Stop\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Stop1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Stop\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Stop1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thf:Stop1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"stop_iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"stop_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#Stop1\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#nearStop\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#Stop\",
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#Hospital1\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#Hospital\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_e2458ba4-acbd-4b5a-a88f-571d5312bea7 a rr:TriplesMap .
+
+_:node1k9nl6j9ax1 km-dev:hasTriplesMap km-dev:TriplesMap_e2458ba4-acbd-4b5a-a88f-571d5312bea7 .
+
+km-dev:TriplesMap_e2458ba4-acbd-4b5a-a88f-571d5312bea7 km-dev:isPartOfMapping _:node1k9nl6j9ax1 .
+
+_:node1k9nl6j9ax2 rr:tableName "fixed_OSPEDALI001_near_stops.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9nl6j9ax1 .
+
+_:node1k9nl6j9ax1 km-dev:hasLogicalTable _:node1k9nl6j9ax2 .
+
+km-dev:TriplesMap_e2458ba4-acbd-4b5a-a88f-571d5312bea7 rr:logicalTable _:node1k9nl6j9ax2 ;
+	rr:subjectMap _:node1k9nl6j9ax3 .
+
+_:node1k9nl6j9ax1 km-dev:hasSubjectMap _:node1k9nl6j9ax3 .
+
+_:node1k9nl6j9ax3 km-dev:isPartOfMapping _:node1k9nl6j9ax1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Hospital1" ;
+	rr:class <http://knowdive.disi.unitn.it/etype#Hospital> ;
+	rr:template "http://knowdive.disi.unitn.it/thf/hospital/{COD_OSP_OD}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_7ce02987-b4b4-4ce4-8069-8b5134590919 rr:predicate <http://knowdive.disi.unitn.it/etype#nearStop> .
+
+km-dev:RefObjectMap_968c1807-0be8-458f-97aa-525a397f6608 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_11dec333-de2b-433f-a4a2-ef79ce988ea0 ;
+	km-dev:isPartOfMapping _:node1k9nl6j9ax1 .
+
+_:node1k9nl6j9ax1 km-dev:hasObjectMap km-dev:RefObjectMap_968c1807-0be8-458f-97aa-525a397f6608 .
+
+km-dev:PredicateObjectMap_7ce02987-b4b4-4ce4-8069-8b5134590919 rr:objectMap km-dev:RefObjectMap_968c1807-0be8-458f-97aa-525a397f6608 .
+
+km-dev:TriplesMap_e2458ba4-acbd-4b5a-a88f-571d5312bea7 rr:predicateObjectMap km-dev:PredicateObjectMap_7ce02987-b4b4-4ce4-8069-8b5134590919 .
+
+km-dev:PredicateObjectMap_7ce02987-b4b4-4ce4-8069-8b5134590919 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nl6j9ax1 .
+
+_:node1k9nl6j9ax1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_7ce02987-b4b4-4ce4-8069-8b5134590919 .
+
+km-dev:TriplesMap_11dec333-de2b-433f-a4a2-ef79ce988ea0 a rr:TriplesMap .
+
+_:node1k9nl6j9ax1 km-dev:hasTriplesMap km-dev:TriplesMap_11dec333-de2b-433f-a4a2-ef79ce988ea0 .
+
+km-dev:TriplesMap_11dec333-de2b-433f-a4a2-ef79ce988ea0 km-dev:isPartOfMapping _:node1k9nl6j9ax1 .
+
+_:node1k9nl6j9ax4 rr:tableName "fixed_OSPEDALI001_near_stops.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9nl6j9ax1 .
+
+_:node1k9nl6j9ax1 km-dev:hasLogicalTable _:node1k9nl6j9ax4 .
+
+km-dev:TriplesMap_11dec333-de2b-433f-a4a2-ef79ce988ea0 rr:logicalTable _:node1k9nl6j9ax4 ;
+	rr:subjectMap _:node1k9nl6j9ax5 .
+
+_:node1k9nl6j9ax1 km-dev:hasSubjectMap _:node1k9nl6j9ax5 .
+
+_:node1k9nl6j9ax5 km-dev:isPartOfMapping _:node1k9nl6j9ax1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Stop1" ;
+	rr:class <http://knowdive.disi.unitn.it/etype#Stop> ;
+	rr:template "http://knowdive.disi.unitn.it/thf/stop/{stop_id}" .

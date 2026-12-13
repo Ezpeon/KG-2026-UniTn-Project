@@ -1,0 +1,420 @@
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1530> .
+<http://knowdive.disi.unitn.it/thf/stop/E1530> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/E1531> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1531> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E3109> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E3109> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E6325> .
+<http://knowdive.disi.unitn.it/thf/stop/E6325> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U272> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U272> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U273> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U273> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U284> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U284> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U3144> .
+<http://knowdive.disi.unitn.it/thf/stop/U3144> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U3155> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U3155> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U338> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U338> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U339> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U339> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U344> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U344> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U351> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U351> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042004> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E910> .
+<http://knowdive.disi.unitn.it/thf/stop/E910> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2609> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042005> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042005> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2609> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E4216> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042005> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042005> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4216> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042005> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/E4493> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042005> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4493> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1893> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/E1893> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2020> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/E2036> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2036> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E3334> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/E3334> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E3872> .
+<http://knowdive.disi.unitn.it/thf/stop/E3872> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/E4091> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4091> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4261> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/E4261> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U1286> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1286> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1289> .
+<http://knowdive.disi.unitn.it/thf/stop/U1289> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U1315> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1315> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U1316> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1316> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U1357> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1357> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1358> .
+<http://knowdive.disi.unitn.it/thf/stop/U1358> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U1444> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1444> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U2391> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2391> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2863> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2863> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2864> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U2864> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2898> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2898> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2986> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2986> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2320> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042007> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2320> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042007> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042007> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E758> .
+<http://knowdive.disi.unitn.it/thf/stop/E758> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042007> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042007> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E829> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042007> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/E829> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1759> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042010> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1759> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042010> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042010> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/E1760> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042010> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1760> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042010> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042010> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1766> .
+<http://knowdive.disi.unitn.it/thf/stop/E1766> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042010> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4040> .
+<http://knowdive.disi.unitn.it/thf/stop/E4040> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042010> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042014> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E14> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042014> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042014> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042014> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2376> .
+<http://knowdive.disi.unitn.it/thf/stop/E2376> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042014> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/E6215> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042014> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E6215> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/E1532> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1532> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1535> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1535> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1808> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1808> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2863> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2863> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U167> .
+<http://knowdive.disi.unitn.it/thf/stop/U167> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U168> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U168> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2518> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U2518> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2673> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2673> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U277> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U277> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U301> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U301> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U347> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U347> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U355> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U355> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U402> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U402> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U450> .
+<http://knowdive.disi.unitn.it/thf/stop/U450> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U451> .
+<http://knowdive.disi.unitn.it/thf/stop/U451> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1758> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042016> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042016> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1758> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042016> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4069> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042016> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/E4069> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E4738> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042016> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4738> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042016> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042018> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042018> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1760> .
+<http://knowdive.disi.unitn.it/thf/stop/E1760> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1154> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/E1154> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2308> .
+<http://knowdive.disi.unitn.it/thf/stop/E2308> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4038> .
+<http://knowdive.disi.unitn.it/thf/stop/E4038> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4041> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/E4041> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4069> .
+<http://knowdive.disi.unitn.it/thf/stop/E4069> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E4738> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4738> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1125> .
+<http://knowdive.disi.unitn.it/thf/stop/E1125> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1181> .
+<http://knowdive.disi.unitn.it/thf/stop/E1181> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/E3331> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E3331> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U1278> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1278> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1376> .
+<http://knowdive.disi.unitn.it/thf/stop/U1376> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U1399> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1399> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1412> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U1412> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U1413> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1413> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2310> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2310> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U2319> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2319> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2322> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2322> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U2869> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2869> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U2884> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2884> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2994> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U2994> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1108> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1108> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1535> .
+<http://knowdive.disi.unitn.it/thf/stop/E1535> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1853> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1853> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2380> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2380> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2863> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2863> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/E537> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E537> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E613> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E613> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U165> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U165> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2405> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U2405> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2518> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U2518> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U277> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U277> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U301> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U301> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U322> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U322> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U323> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/stop/U323> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U386> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U386> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U387> .
+<http://knowdive.disi.unitn.it/thf/stop/U387> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U401> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U401> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U402> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U402> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U408> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U408> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U409> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U409> .
+

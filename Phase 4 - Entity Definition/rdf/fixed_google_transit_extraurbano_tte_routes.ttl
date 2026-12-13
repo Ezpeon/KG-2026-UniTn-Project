@@ -1,0 +1,605 @@
+<http://knowdive.disi.unitn.it/thf/line/E1> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E1> <http://knowdive.disi.unitn.it/etype#name> "B101" .
+<http://knowdive.disi.unitn.it/thf/line/E1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E1> <http://knowdive.disi.unitn.it/etype#code> "E1" .
+
+<http://knowdive.disi.unitn.it/thf/line/E3> <http://knowdive.disi.unitn.it/etype#name> "B102" .
+<http://knowdive.disi.unitn.it/thf/line/E3> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E3> <http://knowdive.disi.unitn.it/etype#code> "E3" .
+
+<http://knowdive.disi.unitn.it/thf/line/E7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E7> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E7> <http://knowdive.disi.unitn.it/etype#name> "B114" .
+<http://knowdive.disi.unitn.it/thf/line/E7> <http://knowdive.disi.unitn.it/etype#code> "E7" .
+
+<http://knowdive.disi.unitn.it/thf/line/E55> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E55> <http://knowdive.disi.unitn.it/etype#name> "B104" .
+<http://knowdive.disi.unitn.it/thf/line/E55> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E55> <http://knowdive.disi.unitn.it/etype#code> "E55" .
+
+<http://knowdive.disi.unitn.it/thf/line/E60> <http://knowdive.disi.unitn.it/etype#name> "B105" .
+<http://knowdive.disi.unitn.it/thf/line/E60> <http://knowdive.disi.unitn.it/etype#code> "E60" .
+<http://knowdive.disi.unitn.it/thf/line/E60> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E60> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E63> <http://knowdive.disi.unitn.it/etype#code> "E63" .
+<http://knowdive.disi.unitn.it/thf/line/E63> <http://knowdive.disi.unitn.it/etype#name> "B121" .
+<http://knowdive.disi.unitn.it/thf/line/E63> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E63> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E65> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E65> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E65> <http://knowdive.disi.unitn.it/etype#name> "B109" .
+<http://knowdive.disi.unitn.it/thf/line/E65> <http://knowdive.disi.unitn.it/etype#code> "E65" .
+
+<http://knowdive.disi.unitn.it/thf/line/E67> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E67> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E67> <http://knowdive.disi.unitn.it/etype#name> "B111" .
+<http://knowdive.disi.unitn.it/thf/line/E67> <http://knowdive.disi.unitn.it/etype#code> "E67" .
+
+<http://knowdive.disi.unitn.it/thf/line/E69> <http://knowdive.disi.unitn.it/etype#code> "E69" .
+<http://knowdive.disi.unitn.it/thf/line/E69> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E69> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E69> <http://knowdive.disi.unitn.it/etype#name> "B402" .
+
+<http://knowdive.disi.unitn.it/thf/line/E71> <http://knowdive.disi.unitn.it/etype#code> "E71" .
+<http://knowdive.disi.unitn.it/thf/line/E71> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E71> <http://knowdive.disi.unitn.it/etype#name> "B201" .
+<http://knowdive.disi.unitn.it/thf/line/E71> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E73> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E73> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E73> <http://knowdive.disi.unitn.it/etype#code> "E73" .
+<http://knowdive.disi.unitn.it/thf/line/E73> <http://knowdive.disi.unitn.it/etype#name> "B216" .
+
+<http://knowdive.disi.unitn.it/thf/line/E76> <http://knowdive.disi.unitn.it/etype#code> "E76" .
+<http://knowdive.disi.unitn.it/thf/line/E76> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E76> <http://knowdive.disi.unitn.it/etype#name> "B202" .
+<http://knowdive.disi.unitn.it/thf/line/E76> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E78> <http://knowdive.disi.unitn.it/etype#code> "E78" .
+<http://knowdive.disi.unitn.it/thf/line/E78> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E78> <http://knowdive.disi.unitn.it/etype#name> "B203" .
+<http://knowdive.disi.unitn.it/thf/line/E78> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E80> <http://knowdive.disi.unitn.it/etype#code> "E80" .
+<http://knowdive.disi.unitn.it/thf/line/E80> <http://knowdive.disi.unitn.it/etype#name> "B206" .
+<http://knowdive.disi.unitn.it/thf/line/E80> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E80> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E84> <http://knowdive.disi.unitn.it/etype#name> "B429" .
+<http://knowdive.disi.unitn.it/thf/line/E84> <http://knowdive.disi.unitn.it/etype#code> "E84" .
+<http://knowdive.disi.unitn.it/thf/line/E84> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E84> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E86> <http://knowdive.disi.unitn.it/etype#name> "B408" .
+<http://knowdive.disi.unitn.it/thf/line/E86> <http://knowdive.disi.unitn.it/etype#code> "E86" .
+<http://knowdive.disi.unitn.it/thf/line/E86> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E86> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E90> <http://knowdive.disi.unitn.it/etype#name> "B415" .
+<http://knowdive.disi.unitn.it/thf/line/E90> <http://knowdive.disi.unitn.it/etype#code> "E90" .
+<http://knowdive.disi.unitn.it/thf/line/E90> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E90> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E92> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E92> <http://knowdive.disi.unitn.it/etype#code> "E92" .
+<http://knowdive.disi.unitn.it/thf/line/E92> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E92> <http://knowdive.disi.unitn.it/etype#name> "B431" .
+
+<http://knowdive.disi.unitn.it/thf/line/E94> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E94> <http://knowdive.disi.unitn.it/etype#name> "B413" .
+<http://knowdive.disi.unitn.it/thf/line/E94> <http://knowdive.disi.unitn.it/etype#code> "E94" .
+<http://knowdive.disi.unitn.it/thf/line/E94> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E96> <http://knowdive.disi.unitn.it/etype#code> "E96" .
+<http://knowdive.disi.unitn.it/thf/line/E96> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E96> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E96> <http://knowdive.disi.unitn.it/etype#name> "B428" .
+
+<http://knowdive.disi.unitn.it/thf/line/E98> <http://knowdive.disi.unitn.it/etype#name> "B410" .
+<http://knowdive.disi.unitn.it/thf/line/E98> <http://knowdive.disi.unitn.it/etype#code> "E98" .
+<http://knowdive.disi.unitn.it/thf/line/E98> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E98> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E102> <http://knowdive.disi.unitn.it/etype#name> "B501" .
+<http://knowdive.disi.unitn.it/thf/line/E102> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E102> <http://knowdive.disi.unitn.it/etype#code> "E102" .
+<http://knowdive.disi.unitn.it/thf/line/E102> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E106> <http://knowdive.disi.unitn.it/etype#code> "E106" .
+<http://knowdive.disi.unitn.it/thf/line/E106> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E106> <http://knowdive.disi.unitn.it/etype#name> "B504" .
+<http://knowdive.disi.unitn.it/thf/line/E106> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E108> <http://knowdive.disi.unitn.it/etype#code> "E108" .
+<http://knowdive.disi.unitn.it/thf/line/E108> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E108> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E108> <http://knowdive.disi.unitn.it/etype#name> "B512" .
+
+<http://knowdive.disi.unitn.it/thf/line/E110> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E110> <http://knowdive.disi.unitn.it/etype#name> "B301" .
+<http://knowdive.disi.unitn.it/thf/line/E110> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E110> <http://knowdive.disi.unitn.it/etype#code> "E110" .
+
+<http://knowdive.disi.unitn.it/thf/line/E116> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E116> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E116> <http://knowdive.disi.unitn.it/etype#code> "E116" .
+<http://knowdive.disi.unitn.it/thf/line/E116> <http://knowdive.disi.unitn.it/etype#name> "B506" .
+
+<http://knowdive.disi.unitn.it/thf/line/E117> <http://knowdive.disi.unitn.it/etype#code> "E117" .
+<http://knowdive.disi.unitn.it/thf/line/E117> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E117> <http://knowdive.disi.unitn.it/etype#name> "B112" .
+<http://knowdive.disi.unitn.it/thf/line/E117> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E120> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E120> <http://knowdive.disi.unitn.it/etype#code> "E120" .
+<http://knowdive.disi.unitn.it/thf/line/E120> <http://knowdive.disi.unitn.it/etype#name> "B103" .
+<http://knowdive.disi.unitn.it/thf/line/E120> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E123> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E123> <http://knowdive.disi.unitn.it/etype#name> "B514" .
+<http://knowdive.disi.unitn.it/thf/line/E123> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E123> <http://knowdive.disi.unitn.it/etype#code> "E123" .
+
+<http://knowdive.disi.unitn.it/thf/line/E130> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E130> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E130> <http://knowdive.disi.unitn.it/etype#code> "E130" .
+<http://knowdive.disi.unitn.it/thf/line/E130> <http://knowdive.disi.unitn.it/etype#name> "B122" .
+
+<http://knowdive.disi.unitn.it/thf/line/E132> <http://knowdive.disi.unitn.it/etype#code> "E132" .
+<http://knowdive.disi.unitn.it/thf/line/E132> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E132> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E132> <http://knowdive.disi.unitn.it/etype#name> "B409" .
+
+<http://knowdive.disi.unitn.it/thf/line/E134> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E134> <http://knowdive.disi.unitn.it/etype#name> "B205" .
+<http://knowdive.disi.unitn.it/thf/line/E134> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E134> <http://knowdive.disi.unitn.it/etype#code> "E134" .
+
+<http://knowdive.disi.unitn.it/thf/line/E136> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E136> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E136> <http://knowdive.disi.unitn.it/etype#code> "E136" .
+<http://knowdive.disi.unitn.it/thf/line/E136> <http://knowdive.disi.unitn.it/etype#name> "B113" .
+
+<http://knowdive.disi.unitn.it/thf/line/E138> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E138> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E138> <http://knowdive.disi.unitn.it/etype#code> "E138" .
+<http://knowdive.disi.unitn.it/thf/line/E138> <http://knowdive.disi.unitn.it/etype#name> "B404" .
+
+<http://knowdive.disi.unitn.it/thf/line/E151> <http://knowdive.disi.unitn.it/etype#code> "E151" .
+<http://knowdive.disi.unitn.it/thf/line/E151> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E151> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E151> <http://knowdive.disi.unitn.it/etype#name> "B116" .
+
+<http://knowdive.disi.unitn.it/thf/line/E153> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E153> <http://knowdive.disi.unitn.it/etype#name> "B211" .
+<http://knowdive.disi.unitn.it/thf/line/E153> <http://knowdive.disi.unitn.it/etype#code> "E153" .
+<http://knowdive.disi.unitn.it/thf/line/E153> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E155> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E155> <http://knowdive.disi.unitn.it/etype#name> "B210" .
+<http://knowdive.disi.unitn.it/thf/line/E155> <http://knowdive.disi.unitn.it/etype#code> "E155" .
+<http://knowdive.disi.unitn.it/thf/line/E155> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E157> <http://knowdive.disi.unitn.it/etype#name> "B215" .
+<http://knowdive.disi.unitn.it/thf/line/E157> <http://knowdive.disi.unitn.it/etype#code> "E157" .
+<http://knowdive.disi.unitn.it/thf/line/E157> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E157> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E159> <http://knowdive.disi.unitn.it/etype#code> "E159" .
+<http://knowdive.disi.unitn.it/thf/line/E159> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E159> <http://knowdive.disi.unitn.it/etype#name> "B209" .
+<http://knowdive.disi.unitn.it/thf/line/E159> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E161> <http://knowdive.disi.unitn.it/etype#name> "B208" .
+<http://knowdive.disi.unitn.it/thf/line/E161> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E161> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E161> <http://knowdive.disi.unitn.it/etype#code> "E161" .
+
+<http://knowdive.disi.unitn.it/thf/line/E164> <http://knowdive.disi.unitn.it/etype#name> "B213" .
+<http://knowdive.disi.unitn.it/thf/line/E164> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E164> <http://knowdive.disi.unitn.it/etype#code> "E164" .
+<http://knowdive.disi.unitn.it/thf/line/E164> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E167> <http://knowdive.disi.unitn.it/etype#name> "B212" .
+<http://knowdive.disi.unitn.it/thf/line/E167> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E167> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E167> <http://knowdive.disi.unitn.it/etype#code> "E167" .
+
+<http://knowdive.disi.unitn.it/thf/line/E169> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E169> <http://knowdive.disi.unitn.it/etype#name> "B406" .
+<http://knowdive.disi.unitn.it/thf/line/E169> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E169> <http://knowdive.disi.unitn.it/etype#code> "E169" .
+
+<http://knowdive.disi.unitn.it/thf/line/E171> <http://knowdive.disi.unitn.it/etype#code> "E171" .
+<http://knowdive.disi.unitn.it/thf/line/E171> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E171> <http://knowdive.disi.unitn.it/etype#name> "B214" .
+<http://knowdive.disi.unitn.it/thf/line/E171> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E175> <http://knowdive.disi.unitn.it/etype#name> "B204" .
+<http://knowdive.disi.unitn.it/thf/line/E175> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E175> <http://knowdive.disi.unitn.it/etype#code> "E175" .
+<http://knowdive.disi.unitn.it/thf/line/E175> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E177> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E177> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E177> <http://knowdive.disi.unitn.it/etype#name> "B418" .
+<http://knowdive.disi.unitn.it/thf/line/E177> <http://knowdive.disi.unitn.it/etype#code> "E177" .
+
+<http://knowdive.disi.unitn.it/thf/line/E179> <http://knowdive.disi.unitn.it/etype#name> "B417" .
+<http://knowdive.disi.unitn.it/thf/line/E179> <http://knowdive.disi.unitn.it/etype#code> "E179" .
+<http://knowdive.disi.unitn.it/thf/line/E179> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E179> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E181> <http://knowdive.disi.unitn.it/etype#code> "E181" .
+<http://knowdive.disi.unitn.it/thf/line/E181> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E181> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E181> <http://knowdive.disi.unitn.it/etype#name> "B302" .
+
+<http://knowdive.disi.unitn.it/thf/line/E184> <http://knowdive.disi.unitn.it/etype#code> "E184" .
+<http://knowdive.disi.unitn.it/thf/line/E184> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E184> <http://knowdive.disi.unitn.it/etype#name> "B407" .
+<http://knowdive.disi.unitn.it/thf/line/E184> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E186> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E186> <http://knowdive.disi.unitn.it/etype#code> "E186" .
+<http://knowdive.disi.unitn.it/thf/line/E186> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E186> <http://knowdive.disi.unitn.it/etype#name> "B303" .
+
+<http://knowdive.disi.unitn.it/thf/line/E188> <http://knowdive.disi.unitn.it/etype#name> "B423" .
+<http://knowdive.disi.unitn.it/thf/line/E188> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E188> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E188> <http://knowdive.disi.unitn.it/etype#code> "E188" .
+
+<http://knowdive.disi.unitn.it/thf/line/E194> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E194> <http://knowdive.disi.unitn.it/etype#code> "E194" .
+<http://knowdive.disi.unitn.it/thf/line/E194> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E194> <http://knowdive.disi.unitn.it/etype#name> "B311" .
+
+<http://knowdive.disi.unitn.it/thf/line/E196> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E196> <http://knowdive.disi.unitn.it/etype#code> "E196" .
+<http://knowdive.disi.unitn.it/thf/line/E196> <http://knowdive.disi.unitn.it/etype#name> "B306" .
+<http://knowdive.disi.unitn.it/thf/line/E196> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E198> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E198> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E198> <http://knowdive.disi.unitn.it/etype#name> "B315" .
+<http://knowdive.disi.unitn.it/thf/line/E198> <http://knowdive.disi.unitn.it/etype#code> "E198" .
+
+<http://knowdive.disi.unitn.it/thf/line/E200> <http://knowdive.disi.unitn.it/etype#code> "E200" .
+<http://knowdive.disi.unitn.it/thf/line/E200> <http://knowdive.disi.unitn.it/etype#name> "B307" .
+<http://knowdive.disi.unitn.it/thf/line/E200> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E200> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E203> <http://knowdive.disi.unitn.it/etype#name> "B314" .
+<http://knowdive.disi.unitn.it/thf/line/E203> <http://knowdive.disi.unitn.it/etype#code> "E203" .
+<http://knowdive.disi.unitn.it/thf/line/E203> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E203> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E215> <http://knowdive.disi.unitn.it/etype#code> "E215" .
+<http://knowdive.disi.unitn.it/thf/line/E215> <http://knowdive.disi.unitn.it/etype#name> "B312" .
+<http://knowdive.disi.unitn.it/thf/line/E215> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E215> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E220> <http://knowdive.disi.unitn.it/etype#code> "E220" .
+<http://knowdive.disi.unitn.it/thf/line/E220> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E220> <http://knowdive.disi.unitn.it/etype#name> "B310" .
+<http://knowdive.disi.unitn.it/thf/line/E220> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E227> <http://knowdive.disi.unitn.it/etype#code> "E227" .
+<http://knowdive.disi.unitn.it/thf/line/E227> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E227> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E227> <http://knowdive.disi.unitn.it/etype#name> "B507" .
+
+<http://knowdive.disi.unitn.it/thf/line/E229> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E229> <http://knowdive.disi.unitn.it/etype#code> "E229" .
+<http://knowdive.disi.unitn.it/thf/line/E229> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E229> <http://knowdive.disi.unitn.it/etype#name> "B230" .
+
+<http://knowdive.disi.unitn.it/thf/line/E231> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E231> <http://knowdive.disi.unitn.it/etype#name> "B305" .
+<http://knowdive.disi.unitn.it/thf/line/E231> <http://knowdive.disi.unitn.it/etype#code> "E231" .
+<http://knowdive.disi.unitn.it/thf/line/E231> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E233> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E233> <http://knowdive.disi.unitn.it/etype#name> "B319" .
+<http://knowdive.disi.unitn.it/thf/line/E233> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E233> <http://knowdive.disi.unitn.it/etype#code> "E233" .
+
+<http://knowdive.disi.unitn.it/thf/line/E235> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E235> <http://knowdive.disi.unitn.it/etype#name> "B318" .
+<http://knowdive.disi.unitn.it/thf/line/E235> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E235> <http://knowdive.disi.unitn.it/etype#code> "E235" .
+
+<http://knowdive.disi.unitn.it/thf/line/E248> <http://knowdive.disi.unitn.it/etype#code> "E248" .
+<http://knowdive.disi.unitn.it/thf/line/E248> <http://knowdive.disi.unitn.it/etype#name> "B503" .
+<http://knowdive.disi.unitn.it/thf/line/E248> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E248> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E300> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E300> <http://knowdive.disi.unitn.it/etype#name> "B115" .
+<http://knowdive.disi.unitn.it/thf/line/E300> <http://knowdive.disi.unitn.it/etype#code> "E300" .
+<http://knowdive.disi.unitn.it/thf/line/E300> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E309> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E309> <http://knowdive.disi.unitn.it/etype#code> "E309" .
+<http://knowdive.disi.unitn.it/thf/line/E309> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E309> <http://knowdive.disi.unitn.it/etype#name> "B425" .
+
+<http://knowdive.disi.unitn.it/thf/line/E311> <http://knowdive.disi.unitn.it/etype#name> "B511" .
+<http://knowdive.disi.unitn.it/thf/line/E311> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E311> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E311> <http://knowdive.disi.unitn.it/etype#code> "E311" .
+
+<http://knowdive.disi.unitn.it/thf/line/E316> <http://knowdive.disi.unitn.it/etype#code> "E316" .
+<http://knowdive.disi.unitn.it/thf/line/E316> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E316> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E316> <http://knowdive.disi.unitn.it/etype#name> "B123" .
+
+<http://knowdive.disi.unitn.it/thf/line/E322> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E322> <http://knowdive.disi.unitn.it/etype#name> "B218" .
+<http://knowdive.disi.unitn.it/thf/line/E322> <http://knowdive.disi.unitn.it/etype#code> "E322" .
+<http://knowdive.disi.unitn.it/thf/line/E322> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E324> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E324> <http://knowdive.disi.unitn.it/etype#name> "B640" .
+<http://knowdive.disi.unitn.it/thf/line/E324> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E324> <http://knowdive.disi.unitn.it/etype#code> "E324" .
+
+<http://knowdive.disi.unitn.it/thf/line/E326> <http://knowdive.disi.unitn.it/etype#code> "E326" .
+<http://knowdive.disi.unitn.it/thf/line/E326> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E326> <http://knowdive.disi.unitn.it/etype#name> "B642" .
+<http://knowdive.disi.unitn.it/thf/line/E326> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E328> <http://knowdive.disi.unitn.it/etype#name> "B644" .
+<http://knowdive.disi.unitn.it/thf/line/E328> <http://knowdive.disi.unitn.it/etype#code> "E328" .
+<http://knowdive.disi.unitn.it/thf/line/E328> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E328> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E330> <http://knowdive.disi.unitn.it/etype#code> "E330" .
+<http://knowdive.disi.unitn.it/thf/line/E330> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E330> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E330> <http://knowdive.disi.unitn.it/etype#name> "B641" .
+
+<http://knowdive.disi.unitn.it/thf/line/E332> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E332> <http://knowdive.disi.unitn.it/etype#code> "E332" .
+<http://knowdive.disi.unitn.it/thf/line/E332> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E332> <http://knowdive.disi.unitn.it/etype#name> "B646" .
+
+<http://knowdive.disi.unitn.it/thf/line/E334> <http://knowdive.disi.unitn.it/etype#name> "B643" .
+<http://knowdive.disi.unitn.it/thf/line/E334> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E334> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E334> <http://knowdive.disi.unitn.it/etype#code> "E334" .
+
+<http://knowdive.disi.unitn.it/thf/line/E336> <http://knowdive.disi.unitn.it/etype#code> "E336" .
+<http://knowdive.disi.unitn.it/thf/line/E336> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E336> <http://knowdive.disi.unitn.it/etype#name> "B645" .
+<http://knowdive.disi.unitn.it/thf/line/E336> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E340> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E340> <http://knowdive.disi.unitn.it/etype#name> "B107" .
+<http://knowdive.disi.unitn.it/thf/line/E340> <http://knowdive.disi.unitn.it/etype#code> "E340" .
+<http://knowdive.disi.unitn.it/thf/line/E340> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E343> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E343> <http://knowdive.disi.unitn.it/etype#code> "E343" .
+<http://knowdive.disi.unitn.it/thf/line/E343> <http://knowdive.disi.unitn.it/etype#name> "B106" .
+<http://knowdive.disi.unitn.it/thf/line/E343> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E345> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E345> <http://knowdive.disi.unitn.it/etype#name> "B611" .
+<http://knowdive.disi.unitn.it/thf/line/E345> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E345> <http://knowdive.disi.unitn.it/etype#code> "E345" .
+
+<http://knowdive.disi.unitn.it/thf/line/E352> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E352> <http://knowdive.disi.unitn.it/etype#code> "E352" .
+<http://knowdive.disi.unitn.it/thf/line/E352> <http://knowdive.disi.unitn.it/etype#name> "R35" .
+<http://knowdive.disi.unitn.it/thf/line/E352> <http://knowdive.disi.unitn.it/etype#mode> "rail" .
+
+<http://knowdive.disi.unitn.it/thf/line/E354> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E354> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E354> <http://knowdive.disi.unitn.it/etype#code> "E354" .
+<http://knowdive.disi.unitn.it/thf/line/E354> <http://knowdive.disi.unitn.it/etype#name> "B624" .
+
+<http://knowdive.disi.unitn.it/thf/line/E357> <http://knowdive.disi.unitn.it/etype#name> "B634" .
+<http://knowdive.disi.unitn.it/thf/line/E357> <http://knowdive.disi.unitn.it/etype#code> "E357" .
+<http://knowdive.disi.unitn.it/thf/line/E357> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E357> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E364> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E364> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E364> <http://knowdive.disi.unitn.it/etype#name> "B632" .
+<http://knowdive.disi.unitn.it/thf/line/E364> <http://knowdive.disi.unitn.it/etype#code> "E364" .
+
+<http://knowdive.disi.unitn.it/thf/line/E366> <http://knowdive.disi.unitn.it/etype#code> "E366" .
+<http://knowdive.disi.unitn.it/thf/line/E366> <http://knowdive.disi.unitn.it/etype#name> "B620" .
+<http://knowdive.disi.unitn.it/thf/line/E366> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E366> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E368> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E368> <http://knowdive.disi.unitn.it/etype#code> "E368" .
+<http://knowdive.disi.unitn.it/thf/line/E368> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E368> <http://knowdive.disi.unitn.it/etype#name> "B627" .
+
+<http://knowdive.disi.unitn.it/thf/line/E371> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E371> <http://knowdive.disi.unitn.it/etype#code> "E371" .
+<http://knowdive.disi.unitn.it/thf/line/E371> <http://knowdive.disi.unitn.it/etype#name> "B631" .
+<http://knowdive.disi.unitn.it/thf/line/E371> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E375> <http://knowdive.disi.unitn.it/etype#name> "B630" .
+<http://knowdive.disi.unitn.it/thf/line/E375> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E375> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E375> <http://knowdive.disi.unitn.it/etype#code> "E375" .
+
+<http://knowdive.disi.unitn.it/thf/line/E378> <http://knowdive.disi.unitn.it/etype#name> "B633" .
+<http://knowdive.disi.unitn.it/thf/line/E378> <http://knowdive.disi.unitn.it/etype#code> "E378" .
+<http://knowdive.disi.unitn.it/thf/line/E378> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E378> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E395> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E395> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E395> <http://knowdive.disi.unitn.it/etype#code> "E395" .
+<http://knowdive.disi.unitn.it/thf/line/E395> <http://knowdive.disi.unitn.it/etype#name> "B615" .
+
+<http://knowdive.disi.unitn.it/thf/line/E397> <http://knowdive.disi.unitn.it/etype#code> "E397" .
+<http://knowdive.disi.unitn.it/thf/line/E397> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E397> <http://knowdive.disi.unitn.it/etype#name> "B623" .
+<http://knowdive.disi.unitn.it/thf/line/E397> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E401> <http://knowdive.disi.unitn.it/etype#name> "B625" .
+<http://knowdive.disi.unitn.it/thf/line/E401> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E401> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E401> <http://knowdive.disi.unitn.it/etype#code> "E401" .
+
+<http://knowdive.disi.unitn.it/thf/line/E417> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E417> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E417> <http://knowdive.disi.unitn.it/etype#name> "B863" .
+<http://knowdive.disi.unitn.it/thf/line/E417> <http://knowdive.disi.unitn.it/etype#code> "E417" .
+
+<http://knowdive.disi.unitn.it/thf/line/E420> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E420> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E420> <http://knowdive.disi.unitn.it/etype#code> "E420" .
+<http://knowdive.disi.unitn.it/thf/line/E420> <http://knowdive.disi.unitn.it/etype#name> "B861" .
+
+<http://knowdive.disi.unitn.it/thf/line/E423> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E423> <http://knowdive.disi.unitn.it/etype#code> "E423" .
+<http://knowdive.disi.unitn.it/thf/line/E423> <http://knowdive.disi.unitn.it/etype#name> "B862" .
+<http://knowdive.disi.unitn.it/thf/line/E423> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E494> <http://knowdive.disi.unitn.it/etype#code> "E494" .
+<http://knowdive.disi.unitn.it/thf/line/E494> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E494> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E494> <http://knowdive.disi.unitn.it/etype#name> "B403" .
+
+<http://knowdive.disi.unitn.it/thf/line/E503> <http://knowdive.disi.unitn.it/etype#code> "E503" .
+<http://knowdive.disi.unitn.it/thf/line/E503> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E503> <http://knowdive.disi.unitn.it/etype#name> "B335" .
+<http://knowdive.disi.unitn.it/thf/line/E503> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E507> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E507> <http://knowdive.disi.unitn.it/etype#code> "E507" .
+<http://knowdive.disi.unitn.it/thf/line/E507> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E507> <http://knowdive.disi.unitn.it/etype#name> "B334" .
+
+<http://knowdive.disi.unitn.it/thf/line/E520> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E520> <http://knowdive.disi.unitn.it/etype#code> "E520" .
+<http://knowdive.disi.unitn.it/thf/line/E520> <http://knowdive.disi.unitn.it/etype#name> "B401" .
+<http://knowdive.disi.unitn.it/thf/line/E520> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E522> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E522> <http://knowdive.disi.unitn.it/etype#code> "E522" .
+<http://knowdive.disi.unitn.it/thf/line/E522> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E522> <http://knowdive.disi.unitn.it/etype#name> "B405" .
+
+<http://knowdive.disi.unitn.it/thf/line/E526> <http://knowdive.disi.unitn.it/etype#code> "E526" .
+<http://knowdive.disi.unitn.it/thf/line/E526> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E526> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E526> <http://knowdive.disi.unitn.it/etype#name> "B329" .
+
+<http://knowdive.disi.unitn.it/thf/line/E549> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E549> <http://knowdive.disi.unitn.it/etype#code> "E549" .
+<http://knowdive.disi.unitn.it/thf/line/E549> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E549> <http://knowdive.disi.unitn.it/etype#name> "B461" .
+
+<http://knowdive.disi.unitn.it/thf/line/E551> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E551> <http://knowdive.disi.unitn.it/etype#name> "B462" .
+<http://knowdive.disi.unitn.it/thf/line/E551> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E551> <http://knowdive.disi.unitn.it/etype#code> "E551" .
+
+<http://knowdive.disi.unitn.it/thf/line/E552> <http://knowdive.disi.unitn.it/etype#code> "E552" .
+<http://knowdive.disi.unitn.it/thf/line/E552> <http://knowdive.disi.unitn.it/etype#name> "B466" .
+<http://knowdive.disi.unitn.it/thf/line/E552> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E552> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E554> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E554> <http://knowdive.disi.unitn.it/etype#code> "E554" .
+<http://knowdive.disi.unitn.it/thf/line/E554> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E554> <http://knowdive.disi.unitn.it/etype#name> "B464" .
+
+<http://knowdive.disi.unitn.it/thf/line/E556> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E556> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E556> <http://knowdive.disi.unitn.it/etype#name> "B463" .
+<http://knowdive.disi.unitn.it/thf/line/E556> <http://knowdive.disi.unitn.it/etype#code> "E556" .
+
+<http://knowdive.disi.unitn.it/thf/line/E562> <http://knowdive.disi.unitn.it/etype#name> "B465" .
+<http://knowdive.disi.unitn.it/thf/line/E562> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E562> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E562> <http://knowdive.disi.unitn.it/etype#code> "E562" .
+
+<http://knowdive.disi.unitn.it/thf/line/E567> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E567> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E567> <http://knowdive.disi.unitn.it/etype#code> "E567" .
+<http://knowdive.disi.unitn.it/thf/line/E567> <http://knowdive.disi.unitn.it/etype#name> "B328" .
+
+<http://knowdive.disi.unitn.it/thf/line/E580> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E580> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E580> <http://knowdive.disi.unitn.it/etype#code> "E580" .
+<http://knowdive.disi.unitn.it/thf/line/E580> <http://knowdive.disi.unitn.it/etype#name> "B336" .
+
+<http://knowdive.disi.unitn.it/thf/line/E604> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E604> <http://knowdive.disi.unitn.it/etype#name> "B120" .
+<http://knowdive.disi.unitn.it/thf/line/E604> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E604> <http://knowdive.disi.unitn.it/etype#code> "E604" .
+
+<http://knowdive.disi.unitn.it/thf/line/E618> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E618> <http://knowdive.disi.unitn.it/etype#code> "E618" .
+<http://knowdive.disi.unitn.it/thf/line/E618> <http://knowdive.disi.unitn.it/etype#name> "B503" .
+<http://knowdive.disi.unitn.it/thf/line/E618> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E634> <http://knowdive.disi.unitn.it/etype#name> "B332" .
+<http://knowdive.disi.unitn.it/thf/line/E634> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E634> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E634> <http://knowdive.disi.unitn.it/etype#code> "E634" .
+
+<http://knowdive.disi.unitn.it/thf/line/E636> <http://knowdive.disi.unitn.it/etype#code> "E636" .
+<http://knowdive.disi.unitn.it/thf/line/E636> <http://knowdive.disi.unitn.it/etype#name> "B231" .
+<http://knowdive.disi.unitn.it/thf/line/E636> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E636> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/E638> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E638> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E638> <http://knowdive.disi.unitn.it/etype#code> "E638" .
+<http://knowdive.disi.unitn.it/thf/line/E638> <http://knowdive.disi.unitn.it/etype#name> "B140" .
+
+<http://knowdive.disi.unitn.it/thf/line/E640> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E640> <http://knowdive.disi.unitn.it/etype#code> "E640" .
+<http://knowdive.disi.unitn.it/thf/line/E640> <http://knowdive.disi.unitn.it/etype#name> "B468" .
+<http://knowdive.disi.unitn.it/thf/line/E640> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E647> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E647> <http://knowdive.disi.unitn.it/etype#name> "B511" .
+<http://knowdive.disi.unitn.it/thf/line/E647> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E647> <http://knowdive.disi.unitn.it/etype#code> "E647" .
+
+<http://knowdive.disi.unitn.it/thf/line/E665> <http://knowdive.disi.unitn.it/etype#code> "E665" .
+<http://knowdive.disi.unitn.it/thf/line/E665> <http://knowdive.disi.unitn.it/etype#name> "B221" .
+<http://knowdive.disi.unitn.it/thf/line/E665> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E665> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/E672> <http://knowdive.disi.unitn.it/etype#code> "E672" .
+<http://knowdive.disi.unitn.it/thf/line/E672> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E672> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E672> <http://knowdive.disi.unitn.it/etype#name> "B869" .
+
+<http://knowdive.disi.unitn.it/thf/line/E687> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E687> <http://knowdive.disi.unitn.it/etype#code> "E687" .
+<http://knowdive.disi.unitn.it/thf/line/E687> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E687> <http://knowdive.disi.unitn.it/etype#name> "B261" .
+
+<http://knowdive.disi.unitn.it/thf/line/E703> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E703> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E703> <http://knowdive.disi.unitn.it/etype#code> "E703" .
+<http://knowdive.disi.unitn.it/thf/line/E703> <http://knowdive.disi.unitn.it/etype#name> "B621" .
+
+<http://knowdive.disi.unitn.it/thf/line/E713> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E713> <http://knowdive.disi.unitn.it/etype#name> "B601" .
+<http://knowdive.disi.unitn.it/thf/line/E713> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E713> <http://knowdive.disi.unitn.it/etype#code> "E713" .
+
+<http://knowdive.disi.unitn.it/thf/line/E717> <http://knowdive.disi.unitn.it/etype#code> "E717" .
+<http://knowdive.disi.unitn.it/thf/line/E717> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/E717> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/E717> <http://knowdive.disi.unitn.it/etype#name> "B450" .
+

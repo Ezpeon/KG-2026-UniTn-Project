@@ -1,0 +1,366 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1k9nlkr8cx1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "fixed_PARAFARM001_near_stops.csv" ;
+	km-dev:modelPublicationTime "1797164526859"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"stop_id\"}],[{\"columnName\":\"COD_PARAFARMACIA_OD\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"stop_iri\"}],[{\"columnName\":\"facility_iri\"}]]" ;
+	km-dev:hasModelLabel "fixed_PARAFARM001_near_stops.csv" ;
+	km-dev:hasBaseURI "http://localhost:8080/source/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"COD_PARAFARMACIA_OD\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"facility_iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"return \\\"http://knowdive.disi.unitn.it/thf/parapharmacy/\\\" + getValue(\\\"COD_PARAFARMACIA_OD\\\")\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"COD_PARAFARMACIA_OD\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"facility_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"stop_id\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"stop_iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"return \\\"http://knowdive.disi.unitn.it/thf/stop/\\\" + getValue(\\\"stop_id\\\")\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"stop_id\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"stop_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"facility_iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thf:Parapharmacy1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"facility_iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"facility_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"stop_iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Stop\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Stop1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Stop\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Stop1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thf:Stop1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"stop_iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"stop_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#Stop1\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#nearStop\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#Stop\",
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy1\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_d7c14d9d-2d78-46ee-ae02-47b11694de03 a rr:TriplesMap .
+
+_:node1k9nlkr8cx1 km-dev:hasTriplesMap km-dev:TriplesMap_d7c14d9d-2d78-46ee-ae02-47b11694de03 .
+
+km-dev:TriplesMap_d7c14d9d-2d78-46ee-ae02-47b11694de03 km-dev:isPartOfMapping _:node1k9nlkr8cx1 .
+
+_:node1k9nlkr8cx2 rr:tableName "fixed_PARAFARM001_near_stops.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9nlkr8cx1 .
+
+_:node1k9nlkr8cx1 km-dev:hasLogicalTable _:node1k9nlkr8cx2 .
+
+km-dev:TriplesMap_d7c14d9d-2d78-46ee-ae02-47b11694de03 rr:logicalTable _:node1k9nlkr8cx2 ;
+	rr:subjectMap _:node1k9nlkr8cx3 .
+
+_:node1k9nlkr8cx1 km-dev:hasSubjectMap _:node1k9nlkr8cx3 .
+
+_:node1k9nlkr8cx3 km-dev:isPartOfMapping _:node1k9nlkr8cx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Parapharmacy1" ;
+	rr:class <http://knowdive.disi.unitn.it/etype#Parapharmacy> ;
+	rr:template "http://knowdive.disi.unitn.it/thf/parapharmacy/{COD_PARAFARMACIA_OD}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_171474b4-6104-4ff5-bd63-44a3db77db9e rr:predicate <http://knowdive.disi.unitn.it/etype#nearStop> .
+
+km-dev:RefObjectMap_ae85f9ab-b3d7-4d60-8f54-4cb29f5a668d a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_494660b5-49d5-401f-bb10-e9a4c88bca34 ;
+	km-dev:isPartOfMapping _:node1k9nlkr8cx1 .
+
+_:node1k9nlkr8cx1 km-dev:hasObjectMap km-dev:RefObjectMap_ae85f9ab-b3d7-4d60-8f54-4cb29f5a668d .
+
+km-dev:PredicateObjectMap_171474b4-6104-4ff5-bd63-44a3db77db9e rr:objectMap km-dev:RefObjectMap_ae85f9ab-b3d7-4d60-8f54-4cb29f5a668d .
+
+km-dev:TriplesMap_d7c14d9d-2d78-46ee-ae02-47b11694de03 rr:predicateObjectMap km-dev:PredicateObjectMap_171474b4-6104-4ff5-bd63-44a3db77db9e .
+
+km-dev:PredicateObjectMap_171474b4-6104-4ff5-bd63-44a3db77db9e a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nlkr8cx1 .
+
+_:node1k9nlkr8cx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_171474b4-6104-4ff5-bd63-44a3db77db9e .
+
+km-dev:TriplesMap_494660b5-49d5-401f-bb10-e9a4c88bca34 a rr:TriplesMap .
+
+_:node1k9nlkr8cx1 km-dev:hasTriplesMap km-dev:TriplesMap_494660b5-49d5-401f-bb10-e9a4c88bca34 .
+
+km-dev:TriplesMap_494660b5-49d5-401f-bb10-e9a4c88bca34 km-dev:isPartOfMapping _:node1k9nlkr8cx1 .
+
+_:node1k9nlkr8cx4 rr:tableName "fixed_PARAFARM001_near_stops.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9nlkr8cx1 .
+
+_:node1k9nlkr8cx1 km-dev:hasLogicalTable _:node1k9nlkr8cx4 .
+
+km-dev:TriplesMap_494660b5-49d5-401f-bb10-e9a4c88bca34 rr:logicalTable _:node1k9nlkr8cx4 ;
+	rr:subjectMap _:node1k9nlkr8cx5 .
+
+_:node1k9nlkr8cx1 km-dev:hasSubjectMap _:node1k9nlkr8cx5 .
+
+_:node1k9nlkr8cx5 km-dev:isPartOfMapping _:node1k9nlkr8cx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Stop1" ;
+	rr:class <http://knowdive.disi.unitn.it/etype#Stop> ;
+	rr:template "http://knowdive.disi.unitn.it/thf/stop/{stop_id}" .

@@ -1,0 +1,825 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1k9nkibqsx1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "fixed_PUNTIPREL001.csv" ;
+	km-dev:modelPublicationTime "1797163396956"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"COD_PPREL_OD\"}],[{\"columnName\":\"INDIRIZZO\"}],[{\"columnName\":\"TELEFONO\"}],[{\"columnName\":\"COD_COMUNE\"}],[{\"columnName\":\"LATITUDINE_P\"}],[{\"columnName\":\"LONGITUDINE_P\"}],[{\"columnName\":\"within_walking_range\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"COD_PPREL_OD\"}],[{\"columnName\":\"INDIRIZZO\"}],[{\"columnName\":\"TELEFONO\"}],[{\"columnName\":\"sampling_iri\"}],[{\"columnName\":\"municipality_iri\"}],[{\"columnName\":\"LATITUDINE_P\"}],[{\"columnName\":\"LONGITUDINE_P\"}],[{\"columnName\":\"within_walking_range\"}]]" ;
+	km-dev:hasModelLabel "fixed_PUNTIPREL001.csv" ;
+	km-dev:hasBaseURI "http://localhost:8080/source/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"COD_PPREL_OD\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"sampling_iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"return \\\"http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/\\\" + getValue(\\\"COD_PPREL_OD\\\")\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"COD_PPREL_OD\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"sampling_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"COD_COMUNE\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"municipality_iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"return \\\"http://knowdive.disi.unitn.it/thf/municipality/\\\" + getValue(\\\"COD_COMUNE\\\")\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"COD_COMUNE\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"municipality_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"sampling_iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#BloodSamplingPoint\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#BloodSamplingPoint1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#BloodSamplingPoint\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#BloodSamplingPoint1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thf:BloodSamplingPoint1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"sampling_iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"sampling_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"municipality_iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Municipality\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Municipality1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thf:Municipality1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"municipality_iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"municipality_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"COD_PPREL_OD\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#BloodSamplingPoint\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#BloodSamplingPoint1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#code\",
+                    \"DomainLabel\": \"thf:BloodSamplingPoint1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"COD_PPREL_OD\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"COD_PPREL_OD\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"INDIRIZZO\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#BloodSamplingPoint\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#BloodSamplingPoint1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#address\",
+                    \"DomainLabel\": \"thf:BloodSamplingPoint1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"INDIRIZZO\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"INDIRIZZO\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"TELEFONO\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#BloodSamplingPoint\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#BloodSamplingPoint1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#phone\",
+                    \"DomainLabel\": \"thf:BloodSamplingPoint1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"TELEFONO\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"TELEFONO\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"LATITUDINE_P\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#BloodSamplingPoint\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#BloodSamplingPoint1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#latitude\",
+                    \"DomainLabel\": \"thf:BloodSamplingPoint1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"LATITUDINE_P\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"LATITUDINE_P\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"LONGITUDINE_P\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#BloodSamplingPoint\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#BloodSamplingPoint1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#longitude\",
+                    \"DomainLabel\": \"thf:BloodSamplingPoint1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"LONGITUDINE_P\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"LONGITUDINE_P\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"within_walking_range\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#BloodSamplingPoint\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#BloodSamplingPoint1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#withinWalkingRange\",
+                    \"DomainLabel\": \"thf:BloodSamplingPoint1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:boolean\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"within_walking_range\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"within_walking_range\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#locatedIn\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#BloodSamplingPoint1\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#BloodSamplingPoint\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_d050c616-1367-461a-94f0-e89dfd7017d2 a rr:TriplesMap .
+
+_:node1k9nkibqsx1 km-dev:hasTriplesMap km-dev:TriplesMap_d050c616-1367-461a-94f0-e89dfd7017d2 .
+
+km-dev:TriplesMap_d050c616-1367-461a-94f0-e89dfd7017d2 km-dev:isPartOfMapping _:node1k9nkibqsx1 .
+
+_:node1k9nkibqsx2 rr:tableName "fixed_PUNTIPREL001.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9nkibqsx1 .
+
+_:node1k9nkibqsx1 km-dev:hasLogicalTable _:node1k9nkibqsx2 .
+
+km-dev:TriplesMap_d050c616-1367-461a-94f0-e89dfd7017d2 rr:logicalTable _:node1k9nkibqsx2 ;
+	rr:subjectMap _:node1k9nkibqsx3 .
+
+_:node1k9nkibqsx1 km-dev:hasSubjectMap _:node1k9nkibqsx3 .
+
+_:node1k9nkibqsx3 km-dev:isPartOfMapping _:node1k9nkibqsx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#BloodSamplingPoint1" ;
+	rr:class <http://knowdive.disi.unitn.it/etype#BloodSamplingPoint> ;
+	rr:template "http://knowdive.disi.unitn.it/thf/bloodsamplingpoint/{COD_PPREL_OD}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_55a7c714-8f87-4198-ac2d-c4cc05df9bc8 rr:predicate <http://knowdive.disi.unitn.it/etype#locatedIn> .
+
+km-dev:RefObjectMap_7d587e03-f22b-48cb-a410-c48d1586d574 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_4f01fc5e-21a5-452e-b557-62d9a381c8ef ;
+	km-dev:isPartOfMapping _:node1k9nkibqsx1 .
+
+_:node1k9nkibqsx1 km-dev:hasObjectMap km-dev:RefObjectMap_7d587e03-f22b-48cb-a410-c48d1586d574 .
+
+km-dev:PredicateObjectMap_55a7c714-8f87-4198-ac2d-c4cc05df9bc8 rr:objectMap km-dev:RefObjectMap_7d587e03-f22b-48cb-a410-c48d1586d574 .
+
+km-dev:TriplesMap_d050c616-1367-461a-94f0-e89dfd7017d2 rr:predicateObjectMap km-dev:PredicateObjectMap_55a7c714-8f87-4198-ac2d-c4cc05df9bc8 .
+
+km-dev:PredicateObjectMap_55a7c714-8f87-4198-ac2d-c4cc05df9bc8 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkibqsx1 .
+
+_:node1k9nkibqsx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_55a7c714-8f87-4198-ac2d-c4cc05df9bc8 .
+
+km-dev:PredicateObjectMap_cec0ef1e-7c6e-4118-afb4-547d30b20a9a rr:predicate <http://knowdive.disi.unitn.it/etype#code> .
+
+_:node1k9nkibqsx4 rr:column "COD_PPREL_OD" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkibqsx1 .
+
+_:node1k9nkibqsx1 km-dev:hasObjectMap _:node1k9nkibqsx4 .
+
+km-dev:PredicateObjectMap_cec0ef1e-7c6e-4118-afb4-547d30b20a9a rr:objectMap _:node1k9nkibqsx4 .
+
+km-dev:TriplesMap_d050c616-1367-461a-94f0-e89dfd7017d2 rr:predicateObjectMap km-dev:PredicateObjectMap_cec0ef1e-7c6e-4118-afb4-547d30b20a9a .
+
+km-dev:PredicateObjectMap_cec0ef1e-7c6e-4118-afb4-547d30b20a9a a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkibqsx1 .
+
+_:node1k9nkibqsx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_cec0ef1e-7c6e-4118-afb4-547d30b20a9a .
+
+km-dev:PredicateObjectMap_18bae2f2-a688-4c98-8b14-dda9c5222c4b rr:predicate <http://knowdive.disi.unitn.it/etype#address> .
+
+_:node1k9nkibqsx5 rr:column "INDIRIZZO" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkibqsx1 .
+
+_:node1k9nkibqsx1 km-dev:hasObjectMap _:node1k9nkibqsx5 .
+
+km-dev:PredicateObjectMap_18bae2f2-a688-4c98-8b14-dda9c5222c4b rr:objectMap _:node1k9nkibqsx5 .
+
+km-dev:TriplesMap_d050c616-1367-461a-94f0-e89dfd7017d2 rr:predicateObjectMap km-dev:PredicateObjectMap_18bae2f2-a688-4c98-8b14-dda9c5222c4b .
+
+km-dev:PredicateObjectMap_18bae2f2-a688-4c98-8b14-dda9c5222c4b a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkibqsx1 .
+
+_:node1k9nkibqsx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_18bae2f2-a688-4c98-8b14-dda9c5222c4b .
+
+km-dev:PredicateObjectMap_779aa40c-b042-462d-86b7-c4410ca30f0a rr:predicate <http://knowdive.disi.unitn.it/etype#phone> .
+
+_:node1k9nkibqsx6 rr:column "TELEFONO" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkibqsx1 .
+
+_:node1k9nkibqsx1 km-dev:hasObjectMap _:node1k9nkibqsx6 .
+
+km-dev:PredicateObjectMap_779aa40c-b042-462d-86b7-c4410ca30f0a rr:objectMap _:node1k9nkibqsx6 .
+
+km-dev:TriplesMap_d050c616-1367-461a-94f0-e89dfd7017d2 rr:predicateObjectMap km-dev:PredicateObjectMap_779aa40c-b042-462d-86b7-c4410ca30f0a .
+
+km-dev:PredicateObjectMap_779aa40c-b042-462d-86b7-c4410ca30f0a a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkibqsx1 .
+
+_:node1k9nkibqsx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_779aa40c-b042-462d-86b7-c4410ca30f0a .
+
+km-dev:PredicateObjectMap_9e57ef85-35ca-4a3a-8e3b-53e28c6e8ecc rr:predicate <http://knowdive.disi.unitn.it/etype#latitude> .
+
+_:node1k9nkibqsx7 rr:column "LATITUDINE_P" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9nkibqsx1 .
+
+_:node1k9nkibqsx1 km-dev:hasObjectMap _:node1k9nkibqsx7 .
+
+km-dev:PredicateObjectMap_9e57ef85-35ca-4a3a-8e3b-53e28c6e8ecc rr:objectMap _:node1k9nkibqsx7 .
+
+km-dev:TriplesMap_d050c616-1367-461a-94f0-e89dfd7017d2 rr:predicateObjectMap km-dev:PredicateObjectMap_9e57ef85-35ca-4a3a-8e3b-53e28c6e8ecc .
+
+km-dev:PredicateObjectMap_9e57ef85-35ca-4a3a-8e3b-53e28c6e8ecc a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkibqsx1 .
+
+_:node1k9nkibqsx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_9e57ef85-35ca-4a3a-8e3b-53e28c6e8ecc .
+
+km-dev:PredicateObjectMap_9071dbb5-7cec-4977-8fa3-b8318124c032 rr:predicate <http://knowdive.disi.unitn.it/etype#longitude> .
+
+_:node1k9nkibqsx8 rr:column "LONGITUDINE_P" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9nkibqsx1 .
+
+_:node1k9nkibqsx1 km-dev:hasObjectMap _:node1k9nkibqsx8 .
+
+km-dev:PredicateObjectMap_9071dbb5-7cec-4977-8fa3-b8318124c032 rr:objectMap _:node1k9nkibqsx8 .
+
+km-dev:TriplesMap_d050c616-1367-461a-94f0-e89dfd7017d2 rr:predicateObjectMap km-dev:PredicateObjectMap_9071dbb5-7cec-4977-8fa3-b8318124c032 .
+
+km-dev:PredicateObjectMap_9071dbb5-7cec-4977-8fa3-b8318124c032 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkibqsx1 .
+
+_:node1k9nkibqsx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_9071dbb5-7cec-4977-8fa3-b8318124c032 .
+
+km-dev:PredicateObjectMap_04bf55b3-d417-425c-87b0-05b0e7cf0367 rr:predicate <http://knowdive.disi.unitn.it/etype#withinWalkingRange> .
+
+_:node1k9nkibqsx9 rr:column "within_walking_range" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#boolean" ;
+	km-dev:isPartOfMapping _:node1k9nkibqsx1 .
+
+_:node1k9nkibqsx1 km-dev:hasObjectMap _:node1k9nkibqsx9 .
+
+km-dev:PredicateObjectMap_04bf55b3-d417-425c-87b0-05b0e7cf0367 rr:objectMap _:node1k9nkibqsx9 .
+
+km-dev:TriplesMap_d050c616-1367-461a-94f0-e89dfd7017d2 rr:predicateObjectMap km-dev:PredicateObjectMap_04bf55b3-d417-425c-87b0-05b0e7cf0367 .
+
+km-dev:PredicateObjectMap_04bf55b3-d417-425c-87b0-05b0e7cf0367 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkibqsx1 .
+
+_:node1k9nkibqsx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_04bf55b3-d417-425c-87b0-05b0e7cf0367 .
+
+km-dev:TriplesMap_4f01fc5e-21a5-452e-b557-62d9a381c8ef a rr:TriplesMap .
+
+_:node1k9nkibqsx1 km-dev:hasTriplesMap km-dev:TriplesMap_4f01fc5e-21a5-452e-b557-62d9a381c8ef .
+
+km-dev:TriplesMap_4f01fc5e-21a5-452e-b557-62d9a381c8ef km-dev:isPartOfMapping _:node1k9nkibqsx1 .
+
+_:node1k9nkibqsx10 rr:tableName "fixed_PUNTIPREL001.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9nkibqsx1 .
+
+_:node1k9nkibqsx1 km-dev:hasLogicalTable _:node1k9nkibqsx10 .
+
+km-dev:TriplesMap_4f01fc5e-21a5-452e-b557-62d9a381c8ef rr:logicalTable _:node1k9nkibqsx10 ;
+	rr:subjectMap _:node1k9nkibqsx11 .
+
+_:node1k9nkibqsx1 km-dev:hasSubjectMap _:node1k9nkibqsx11 .
+
+_:node1k9nkibqsx11 km-dev:isPartOfMapping _:node1k9nkibqsx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Municipality1" ;
+	rr:class <http://knowdive.disi.unitn.it/etype#Municipality> ;
+	rr:template "http://knowdive.disi.unitn.it/thf/municipality/{COD_COMUNE}" .

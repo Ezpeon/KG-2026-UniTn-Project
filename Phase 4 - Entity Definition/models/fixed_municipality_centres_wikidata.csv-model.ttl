@@ -1,0 +1,551 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix thf: <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1k9ngr2udx1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "fixed_municipality_centres_wikidata.csv" ;
+	km-dev:modelPublicationTime "1797159488461"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"istat_code\"}],[{\"columnName\":\"latitude\"}],[{\"columnName\":\"name\"}],[{\"columnName\":\"wikidata_id\"}],[{\"columnName\":\"longitude\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"municipality_iri\"}],[{\"columnName\":\"istat_code\"}],[{\"columnName\":\"latitude\"}],[{\"columnName\":\"name\"}],[{\"columnName\":\"wikidata_id\"}],[{\"columnName\":\"longitude\"}]]" ;
+	km-dev:hasModelLabel "fixed_municipality_centres_wikidata.csv" ;
+	km-dev:hasBaseURI "http://localhost:8080/source/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"istat_code\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"municipality_iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"return \\\"http://knowdive.disi.unitn.it/thf/municipality/\\\" + getValue(\\\"istat_code\\\")\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"istat_code\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"municipality_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"municipality_iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Municipality\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Municipality1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thf:Municipality1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"municipality_iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"municipality_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"istat_code\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#istatCode\",
+                    \"DomainLabel\": \"thf:Municipality1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"istat_code\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"istat_code\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"name\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#name\",
+                    \"DomainLabel\": \"thf:Municipality1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"name\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"name\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"wikidata_id\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#wikidataId\",
+                    \"DomainLabel\": \"thf:Municipality1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"wikidata_id\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"wikidata_id\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"latitude\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#latitude\",
+                    \"DomainLabel\": \"thf:Municipality1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"latitude\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"latitude\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"longitude\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#longitude\",
+                    \"DomainLabel\": \"thf:Municipality1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"longitude\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"longitude\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    }
+]""" .
+
+km-dev:TriplesMap_4fd70643-f31f-47cb-9805-7834d1bbc942 a rr:TriplesMap .
+
+_:node1k9ngr2udx1 km-dev:hasTriplesMap km-dev:TriplesMap_4fd70643-f31f-47cb-9805-7834d1bbc942 .
+
+km-dev:TriplesMap_4fd70643-f31f-47cb-9805-7834d1bbc942 km-dev:isPartOfMapping _:node1k9ngr2udx1 .
+
+_:node1k9ngr2udx2 rr:tableName "fixed_municipality_centres_wikidata.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9ngr2udx1 .
+
+_:node1k9ngr2udx1 km-dev:hasLogicalTable _:node1k9ngr2udx2 .
+
+km-dev:TriplesMap_4fd70643-f31f-47cb-9805-7834d1bbc942 rr:logicalTable _:node1k9ngr2udx2 ;
+	rr:subjectMap _:node1k9ngr2udx3 .
+
+_:node1k9ngr2udx1 km-dev:hasSubjectMap _:node1k9ngr2udx3 .
+
+_:node1k9ngr2udx3 km-dev:isPartOfMapping _:node1k9ngr2udx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Municipality1" ;
+	rr:class thf:Municipality ;
+	rr:template "http://knowdive.disi.unitn.it/thf/municipality/{istat_code}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_999c75ee-237a-434a-93bb-002064797cc4 rr:predicate thf:latitude .
+
+_:node1k9ngr2udx4 rr:column "latitude" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9ngr2udx1 .
+
+_:node1k9ngr2udx1 km-dev:hasObjectMap _:node1k9ngr2udx4 .
+
+km-dev:PredicateObjectMap_999c75ee-237a-434a-93bb-002064797cc4 rr:objectMap _:node1k9ngr2udx4 .
+
+km-dev:TriplesMap_4fd70643-f31f-47cb-9805-7834d1bbc942 rr:predicateObjectMap km-dev:PredicateObjectMap_999c75ee-237a-434a-93bb-002064797cc4 .
+
+km-dev:PredicateObjectMap_999c75ee-237a-434a-93bb-002064797cc4 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9ngr2udx1 .
+
+_:node1k9ngr2udx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_999c75ee-237a-434a-93bb-002064797cc4 .
+
+km-dev:PredicateObjectMap_15a040aa-250f-4104-be41-86511885f7bf rr:predicate thf:name .
+
+_:node1k9ngr2udx5 rr:column "name" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9ngr2udx1 .
+
+_:node1k9ngr2udx1 km-dev:hasObjectMap _:node1k9ngr2udx5 .
+
+km-dev:PredicateObjectMap_15a040aa-250f-4104-be41-86511885f7bf rr:objectMap _:node1k9ngr2udx5 .
+
+km-dev:TriplesMap_4fd70643-f31f-47cb-9805-7834d1bbc942 rr:predicateObjectMap km-dev:PredicateObjectMap_15a040aa-250f-4104-be41-86511885f7bf .
+
+km-dev:PredicateObjectMap_15a040aa-250f-4104-be41-86511885f7bf a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9ngr2udx1 .
+
+_:node1k9ngr2udx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_15a040aa-250f-4104-be41-86511885f7bf .
+
+km-dev:PredicateObjectMap_c456e8fe-5a19-4c94-96e1-62d0ccd891d8 rr:predicate thf:wikidataId .
+
+_:node1k9ngr2udx6 rr:column "wikidata_id" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9ngr2udx1 .
+
+_:node1k9ngr2udx1 km-dev:hasObjectMap _:node1k9ngr2udx6 .
+
+km-dev:PredicateObjectMap_c456e8fe-5a19-4c94-96e1-62d0ccd891d8 rr:objectMap _:node1k9ngr2udx6 .
+
+km-dev:TriplesMap_4fd70643-f31f-47cb-9805-7834d1bbc942 rr:predicateObjectMap km-dev:PredicateObjectMap_c456e8fe-5a19-4c94-96e1-62d0ccd891d8 .
+
+km-dev:PredicateObjectMap_c456e8fe-5a19-4c94-96e1-62d0ccd891d8 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9ngr2udx1 .
+
+_:node1k9ngr2udx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_c456e8fe-5a19-4c94-96e1-62d0ccd891d8 .
+
+km-dev:PredicateObjectMap_c91781a2-26c9-43a4-a86e-f835610e8b6f rr:predicate thf:longitude .
+
+_:node1k9ngr2udx7 rr:column "longitude" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9ngr2udx1 .
+
+_:node1k9ngr2udx1 km-dev:hasObjectMap _:node1k9ngr2udx7 .
+
+km-dev:PredicateObjectMap_c91781a2-26c9-43a4-a86e-f835610e8b6f rr:objectMap _:node1k9ngr2udx7 .
+
+km-dev:TriplesMap_4fd70643-f31f-47cb-9805-7834d1bbc942 rr:predicateObjectMap km-dev:PredicateObjectMap_c91781a2-26c9-43a4-a86e-f835610e8b6f .
+
+km-dev:PredicateObjectMap_c91781a2-26c9-43a4-a86e-f835610e8b6f a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9ngr2udx1 .
+
+_:node1k9ngr2udx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_c91781a2-26c9-43a4-a86e-f835610e8b6f .
+
+km-dev:PredicateObjectMap_4b753ed4-5ce2-47e0-b5fb-0494f45fd65c rr:predicate thf:istatCode .
+
+_:node1k9ngr2udx8 rr:column "istat_code" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9ngr2udx1 .
+
+_:node1k9ngr2udx1 km-dev:hasObjectMap _:node1k9ngr2udx8 .
+
+km-dev:PredicateObjectMap_4b753ed4-5ce2-47e0-b5fb-0494f45fd65c rr:objectMap _:node1k9ngr2udx8 .
+
+km-dev:TriplesMap_4fd70643-f31f-47cb-9805-7834d1bbc942 rr:predicateObjectMap km-dev:PredicateObjectMap_4b753ed4-5ce2-47e0-b5fb-0494f45fd65c .
+
+km-dev:PredicateObjectMap_4b753ed4-5ce2-47e0-b5fb-0494f45fd65c a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9ngr2udx1 .
+
+_:node1k9ngr2udx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_4b753ed4-5ce2-47e0-b5fb-0494f45fd65c .

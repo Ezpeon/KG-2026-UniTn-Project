@@ -1,0 +1,825 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1k9njvt6kx1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "fixed_PARAFARM001.csv" ;
+	km-dev:modelPublicationTime "1797162792146"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"PARAFARMACIA\"}],[{\"columnName\":\"INDIRIZZO\"}],[{\"columnName\":\"COD_COMUNE\"}],[{\"columnName\":\"LATITUDINE_P\"}],[{\"columnName\":\"COD_PARAFARMACIA_OD\"}],[{\"columnName\":\"within_walking_range\"}],[{\"columnName\":\"LONGITUDINE_P\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"municipality_iri\"}],[{\"columnName\":\"PARAFARMACIA\"}],[{\"columnName\":\"INDIRIZZO\"}],[{\"columnName\":\"LATITUDINE_P\"}],[{\"columnName\":\"COD_PARAFARMACIA_OD\"}],[{\"columnName\":\"within_walking_range\"}],[{\"columnName\":\"LONGITUDINE_P\"}],[{\"columnName\":\"parapharmacy_iri\"}]]" ;
+	km-dev:hasModelLabel "fixed_PARAFARM001.csv" ;
+	km-dev:hasBaseURI "http://localhost:8080/source/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"COD_PARAFARMACIA_OD\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"parapharmacy_iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"return \\\"http://knowdive.disi.unitn.it/thf/parapharmacy/\\\" + getValue(\\\"COD_PARAFARMACIA_OD\\\")\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"COD_PARAFARMACIA_OD\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"parapharmacy_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"COD_COMUNE\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"municipality_iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"return \\\"http://knowdive.disi.unitn.it/thf/municipality/\\\" + getValue(\\\"COD_COMUNE\\\")\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"COD_COMUNE\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"municipality_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"parapharmacy_iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thf:Parapharmacy1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"parapharmacy_iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"parapharmacy_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"municipality_iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Municipality\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Municipality1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thf:Municipality1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"municipality_iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"municipality_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"COD_PARAFARMACIA_OD\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#code\",
+                    \"DomainLabel\": \"thf:Parapharmacy1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"COD_PARAFARMACIA_OD\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"COD_PARAFARMACIA_OD\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"PARAFARMACIA\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#name\",
+                    \"DomainLabel\": \"thf:Parapharmacy1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"PARAFARMACIA\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"PARAFARMACIA\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"INDIRIZZO\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#address\",
+                    \"DomainLabel\": \"thf:Parapharmacy1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"INDIRIZZO\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"INDIRIZZO\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"LATITUDINE_P\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#latitude\",
+                    \"DomainLabel\": \"thf:Parapharmacy1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"LATITUDINE_P\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"LATITUDINE_P\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"LONGITUDINE_P\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#longitude\",
+                    \"DomainLabel\": \"thf:Parapharmacy1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"LONGITUDINE_P\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"LONGITUDINE_P\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"within_walking_range\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#withinWalkingRange\",
+                    \"DomainLabel\": \"thf:Parapharmacy1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:boolean\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"within_walking_range\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"within_walking_range\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#locatedIn\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy1\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#Parapharmacy\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_8866eb65-db3e-4e5e-a8ca-ff8536361cfc a rr:TriplesMap .
+
+_:node1k9njvt6kx1 km-dev:hasTriplesMap km-dev:TriplesMap_8866eb65-db3e-4e5e-a8ca-ff8536361cfc .
+
+km-dev:TriplesMap_8866eb65-db3e-4e5e-a8ca-ff8536361cfc km-dev:isPartOfMapping _:node1k9njvt6kx1 .
+
+_:node1k9njvt6kx2 rr:tableName "fixed_PARAFARM001.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9njvt6kx1 .
+
+_:node1k9njvt6kx1 km-dev:hasLogicalTable _:node1k9njvt6kx2 .
+
+km-dev:TriplesMap_8866eb65-db3e-4e5e-a8ca-ff8536361cfc rr:logicalTable _:node1k9njvt6kx2 ;
+	rr:subjectMap _:node1k9njvt6kx3 .
+
+_:node1k9njvt6kx1 km-dev:hasSubjectMap _:node1k9njvt6kx3 .
+
+_:node1k9njvt6kx3 km-dev:isPartOfMapping _:node1k9njvt6kx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Parapharmacy1" ;
+	rr:class <http://knowdive.disi.unitn.it/etype#Parapharmacy> ;
+	rr:template "http://knowdive.disi.unitn.it/thf/parapharmacy/{COD_PARAFARMACIA_OD}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_daadda5b-842f-4b2d-81f1-1c6886edc2e8 rr:predicate <http://knowdive.disi.unitn.it/etype#locatedIn> .
+
+km-dev:RefObjectMap_d97dfe80-02e7-477b-a96c-68e25b587e01 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_83d74c03-d181-4fcd-b4a3-e5cf42a69920 ;
+	km-dev:isPartOfMapping _:node1k9njvt6kx1 .
+
+_:node1k9njvt6kx1 km-dev:hasObjectMap km-dev:RefObjectMap_d97dfe80-02e7-477b-a96c-68e25b587e01 .
+
+km-dev:PredicateObjectMap_daadda5b-842f-4b2d-81f1-1c6886edc2e8 rr:objectMap km-dev:RefObjectMap_d97dfe80-02e7-477b-a96c-68e25b587e01 .
+
+km-dev:TriplesMap_8866eb65-db3e-4e5e-a8ca-ff8536361cfc rr:predicateObjectMap km-dev:PredicateObjectMap_daadda5b-842f-4b2d-81f1-1c6886edc2e8 .
+
+km-dev:PredicateObjectMap_daadda5b-842f-4b2d-81f1-1c6886edc2e8 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9njvt6kx1 .
+
+_:node1k9njvt6kx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_daadda5b-842f-4b2d-81f1-1c6886edc2e8 .
+
+km-dev:PredicateObjectMap_096f345d-73df-4e45-813f-cac167f405dc rr:predicate <http://knowdive.disi.unitn.it/etype#name> .
+
+_:node1k9njvt6kx4 rr:column "PARAFARMACIA" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9njvt6kx1 .
+
+_:node1k9njvt6kx1 km-dev:hasObjectMap _:node1k9njvt6kx4 .
+
+km-dev:PredicateObjectMap_096f345d-73df-4e45-813f-cac167f405dc rr:objectMap _:node1k9njvt6kx4 .
+
+km-dev:TriplesMap_8866eb65-db3e-4e5e-a8ca-ff8536361cfc rr:predicateObjectMap km-dev:PredicateObjectMap_096f345d-73df-4e45-813f-cac167f405dc .
+
+km-dev:PredicateObjectMap_096f345d-73df-4e45-813f-cac167f405dc a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9njvt6kx1 .
+
+_:node1k9njvt6kx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_096f345d-73df-4e45-813f-cac167f405dc .
+
+km-dev:PredicateObjectMap_b1cc083b-7bed-448f-a611-d809207a6794 rr:predicate <http://knowdive.disi.unitn.it/etype#address> .
+
+_:node1k9njvt6kx5 rr:column "INDIRIZZO" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9njvt6kx1 .
+
+_:node1k9njvt6kx1 km-dev:hasObjectMap _:node1k9njvt6kx5 .
+
+km-dev:PredicateObjectMap_b1cc083b-7bed-448f-a611-d809207a6794 rr:objectMap _:node1k9njvt6kx5 .
+
+km-dev:TriplesMap_8866eb65-db3e-4e5e-a8ca-ff8536361cfc rr:predicateObjectMap km-dev:PredicateObjectMap_b1cc083b-7bed-448f-a611-d809207a6794 .
+
+km-dev:PredicateObjectMap_b1cc083b-7bed-448f-a611-d809207a6794 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9njvt6kx1 .
+
+_:node1k9njvt6kx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_b1cc083b-7bed-448f-a611-d809207a6794 .
+
+km-dev:PredicateObjectMap_323a36c3-4b9b-4daa-b6f0-b155ac898124 rr:predicate <http://knowdive.disi.unitn.it/etype#latitude> .
+
+_:node1k9njvt6kx6 rr:column "LATITUDINE_P" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9njvt6kx1 .
+
+_:node1k9njvt6kx1 km-dev:hasObjectMap _:node1k9njvt6kx6 .
+
+km-dev:PredicateObjectMap_323a36c3-4b9b-4daa-b6f0-b155ac898124 rr:objectMap _:node1k9njvt6kx6 .
+
+km-dev:TriplesMap_8866eb65-db3e-4e5e-a8ca-ff8536361cfc rr:predicateObjectMap km-dev:PredicateObjectMap_323a36c3-4b9b-4daa-b6f0-b155ac898124 .
+
+km-dev:PredicateObjectMap_323a36c3-4b9b-4daa-b6f0-b155ac898124 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9njvt6kx1 .
+
+_:node1k9njvt6kx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_323a36c3-4b9b-4daa-b6f0-b155ac898124 .
+
+km-dev:PredicateObjectMap_6d1467ef-33c9-4b9f-881f-8b71079ee2b1 rr:predicate <http://knowdive.disi.unitn.it/etype#code> .
+
+_:node1k9njvt6kx7 rr:column "COD_PARAFARMACIA_OD" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9njvt6kx1 .
+
+_:node1k9njvt6kx1 km-dev:hasObjectMap _:node1k9njvt6kx7 .
+
+km-dev:PredicateObjectMap_6d1467ef-33c9-4b9f-881f-8b71079ee2b1 rr:objectMap _:node1k9njvt6kx7 .
+
+km-dev:TriplesMap_8866eb65-db3e-4e5e-a8ca-ff8536361cfc rr:predicateObjectMap km-dev:PredicateObjectMap_6d1467ef-33c9-4b9f-881f-8b71079ee2b1 .
+
+km-dev:PredicateObjectMap_6d1467ef-33c9-4b9f-881f-8b71079ee2b1 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9njvt6kx1 .
+
+_:node1k9njvt6kx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_6d1467ef-33c9-4b9f-881f-8b71079ee2b1 .
+
+km-dev:PredicateObjectMap_0b94019f-5fdc-4133-a916-01a87b9bc67d rr:predicate <http://knowdive.disi.unitn.it/etype#withinWalkingRange> .
+
+_:node1k9njvt6kx8 rr:column "within_walking_range" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#boolean" ;
+	km-dev:isPartOfMapping _:node1k9njvt6kx1 .
+
+_:node1k9njvt6kx1 km-dev:hasObjectMap _:node1k9njvt6kx8 .
+
+km-dev:PredicateObjectMap_0b94019f-5fdc-4133-a916-01a87b9bc67d rr:objectMap _:node1k9njvt6kx8 .
+
+km-dev:TriplesMap_8866eb65-db3e-4e5e-a8ca-ff8536361cfc rr:predicateObjectMap km-dev:PredicateObjectMap_0b94019f-5fdc-4133-a916-01a87b9bc67d .
+
+km-dev:PredicateObjectMap_0b94019f-5fdc-4133-a916-01a87b9bc67d a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9njvt6kx1 .
+
+_:node1k9njvt6kx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_0b94019f-5fdc-4133-a916-01a87b9bc67d .
+
+km-dev:PredicateObjectMap_de923db1-7a83-49f0-a6e6-b654ad5c6ec0 rr:predicate <http://knowdive.disi.unitn.it/etype#longitude> .
+
+_:node1k9njvt6kx9 rr:column "LONGITUDINE_P" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9njvt6kx1 .
+
+_:node1k9njvt6kx1 km-dev:hasObjectMap _:node1k9njvt6kx9 .
+
+km-dev:PredicateObjectMap_de923db1-7a83-49f0-a6e6-b654ad5c6ec0 rr:objectMap _:node1k9njvt6kx9 .
+
+km-dev:TriplesMap_8866eb65-db3e-4e5e-a8ca-ff8536361cfc rr:predicateObjectMap km-dev:PredicateObjectMap_de923db1-7a83-49f0-a6e6-b654ad5c6ec0 .
+
+km-dev:PredicateObjectMap_de923db1-7a83-49f0-a6e6-b654ad5c6ec0 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9njvt6kx1 .
+
+_:node1k9njvt6kx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_de923db1-7a83-49f0-a6e6-b654ad5c6ec0 .
+
+km-dev:TriplesMap_83d74c03-d181-4fcd-b4a3-e5cf42a69920 a rr:TriplesMap .
+
+_:node1k9njvt6kx1 km-dev:hasTriplesMap km-dev:TriplesMap_83d74c03-d181-4fcd-b4a3-e5cf42a69920 .
+
+km-dev:TriplesMap_83d74c03-d181-4fcd-b4a3-e5cf42a69920 km-dev:isPartOfMapping _:node1k9njvt6kx1 .
+
+_:node1k9njvt6kx10 rr:tableName "fixed_PARAFARM001.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9njvt6kx1 .
+
+_:node1k9njvt6kx1 km-dev:hasLogicalTable _:node1k9njvt6kx10 .
+
+km-dev:TriplesMap_83d74c03-d181-4fcd-b4a3-e5cf42a69920 rr:logicalTable _:node1k9njvt6kx10 ;
+	rr:subjectMap _:node1k9njvt6kx11 .
+
+_:node1k9njvt6kx1 km-dev:hasSubjectMap _:node1k9njvt6kx11 .
+
+_:node1k9njvt6kx11 km-dev:isPartOfMapping _:node1k9njvt6kx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Municipality1" ;
+	rr:class <http://knowdive.disi.unitn.it/etype#Municipality> ;
+	rr:template "http://knowdive.disi.unitn.it/thf/municipality/{COD_COMUNE}" .

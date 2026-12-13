@@ -1,0 +1,1108 @@
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002507> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2529> .
+<http://knowdive.disi.unitn.it/thf/stop/E2529> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002507> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2651> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002507> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002507> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2651> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U3027> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002507> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002507> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U3027> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U3028> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002507> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002507> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U3028> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002507> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U3029> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002507> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U3029> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1130> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1130> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E1177> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1177> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E4179> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4179> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E6043> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E6043> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U1440> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1440> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U2294> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2294> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2332> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2332> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U2806> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2806> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2870> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2870> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003394> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E1038> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003394> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1038> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003394> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1039> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003394> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E1039> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003394> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E3597> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003394> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E3597> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003394> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E5260> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003394> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E5260> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003686> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003686> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4002> .
+<http://knowdive.disi.unitn.it/thf/stop/E4002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003686> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E778> .
+<http://knowdive.disi.unitn.it/thf/stop/E778> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003686> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003686> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E895> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003686> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E895> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1028> .
+<http://knowdive.disi.unitn.it/thf/stop/E1028> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E3610> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E3610> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E4497> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4497> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4979> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E4979> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E673> .
+<http://knowdive.disi.unitn.it/thf/stop/E673> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E675> .
+<http://knowdive.disi.unitn.it/thf/stop/E675> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1028> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1028> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1037> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1037> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E3608> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E3608> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E3610> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E3610> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E4497> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4497> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E4979> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4979> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E673> .
+<http://knowdive.disi.unitn.it/thf/stop/E673> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E675> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E675> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1145> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1145> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1170> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1170> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2311> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E2311> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2314> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2314> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E3928> .
+<http://knowdive.disi.unitn.it/thf/stop/E3928> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E4109> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4109> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4735> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E4735> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4749> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E4749> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004590> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E45> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004590> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E45> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E66> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004590> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004590> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E66> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1126> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1126> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1180> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1180> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1865> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1865> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E2242> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2242> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E2243> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2243> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2244> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2244> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E3328> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E3328> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4084> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E4084> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4721> .
+<http://knowdive.disi.unitn.it/thf/stop/E4721> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4813> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E4813> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E4881> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4881> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E5475> .
+<http://knowdive.disi.unitn.it/thf/stop/E5475> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1282> .
+<http://knowdive.disi.unitn.it/thf/stop/U1282> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U1283> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1283> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1284> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U1284> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1285> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U1285> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U1311> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1311> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U1312> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1312> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U1367> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1367> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1369> .
+<http://knowdive.disi.unitn.it/thf/stop/U1369> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1383> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U1383> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U1384> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1384> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1388> .
+<http://knowdive.disi.unitn.it/thf/stop/U1388> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1389> .
+<http://knowdive.disi.unitn.it/thf/stop/U1389> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U1391> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1391> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1401> .
+<http://knowdive.disi.unitn.it/thf/stop/U1401> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1404> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U1404> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2926> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U2926> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2998> .
+<http://knowdive.disi.unitn.it/thf/stop/U2998> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U3005> .
+<http://knowdive.disi.unitn.it/thf/stop/U3005> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1111> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E1111> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E6123> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E6123> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2537> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2537> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2538> .
+<http://knowdive.disi.unitn.it/thf/stop/U2538> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U281> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U281> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U316> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U316> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U317> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U317> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U318> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U318> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U319> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U319> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U383> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U383> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U384> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U384> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U459> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U459> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U460> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U460> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U92> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U92> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U98> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U98> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E5984> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E5984> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E795> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E795> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E796> .
+<http://knowdive.disi.unitn.it/thf/stop/E796> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E797> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E797> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E798> .
+<http://knowdive.disi.unitn.it/thf/stop/E798> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E799> .
+<http://knowdive.disi.unitn.it/thf/stop/E799> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101008788> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E2825> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101008788> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2825> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101008788> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4302> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101008788> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E4302> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1108> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1108> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1189> .
+<http://knowdive.disi.unitn.it/thf/stop/E1189> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1853> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1853> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2380> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2380> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E535> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E535> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E613> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E613> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2518> .
+<http://knowdive.disi.unitn.it/thf/stop/U2518> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U322> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U322> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U323> .
+<http://knowdive.disi.unitn.it/thf/stop/U323> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U380> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U380> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U386> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U386> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U387> .
+<http://knowdive.disi.unitn.it/thf/stop/U387> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U401> .
+<http://knowdive.disi.unitn.it/thf/stop/U401> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U402> .
+<http://knowdive.disi.unitn.it/thf/stop/U402> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U408> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U408> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U409> .
+<http://knowdive.disi.unitn.it/thf/stop/U409> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U447> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U447> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U466> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U466> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U524> .
+<http://knowdive.disi.unitn.it/thf/stop/U524> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2174> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010198> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010198> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2174> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E5746> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010198> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010198> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E5746> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010198> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E5747> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010198> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E5747> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010198> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E616> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010198> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E616> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010308> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E1153> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010308> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1153> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010308> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E2250> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010308> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2250> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010308> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010308> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2788> .
+<http://knowdive.disi.unitn.it/thf/stop/E2788> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010308> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010308> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2790> .
+<http://knowdive.disi.unitn.it/thf/stop/E2790> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011443> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1153> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011443> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E1153> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2250> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011443> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2250> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011443> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E4040> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011443> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011443> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4040> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E1143> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1143> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1144> .
+<http://knowdive.disi.unitn.it/thf/stop/E1144> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2313> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2313> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E4108> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4108> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4743> .
+<http://knowdive.disi.unitn.it/thf/stop/E4743> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E6050> .
+<http://knowdive.disi.unitn.it/thf/stop/E6050> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E6052> .
+<http://knowdive.disi.unitn.it/thf/stop/E6052> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1> .
+<http://knowdive.disi.unitn.it/thf/stop/E1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1190> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1190> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E3967> .
+<http://knowdive.disi.unitn.it/thf/stop/E3967> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E6326> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E6326> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E723> .
+<http://knowdive.disi.unitn.it/thf/stop/E723> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2409> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2409> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2424> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2424> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2426> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2426> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2520> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2520> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2939> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2939> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U3104> .
+<http://knowdive.disi.unitn.it/thf/stop/U3104> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U3105> .
+<http://knowdive.disi.unitn.it/thf/stop/U3105> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U3154> .
+<http://knowdive.disi.unitn.it/thf/stop/U3154> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U406> .
+<http://knowdive.disi.unitn.it/thf/stop/U406> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U407> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U407> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1126> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1126> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1180> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1180> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1865> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1865> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2242> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2242> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2243> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2243> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2244> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2244> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E3328> .
+<http://knowdive.disi.unitn.it/thf/stop/E3328> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E4084> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4084> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4120> .
+<http://knowdive.disi.unitn.it/thf/stop/E4120> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4721> .
+<http://knowdive.disi.unitn.it/thf/stop/E4721> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4813> .
+<http://knowdive.disi.unitn.it/thf/stop/E4813> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E4881> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4881> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E5475> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E5475> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1282> .
+<http://knowdive.disi.unitn.it/thf/stop/U1282> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U1283> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1283> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1284> .
+<http://knowdive.disi.unitn.it/thf/stop/U1284> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1285> .
+<http://knowdive.disi.unitn.it/thf/stop/U1285> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1311> .
+<http://knowdive.disi.unitn.it/thf/stop/U1311> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U1312> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1312> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U1367> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1367> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1369> .
+<http://knowdive.disi.unitn.it/thf/stop/U1369> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1383> .
+<http://knowdive.disi.unitn.it/thf/stop/U1383> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U1384> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1384> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1388> .
+<http://knowdive.disi.unitn.it/thf/stop/U1388> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1389> .
+<http://knowdive.disi.unitn.it/thf/stop/U1389> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U1391> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1391> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U1401> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1401> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1402> .
+<http://knowdive.disi.unitn.it/thf/stop/U1402> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U1404> .
+<http://knowdive.disi.unitn.it/thf/stop/U1404> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2926> .
+<http://knowdive.disi.unitn.it/thf/stop/U2926> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2998> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2998> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U3005> .
+<http://knowdive.disi.unitn.it/thf/stop/U3005> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2426> .
+<http://knowdive.disi.unitn.it/thf/stop/E2426> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2548> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2548> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E5708> .
+<http://knowdive.disi.unitn.it/thf/stop/E5708> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E74> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E74> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U162> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U162> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U163> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U163> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U202> .
+<http://knowdive.disi.unitn.it/thf/stop/U202> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U2189> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2189> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U247> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U247> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2680> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2680> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U294> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U294> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2957> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U2957> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2961> .
+<http://knowdive.disi.unitn.it/thf/stop/U2961> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U3128> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U3128> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U333> .
+<http://knowdive.disi.unitn.it/thf/stop/U333> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U403> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U403> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U420> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U420> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U421> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U421> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U76> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U76> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2426> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E2426> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2548> .
+<http://knowdive.disi.unitn.it/thf/stop/E2548> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E5708> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E5708> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E74> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E74> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U162> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U162> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U163> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U163> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U202> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U202> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2189> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U2189> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U247> .
+<http://knowdive.disi.unitn.it/thf/stop/U247> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2680> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2680> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U294> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U294> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U2957> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2957> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2961> .
+<http://knowdive.disi.unitn.it/thf/stop/U2961> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U3128> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U3128> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U333> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U333> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U403> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U403> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U420> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U420> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U421> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U421> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U76> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U76> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011625> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E913> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011625> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E913> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011706> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2529> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011706> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E2529> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2530> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011706> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011706> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2530> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011706> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011706> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2748> .
+<http://knowdive.disi.unitn.it/thf/stop/E2748> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E4697> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011706> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011706> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E4697> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E5714> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E5714> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E77> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E77> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2489> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2489> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U293> .
+<http://knowdive.disi.unitn.it/thf/stop/U293> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U295> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U295> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U300> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U300> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U374> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U374> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U375> .
+<http://knowdive.disi.unitn.it/thf/stop/U375> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U422> .
+<http://knowdive.disi.unitn.it/thf/stop/U422> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U423> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U423> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U426> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U426> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U427> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U427> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2426> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E2426> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2548> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2548> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E5708> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E5708> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E74> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E74> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U162> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U162> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U163> .
+<http://knowdive.disi.unitn.it/thf/stop/U163> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U202> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U202> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2189> .
+<http://knowdive.disi.unitn.it/thf/stop/U2189> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U247> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U247> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U2680> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2680> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U294> .
+<http://knowdive.disi.unitn.it/thf/stop/U294> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2957> .
+<http://knowdive.disi.unitn.it/thf/stop/U2957> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U2961> .
+<http://knowdive.disi.unitn.it/thf/stop/U2961> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U3128> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U3128> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U333> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U333> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U403> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U403> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U420> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U420> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U421> .
+<http://knowdive.disi.unitn.it/thf/stop/U421> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U76> .
+<http://knowdive.disi.unitn.it/thf/stop/U76> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E1048> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012403> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012403> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1048> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012403> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1049> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012403> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E1049> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012403> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1092> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012403> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E1092> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012403> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E1213> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012403> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E1213> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U3032> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012650> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012650> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U3032> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U3033> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012650> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012650> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U3033> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2571> .
+<http://knowdive.disi.unitn.it/thf/stop/E2571> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/E5645> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E5645> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U361> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U361> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U368> .
+<http://knowdive.disi.unitn.it/thf/stop/U368> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U369> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U369> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/U371> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U371> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/U372> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/stop/U372> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E952> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013134> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013134> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E952> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E961> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013134> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013134> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E961> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013225> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E15> .
+<http://knowdive.disi.unitn.it/thf/stop/E15> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013225> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013225> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013225> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E16> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E2769> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013225> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013225> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E2769> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E5743> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013225> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E5743> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013225> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/stop/E69> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Stop> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013225> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013225> <http://knowdive.disi.unitn.it/etype#nearStop> <http://knowdive.disi.unitn.it/thf/stop/E69> .
+

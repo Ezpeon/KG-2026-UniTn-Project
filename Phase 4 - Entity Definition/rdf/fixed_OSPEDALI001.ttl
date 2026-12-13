@@ -1,0 +1,156 @@
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#latitude> "46.0560"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#code> "OSP042101042001" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#longitude> "11.1340"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#hospitalType> "OSPEDALE A GESTIONE DIRETTA" .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#phone> "0461903015" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#name> "OSPEDALE DI TRENTO" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042001> <http://knowdive.disi.unitn.it/etype#address> "LARGO MEDAGLIE D ORO, 9" .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042004> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022022> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042004> <http://knowdive.disi.unitn.it/etype#code> "OSP042101042004" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042004> <http://knowdive.disi.unitn.it/etype#name> "PRESIDIO OSPEDALIERO DI BORGO VALSUGANA" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042004> <http://knowdive.disi.unitn.it/etype#latitude> "46.0568"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042004> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042004> <http://knowdive.disi.unitn.it/etype#hospitalType> "OSPEDALE A GESTIONE DIRETTA" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042004> <http://knowdive.disi.unitn.it/etype#address> "VIALE VICENZA 9" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042004> <http://knowdive.disi.unitn.it/etype#phone> "0461755210" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042004> <http://knowdive.disi.unitn.it/etype#longitude> "11.4646"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042005> <http://knowdive.disi.unitn.it/etype#code> "OSP042101042005" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042005> <http://knowdive.disi.unitn.it/etype#name> "PRESIDIO OSPEDALIERO DI CLES" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042005> <http://knowdive.disi.unitn.it/etype#address> "VIALE DEGASPERI, 31" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042005> <http://knowdive.disi.unitn.it/etype#phone> "0463660226" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042005> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042005> <http://knowdive.disi.unitn.it/etype#latitude> "46.3608"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042005> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042005> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022062> .
+<http://knowdive.disi.unitn.it/thf/municipality/022062> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042005> <http://knowdive.disi.unitn.it/etype#hospitalType> "OSPEDALE A GESTIONE DIRETTA" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042005> <http://knowdive.disi.unitn.it/etype#longitude> "11.0323"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#latitude> "45.8818"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#code> "OSP042101042006" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022161> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#address> "CORSO VERONA, 4" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#hospitalType> "OSPEDALE A GESTIONE DIRETTA" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#name> "OSPEDALE DI ROVERETO" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#longitude> "11.0407"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042006> <http://knowdive.disi.unitn.it/etype#phone> "0464403208" .
+<http://knowdive.disi.unitn.it/thf/municipality/022161> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042007> <http://knowdive.disi.unitn.it/etype#code> "OSP042101042007" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042007> <http://knowdive.disi.unitn.it/etype#latitude> "46.0413"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042007> <http://knowdive.disi.unitn.it/etype#address> "VIA OSPEDALE, 11" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042007> <http://knowdive.disi.unitn.it/etype#name> "PRESIDIO OSPEDALIERO DI TIONE" .
+<http://knowdive.disi.unitn.it/thf/municipality/022199> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042007> <http://knowdive.disi.unitn.it/etype#hospitalType> "OSPEDALE A GESTIONE DIRETTA" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042007> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042007> <http://knowdive.disi.unitn.it/etype#phone> "0465331256" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042007> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022199> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042007> <http://knowdive.disi.unitn.it/etype#longitude> "10.7244"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042007> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042010> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/municipality/022006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042010> <http://knowdive.disi.unitn.it/etype#phone> "0464582484" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042010> <http://knowdive.disi.unitn.it/etype#latitude> "45.9192"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042010> <http://knowdive.disi.unitn.it/etype#hospitalType> "OSPEDALE A GESTIONE DIRETTA" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042010> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022006> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042010> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042010> <http://knowdive.disi.unitn.it/etype#longitude> "10.8741"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042010> <http://knowdive.disi.unitn.it/etype#address> "VIA CAPITELLI, 48" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042010> <http://knowdive.disi.unitn.it/etype#code> "OSP042101042010" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042010> <http://knowdive.disi.unitn.it/etype#name> "PRESIDIO OSPEDALIERO DI ARCO" .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042014> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022050> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042014> <http://knowdive.disi.unitn.it/etype#address> "VIA DOSSI 21" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042014> <http://knowdive.disi.unitn.it/etype#name> "PRESIDIO OSPEDALIERO DI CAVALESE" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042014> <http://knowdive.disi.unitn.it/etype#longitude> "11.4551"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042014> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042014> <http://knowdive.disi.unitn.it/etype#phone> "0462242212" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042014> <http://knowdive.disi.unitn.it/etype#latitude> "46.2884"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042014> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/municipality/022050> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042014> <http://knowdive.disi.unitn.it/etype#hospitalType> "OSPEDALE A GESTIONE DIRETTA" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042014> <http://knowdive.disi.unitn.it/etype#code> "OSP042101042014" .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#name> "OSPEDALE SAN CAMILLO" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#hospitalType> "OSPEDALE CLASSIFICATO O ASSIMILATO AI SENSI DELL`ART.1, ULTIMO COMMA, DELLA LEGGE 132/1968" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#address> "VIA PODESTA GIOVANELLI 19" .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#phone> "0461216111" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#latitude> "46.065474"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#longitude> "11.131722"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042015> <http://knowdive.disi.unitn.it/etype#code> "OSP042101042015" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042016> <http://knowdive.disi.unitn.it/etype#latitude> "45.921304"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042016> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042016> <http://knowdive.disi.unitn.it/etype#address> "VIA D.CHIESA ,2" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042016> <http://knowdive.disi.unitn.it/etype#name> "IST.RIAB.S.STEFANO-U.O. OSP. S.PANCRAZIO" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042016> <http://knowdive.disi.unitn.it/etype#longitude> "10.882587"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042016> <http://knowdive.disi.unitn.it/etype#hospitalType> "CASA DI CURA PRIVATA" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042016> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022006> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042016> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042016> <http://knowdive.disi.unitn.it/etype#phone> "0464586200" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042016> <http://knowdive.disi.unitn.it/etype#code> "OSP042101042016" .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042018> <http://knowdive.disi.unitn.it/etype#hospitalType> "CASA DI CURA PRIVATA" .
+<http://knowdive.disi.unitn.it/thf/municipality/022006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042018> <http://knowdive.disi.unitn.it/etype#longitude> "10.870444"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042018> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042018> <http://knowdive.disi.unitn.it/etype#latitude> "45.919481"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042018> <http://knowdive.disi.unitn.it/etype#phone> "0464588400" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042018> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042018> <http://knowdive.disi.unitn.it/etype#address> "VIA XXI APRILE, 1" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042018> <http://knowdive.disi.unitn.it/etype#name> "CASA DI CURA EREMO DI ARCO SRL" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042018> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022006> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042018> <http://knowdive.disi.unitn.it/etype#code> "OSP042101042018" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://knowdive.disi.unitn.it/etype#latitude> "45.916767"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://knowdive.disi.unitn.it/etype#name> "CASA DI CURA REGINA" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://knowdive.disi.unitn.it/etype#address> "VIA POMERIO, 3" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://knowdive.disi.unitn.it/etype#longitude> "10.886541"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://knowdive.disi.unitn.it/etype#hospitalType> "CASA DI CURA PRIVATA" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022006> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://knowdive.disi.unitn.it/etype#phone> "0464517525" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042019> <http://knowdive.disi.unitn.it/etype#code> "OSP042101042019" .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022161> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#phone> "0464491111" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#address> "VIA BELLINI 11" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#hospitalType> "CASA DI CURA PRIVATA" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#longitude> "11.045548"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#code> "OSP042101042020" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#latitude> "45.898984"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042020> <http://knowdive.disi.unitn.it/etype#name> "CASA DI CURA SOLATRIX" .
+<http://knowdive.disi.unitn.it/thf/municipality/022161> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#address> "VIA PIAVE 78" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#phone> "0461916000" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#hospitalType> "CASA DI CURA PRIVATA" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#name> "CASA DI CURA VILLA BIANCA" .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#longitude> "11.126697"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Hospital> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#latitude> "46.063077"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#code> "OSP042101042022" .
+<http://knowdive.disi.unitn.it/thf/hospital/OSP042101042022> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+

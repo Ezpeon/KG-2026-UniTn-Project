@@ -1,0 +1,258 @@
+<http://knowdive.disi.unitn.it/thf/line/U396> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U396> <http://knowdive.disi.unitn.it/etype#code> "U396" .
+<http://knowdive.disi.unitn.it/thf/line/U396> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U396> <http://knowdive.disi.unitn.it/etype#name> "Trento 3" .
+<http://knowdive.disi.unitn.it/thf/line/U396> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/U400> <http://knowdive.disi.unitn.it/etype#code> "U400" .
+<http://knowdive.disi.unitn.it/thf/line/U400> <http://knowdive.disi.unitn.it/etype#name> "Trento 5" .
+<http://knowdive.disi.unitn.it/thf/line/U400> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U400> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U400> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/line/U402> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U402> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U402> <http://knowdive.disi.unitn.it/etype#code> "U402" .
+<http://knowdive.disi.unitn.it/thf/line/U402> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U402> <http://knowdive.disi.unitn.it/etype#name> "Trento 7" .
+
+<http://knowdive.disi.unitn.it/thf/line/U404> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U404> <http://knowdive.disi.unitn.it/etype#name> "Trento 8" .
+<http://knowdive.disi.unitn.it/thf/line/U404> <http://knowdive.disi.unitn.it/etype#code> "U404" .
+<http://knowdive.disi.unitn.it/thf/line/U404> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U404> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/U406> <http://knowdive.disi.unitn.it/etype#code> "U406" .
+<http://knowdive.disi.unitn.it/thf/line/U406> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U406> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U406> <http://knowdive.disi.unitn.it/etype#name> "Trento 9" .
+<http://knowdive.disi.unitn.it/thf/line/U406> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/line/U408> <http://knowdive.disi.unitn.it/etype#code> "U408" .
+<http://knowdive.disi.unitn.it/thf/line/U408> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U408> <http://knowdive.disi.unitn.it/etype#name> "Trento 10" .
+<http://knowdive.disi.unitn.it/thf/line/U408> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U408> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/U425> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U425> <http://knowdive.disi.unitn.it/etype#code> "U425" .
+<http://knowdive.disi.unitn.it/thf/line/U425> <http://knowdive.disi.unitn.it/etype#name> "Trento 11" .
+<http://knowdive.disi.unitn.it/thf/line/U425> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U425> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/U466> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U466> <http://knowdive.disi.unitn.it/etype#name> "Trento 13" .
+<http://knowdive.disi.unitn.it/thf/line/U466> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U466> <http://knowdive.disi.unitn.it/etype#code> "U466" .
+<http://knowdive.disi.unitn.it/thf/line/U466> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/line/U478> <http://knowdive.disi.unitn.it/etype#code> "U478" .
+<http://knowdive.disi.unitn.it/thf/line/U478> <http://knowdive.disi.unitn.it/etype#name> "Trento 15" .
+<http://knowdive.disi.unitn.it/thf/line/U478> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U478> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U478> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/U484> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U484> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U484> <http://knowdive.disi.unitn.it/etype#code> "U484" .
+<http://knowdive.disi.unitn.it/thf/line/U484> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U484> <http://knowdive.disi.unitn.it/etype#name> "Trento 16" .
+
+<http://knowdive.disi.unitn.it/thf/line/U512> <http://knowdive.disi.unitn.it/etype#name> "Rovereto 7" .
+<http://knowdive.disi.unitn.it/thf/line/U512> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U512> <http://knowdive.disi.unitn.it/etype#code> "U512" .
+<http://knowdive.disi.unitn.it/thf/line/U512> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U512> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/U531> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U531> <http://knowdive.disi.unitn.it/etype#code> "U531" .
+<http://knowdive.disi.unitn.it/thf/line/U531> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U531> <http://knowdive.disi.unitn.it/etype#name> "Trento Fu" .
+<http://knowdive.disi.unitn.it/thf/line/U531> <http://knowdive.disi.unitn.it/etype#mode> "aerial lift" .
+
+<http://knowdive.disi.unitn.it/thf/line/U533> <http://knowdive.disi.unitn.it/etype#name> "Trento C" .
+<http://knowdive.disi.unitn.it/thf/line/U533> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U533> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U533> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U533> <http://knowdive.disi.unitn.it/etype#code> "U533" .
+
+<http://knowdive.disi.unitn.it/thf/line/U535> <http://knowdive.disi.unitn.it/etype#name> "Trento 5/" .
+<http://knowdive.disi.unitn.it/thf/line/U535> <http://knowdive.disi.unitn.it/etype#code> "U535" .
+<http://knowdive.disi.unitn.it/thf/line/U535> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U535> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U535> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/U536> <http://knowdive.disi.unitn.it/etype#name> "Trento 1" .
+<http://knowdive.disi.unitn.it/thf/line/U536> <http://knowdive.disi.unitn.it/etype#code> "U536" .
+<http://knowdive.disi.unitn.it/thf/line/U536> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U536> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U536> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/line/U538> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U538> <http://knowdive.disi.unitn.it/etype#name> "Trento 2" .
+<http://knowdive.disi.unitn.it/thf/line/U538> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U538> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U538> <http://knowdive.disi.unitn.it/etype#code> "U538" .
+
+<http://knowdive.disi.unitn.it/thf/line/U539> <http://knowdive.disi.unitn.it/etype#name> "Trento 4" .
+<http://knowdive.disi.unitn.it/thf/line/U539> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U539> <http://knowdive.disi.unitn.it/etype#code> "U539" .
+<http://knowdive.disi.unitn.it/thf/line/U539> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U539> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/line/U541> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U541> <http://knowdive.disi.unitn.it/etype#name> "Trento 6" .
+<http://knowdive.disi.unitn.it/thf/line/U541> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U541> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U541> <http://knowdive.disi.unitn.it/etype#code> "U541" .
+
+<http://knowdive.disi.unitn.it/thf/line/U562> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U562> <http://knowdive.disi.unitn.it/etype#code> "U562" .
+<http://knowdive.disi.unitn.it/thf/line/U562> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U562> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U562> <http://knowdive.disi.unitn.it/etype#name> "Rovereto A" .
+
+<http://knowdive.disi.unitn.it/thf/line/U563> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U563> <http://knowdive.disi.unitn.it/etype#name> "Rovereto B" .
+<http://knowdive.disi.unitn.it/thf/line/U563> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U563> <http://knowdive.disi.unitn.it/etype#code> "U563" .
+<http://knowdive.disi.unitn.it/thf/line/U563> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/U566> <http://knowdive.disi.unitn.it/etype#code> "U566" .
+<http://knowdive.disi.unitn.it/thf/line/U566> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U566> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U566> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U566> <http://knowdive.disi.unitn.it/etype#name> "Rovereto AB" .
+
+<http://knowdive.disi.unitn.it/thf/line/U568> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U568> <http://knowdive.disi.unitn.it/etype#name> "Trento G" .
+<http://knowdive.disi.unitn.it/thf/line/U568> <http://knowdive.disi.unitn.it/etype#code> "U568" .
+<http://knowdive.disi.unitn.it/thf/line/U568> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U568> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/line/U570> <http://knowdive.disi.unitn.it/etype#name> "Trento CM" .
+<http://knowdive.disi.unitn.it/thf/line/U570> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U570> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U570> <http://knowdive.disi.unitn.it/etype#code> "U570" .
+<http://knowdive.disi.unitn.it/thf/line/U570> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/U578> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U578> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U578> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U578> <http://knowdive.disi.unitn.it/etype#name> "Rovereto 1" .
+<http://knowdive.disi.unitn.it/thf/line/U578> <http://knowdive.disi.unitn.it/etype#code> "U578" .
+
+<http://knowdive.disi.unitn.it/thf/line/U580> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U580> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U580> <http://knowdive.disi.unitn.it/etype#code> "U580" .
+<http://knowdive.disi.unitn.it/thf/line/U580> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U580> <http://knowdive.disi.unitn.it/etype#name> "Rovereto 6" .
+
+<http://knowdive.disi.unitn.it/thf/line/U582> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U582> <http://knowdive.disi.unitn.it/etype#name> "Rovereto 2" .
+<http://knowdive.disi.unitn.it/thf/line/U582> <http://knowdive.disi.unitn.it/etype#code> "U582" .
+<http://knowdive.disi.unitn.it/thf/line/U582> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U582> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/line/U590> <http://knowdive.disi.unitn.it/etype#code> "U590" .
+<http://knowdive.disi.unitn.it/thf/line/U590> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U590> <http://knowdive.disi.unitn.it/etype#name> "Rovereto 3" .
+<http://knowdive.disi.unitn.it/thf/line/U590> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U590> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/line/U592> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U592> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U592> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U592> <http://knowdive.disi.unitn.it/etype#name> "Rovereto 4" .
+<http://knowdive.disi.unitn.it/thf/line/U592> <http://knowdive.disi.unitn.it/etype#code> "U592" .
+
+<http://knowdive.disi.unitn.it/thf/line/U594> <http://knowdive.disi.unitn.it/etype#name> "Rovereto 5" .
+<http://knowdive.disi.unitn.it/thf/line/U594> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U594> <http://knowdive.disi.unitn.it/etype#code> "U594" .
+<http://knowdive.disi.unitn.it/thf/line/U594> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U594> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/line/U598> <http://knowdive.disi.unitn.it/etype#code> "U598" .
+<http://knowdive.disi.unitn.it/thf/line/U598> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U598> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U598> <http://knowdive.disi.unitn.it/etype#name> "Rovereto V" .
+<http://knowdive.disi.unitn.it/thf/line/U598> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/line/U601> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U601> <http://knowdive.disi.unitn.it/etype#name> "Rovereto P" .
+<http://knowdive.disi.unitn.it/thf/line/U601> <http://knowdive.disi.unitn.it/etype#code> "U601" .
+<http://knowdive.disi.unitn.it/thf/line/U601> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U601> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/line/U602> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U602> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U602> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U602> <http://knowdive.disi.unitn.it/etype#code> "U602" .
+<http://knowdive.disi.unitn.it/thf/line/U602> <http://knowdive.disi.unitn.it/etype#name> "Rovereto S" .
+
+<http://knowdive.disi.unitn.it/thf/line/U607> <http://knowdive.disi.unitn.it/etype#name> "Lavis L1" .
+<http://knowdive.disi.unitn.it/thf/line/U607> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U607> <http://knowdive.disi.unitn.it/etype#code> "U607" .
+<http://knowdive.disi.unitn.it/thf/line/U607> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/U610> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U610> <http://knowdive.disi.unitn.it/etype#name> "Lavis L3" .
+<http://knowdive.disi.unitn.it/thf/line/U610> <http://knowdive.disi.unitn.it/etype#code> "U610" .
+<http://knowdive.disi.unitn.it/thf/line/U610> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/U612> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U612> <http://knowdive.disi.unitn.it/etype#code> "U612" .
+<http://knowdive.disi.unitn.it/thf/line/U612> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U612> <http://knowdive.disi.unitn.it/etype#name> "Lavis L4" .
+
+<http://knowdive.disi.unitn.it/thf/line/U613> <http://knowdive.disi.unitn.it/etype#name> "Lavis L2" .
+<http://knowdive.disi.unitn.it/thf/line/U613> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U613> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U613> <http://knowdive.disi.unitn.it/etype#code> "U613" .
+
+<http://knowdive.disi.unitn.it/thf/line/U615> <http://knowdive.disi.unitn.it/etype#code> "U615" .
+<http://knowdive.disi.unitn.it/thf/line/U615> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U615> <http://knowdive.disi.unitn.it/etype#name> "Trento M" .
+<http://knowdive.disi.unitn.it/thf/line/U615> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U615> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/U621> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U621> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U621> <http://knowdive.disi.unitn.it/etype#name> "Trento N" .
+<http://knowdive.disi.unitn.it/thf/line/U621> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U621> <http://knowdive.disi.unitn.it/etype#code> "U621" .
+
+<http://knowdive.disi.unitn.it/thf/line/U623> <http://knowdive.disi.unitn.it/etype#name> "Trento 19" .
+<http://knowdive.disi.unitn.it/thf/line/U623> <http://knowdive.disi.unitn.it/etype#code> "U623" .
+<http://knowdive.disi.unitn.it/thf/line/U623> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U623> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U623> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+
+<http://knowdive.disi.unitn.it/thf/line/U624> <http://knowdive.disi.unitn.it/etype#code> "U624" .
+<http://knowdive.disi.unitn.it/thf/line/U624> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U624> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U624> <http://knowdive.disi.unitn.it/etype#name> "Trento 12" .
+<http://knowdive.disi.unitn.it/thf/line/U624> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+
+<http://knowdive.disi.unitn.it/thf/line/U626> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U626> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U626> <http://knowdive.disi.unitn.it/etype#name> "Trento 14" .
+<http://knowdive.disi.unitn.it/thf/line/U626> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U626> <http://knowdive.disi.unitn.it/etype#code> "U626" .
+
+<http://knowdive.disi.unitn.it/thf/line/U629> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U629> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U629> <http://knowdive.disi.unitn.it/etype#wheelchairAccessible> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/line/U629> <http://knowdive.disi.unitn.it/etype#name> "Trento 17" .
+<http://knowdive.disi.unitn.it/thf/line/U629> <http://knowdive.disi.unitn.it/etype#code> "U629" .
+
+<http://knowdive.disi.unitn.it/thf/line/U634> <http://knowdive.disi.unitn.it/etype#code> "U634" .
+<http://knowdive.disi.unitn.it/thf/line/U634> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U634> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+<http://knowdive.disi.unitn.it/thf/line/U634> <http://knowdive.disi.unitn.it/etype#name> "Trento 18" .
+
+<http://knowdive.disi.unitn.it/thf/line/U636> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Line> .
+<http://knowdive.disi.unitn.it/thf/line/U636> <http://knowdive.disi.unitn.it/etype#code> "U636" .
+<http://knowdive.disi.unitn.it/thf/line/U636> <http://knowdive.disi.unitn.it/etype#name> "Rovereto C" .
+<http://knowdive.disi.unitn.it/thf/line/U636> <http://knowdive.disi.unitn.it/etype#mode> "bus" .
+

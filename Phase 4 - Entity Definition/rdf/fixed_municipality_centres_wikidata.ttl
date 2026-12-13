@@ -1,0 +1,1162 @@
+<http://knowdive.disi.unitn.it/thf/municipality/022001> <http://knowdive.disi.unitn.it/etype#name> "Ala" .
+<http://knowdive.disi.unitn.it/thf/municipality/022001> <http://knowdive.disi.unitn.it/etype#longitude> "11.00458"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022001> <http://knowdive.disi.unitn.it/etype#latitude> "45.76072"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022001> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q243644" .
+<http://knowdive.disi.unitn.it/thf/municipality/022001> <http://knowdive.disi.unitn.it/etype#istatCode> "022001" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022002> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q243678" .
+<http://knowdive.disi.unitn.it/thf/municipality/022002> <http://knowdive.disi.unitn.it/etype#longitude> "11.2"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022002> <http://knowdive.disi.unitn.it/etype#name> "Albiano" .
+<http://knowdive.disi.unitn.it/thf/municipality/022002> <http://knowdive.disi.unitn.it/etype#istatCode> "022002" .
+<http://knowdive.disi.unitn.it/thf/municipality/022002> <http://knowdive.disi.unitn.it/etype#latitude> "46.15"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022003> <http://knowdive.disi.unitn.it/etype#longitude> "11.09371055"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022003> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q243711" .
+<http://knowdive.disi.unitn.it/thf/municipality/022003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022003> <http://knowdive.disi.unitn.it/etype#istatCode> "022003" .
+<http://knowdive.disi.unitn.it/thf/municipality/022003> <http://knowdive.disi.unitn.it/etype#name> "Aldeno" .
+<http://knowdive.disi.unitn.it/thf/municipality/022003> <http://knowdive.disi.unitn.it/etype#latitude> "45.9738263"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022005> <http://knowdive.disi.unitn.it/etype#latitude> "46.166666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022005> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q243857" .
+<http://knowdive.disi.unitn.it/thf/municipality/022005> <http://knowdive.disi.unitn.it/etype#longitude> "11.004444444"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022005> <http://knowdive.disi.unitn.it/etype#istatCode> "022005" .
+<http://knowdive.disi.unitn.it/thf/municipality/022005> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022005> <http://knowdive.disi.unitn.it/etype#name> "Andalo" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022006> <http://knowdive.disi.unitn.it/etype#name> "Arco" .
+<http://knowdive.disi.unitn.it/thf/municipality/022006> <http://knowdive.disi.unitn.it/etype#latitude> "45.916666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022006> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q138473" .
+<http://knowdive.disi.unitn.it/thf/municipality/022006> <http://knowdive.disi.unitn.it/etype#longitude> "10.883333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022006> <http://knowdive.disi.unitn.it/etype#istatCode> "022006" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022007> <http://knowdive.disi.unitn.it/etype#name> "Avio" .
+<http://knowdive.disi.unitn.it/thf/municipality/022007> <http://knowdive.disi.unitn.it/etype#istatCode> "022007" .
+<http://knowdive.disi.unitn.it/thf/municipality/022007> <http://knowdive.disi.unitn.it/etype#longitude> "10.93938"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022007> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022007> <http://knowdive.disi.unitn.it/etype#latitude> "45.73396"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022007> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q243944" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022009> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022009> <http://knowdive.disi.unitn.it/etype#istatCode> "022009" .
+<http://knowdive.disi.unitn.it/thf/municipality/022009> <http://knowdive.disi.unitn.it/etype#longitude> "11.244633333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022009> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q244005" .
+<http://knowdive.disi.unitn.it/thf/municipality/022009> <http://knowdive.disi.unitn.it/etype#name> "Baselga di Piné" .
+<http://knowdive.disi.unitn.it/thf/municipality/022009> <http://knowdive.disi.unitn.it/etype#latitude> "46.129763888"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022011> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q244037" .
+<http://knowdive.disi.unitn.it/thf/municipality/022011> <http://knowdive.disi.unitn.it/etype#name> "Bedollo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022011> <http://knowdive.disi.unitn.it/etype#longitude> "11.3"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022011> <http://knowdive.disi.unitn.it/etype#latitude> "46.166666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022011> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022011> <http://knowdive.disi.unitn.it/etype#istatCode> "022011" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022013> <http://knowdive.disi.unitn.it/etype#longitude> "11.108611111"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022013> <http://knowdive.disi.unitn.it/etype#name> "Besenello" .
+<http://knowdive.disi.unitn.it/thf/municipality/022013> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022013> <http://knowdive.disi.unitn.it/etype#istatCode> "022013" .
+<http://knowdive.disi.unitn.it/thf/municipality/022013> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q244085" .
+<http://knowdive.disi.unitn.it/thf/municipality/022013> <http://knowdive.disi.unitn.it/etype#latitude> "45.941944444"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022015> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q244141" .
+<http://knowdive.disi.unitn.it/thf/municipality/022015> <http://knowdive.disi.unitn.it/etype#latitude> "46.08041"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022015> <http://knowdive.disi.unitn.it/etype#longitude> "11.55396"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022015> <http://knowdive.disi.unitn.it/etype#istatCode> "022015" .
+<http://knowdive.disi.unitn.it/thf/municipality/022015> <http://knowdive.disi.unitn.it/etype#name> "Bieno" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022017> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022017> <http://knowdive.disi.unitn.it/etype#latitude> "46.02257"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022017> <http://knowdive.disi.unitn.it/etype#istatCode> "022017" .
+<http://knowdive.disi.unitn.it/thf/municipality/022017> <http://knowdive.disi.unitn.it/etype#longitude> "10.82368"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022017> <http://knowdive.disi.unitn.it/etype#name> "Bleggio Superiore" .
+<http://knowdive.disi.unitn.it/thf/municipality/022017> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q244220" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022018> <http://knowdive.disi.unitn.it/etype#latitude> "46.1184738"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022018> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q244235" .
+<http://knowdive.disi.unitn.it/thf/municipality/022018> <http://knowdive.disi.unitn.it/etype#istatCode> "022018" .
+<http://knowdive.disi.unitn.it/thf/municipality/022018> <http://knowdive.disi.unitn.it/etype#longitude> "10.7718601"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022018> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022018> <http://knowdive.disi.unitn.it/etype#name> "Bocenago" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022021> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022021> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q246478" .
+<http://knowdive.disi.unitn.it/thf/municipality/022021> <http://knowdive.disi.unitn.it/etype#istatCode> "022021" .
+<http://knowdive.disi.unitn.it/thf/municipality/022021> <http://knowdive.disi.unitn.it/etype#longitude> "10.55027"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022021> <http://knowdive.disi.unitn.it/etype#latitude> "45.80649"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022021> <http://knowdive.disi.unitn.it/etype#name> "Bondone" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022022> <http://knowdive.disi.unitn.it/etype#name> "Borgo Valsugana" .
+<http://knowdive.disi.unitn.it/thf/municipality/022022> <http://knowdive.disi.unitn.it/etype#longitude> "11.45"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022022> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q246524" .
+<http://knowdive.disi.unitn.it/thf/municipality/022022> <http://knowdive.disi.unitn.it/etype#istatCode> "022022" .
+<http://knowdive.disi.unitn.it/thf/municipality/022022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022022> <http://knowdive.disi.unitn.it/etype#latitude> "46.05"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022025> <http://knowdive.disi.unitn.it/etype#name> "Brentonico" .
+<http://knowdive.disi.unitn.it/thf/municipality/022025> <http://knowdive.disi.unitn.it/etype#istatCode> "022025" .
+<http://knowdive.disi.unitn.it/thf/municipality/022025> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022025> <http://knowdive.disi.unitn.it/etype#latitude> "45.816666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022025> <http://knowdive.disi.unitn.it/etype#longitude> "10.95"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022025> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q246705" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022026> <http://knowdive.disi.unitn.it/etype#longitude> "10.970899"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022026> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q246777" .
+<http://knowdive.disi.unitn.it/thf/municipality/022026> <http://knowdive.disi.unitn.it/etype#istatCode> "022026" .
+<http://knowdive.disi.unitn.it/thf/municipality/022026> <http://knowdive.disi.unitn.it/etype#name> "Bresimo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022026> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022026> <http://knowdive.disi.unitn.it/etype#latitude> "46.411815"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022029> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022029> <http://knowdive.disi.unitn.it/etype#latitude> "46.133333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022029> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q256818" .
+<http://knowdive.disi.unitn.it/thf/municipality/022029> <http://knowdive.disi.unitn.it/etype#name> "Caderzone Terme" .
+<http://knowdive.disi.unitn.it/thf/municipality/022029> <http://knowdive.disi.unitn.it/etype#longitude> "10.75"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022029> <http://knowdive.disi.unitn.it/etype#istatCode> "022029" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022032> <http://knowdive.disi.unitn.it/etype#latitude> "46.003611111"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022032> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022032> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q257081" .
+<http://knowdive.disi.unitn.it/thf/municipality/022032> <http://knowdive.disi.unitn.it/etype#longitude> "11.2425"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022032> <http://knowdive.disi.unitn.it/etype#istatCode> "022032" .
+<http://knowdive.disi.unitn.it/thf/municipality/022032> <http://knowdive.disi.unitn.it/etype#name> "Calceranica al Lago" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022033> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022033> <http://knowdive.disi.unitn.it/etype#istatCode> "022033" .
+<http://knowdive.disi.unitn.it/thf/municipality/022033> <http://knowdive.disi.unitn.it/etype#longitude> "10.95"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022033> <http://knowdive.disi.unitn.it/etype#latitude> "46.366666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022033> <http://knowdive.disi.unitn.it/etype#name> "Caldes" .
+<http://knowdive.disi.unitn.it/thf/municipality/022033> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q257221" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022034> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q257357" .
+<http://knowdive.disi.unitn.it/thf/municipality/022034> <http://knowdive.disi.unitn.it/etype#istatCode> "022034" .
+<http://knowdive.disi.unitn.it/thf/municipality/022034> <http://knowdive.disi.unitn.it/etype#latitude> "46"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022034> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022034> <http://knowdive.disi.unitn.it/etype#longitude> "11.266666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022034> <http://knowdive.disi.unitn.it/etype#name> "Caldonazzo" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022035> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022035> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q257694" .
+<http://knowdive.disi.unitn.it/thf/municipality/022035> <http://knowdive.disi.unitn.it/etype#longitude> "11.1154043"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022035> <http://knowdive.disi.unitn.it/etype#name> "Calliano" .
+<http://knowdive.disi.unitn.it/thf/municipality/022035> <http://knowdive.disi.unitn.it/etype#latitude> "45.9391024"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022035> <http://knowdive.disi.unitn.it/etype#istatCode> "022035" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022036> <http://knowdive.disi.unitn.it/etype#longitude> "11.741525"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022036> <http://knowdive.disi.unitn.it/etype#istatCode> "022036" .
+<http://knowdive.disi.unitn.it/thf/municipality/022036> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022036> <http://knowdive.disi.unitn.it/etype#name> "Campitello di Fassa" .
+<http://knowdive.disi.unitn.it/thf/municipality/022036> <http://knowdive.disi.unitn.it/etype#latitude> "46.476168"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022036> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q257783" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022037> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022037> <http://knowdive.disi.unitn.it/etype#name> "Campodenno" .
+<http://knowdive.disi.unitn.it/thf/municipality/022037> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q257880" .
+<http://knowdive.disi.unitn.it/thf/municipality/022037> <http://knowdive.disi.unitn.it/etype#longitude> "11.033333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022037> <http://knowdive.disi.unitn.it/etype#istatCode> "022037" .
+<http://knowdive.disi.unitn.it/thf/municipality/022037> <http://knowdive.disi.unitn.it/etype#latitude> "46.25"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022038> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022038> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q257947" .
+<http://knowdive.disi.unitn.it/thf/municipality/022038> <http://knowdive.disi.unitn.it/etype#latitude> "46.156388888"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022038> <http://knowdive.disi.unitn.it/etype#longitude> "11.733611111"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022038> <http://knowdive.disi.unitn.it/etype#istatCode> "022038" .
+<http://knowdive.disi.unitn.it/thf/municipality/022038> <http://knowdive.disi.unitn.it/etype#name> "Canal San Bovo" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022039> <http://knowdive.disi.unitn.it/etype#name> "Canazei" .
+<http://knowdive.disi.unitn.it/thf/municipality/022039> <http://knowdive.disi.unitn.it/etype#longitude> "11.771075"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022039> <http://knowdive.disi.unitn.it/etype#istatCode> "022039" .
+<http://knowdive.disi.unitn.it/thf/municipality/022039> <http://knowdive.disi.unitn.it/etype#latitude> "46.476881"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022039> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022039> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q258031" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022040> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q258135" .
+<http://knowdive.disi.unitn.it/thf/municipality/022040> <http://knowdive.disi.unitn.it/etype#longitude> "11.333333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022040> <http://knowdive.disi.unitn.it/etype#latitude> "46.266666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022040> <http://knowdive.disi.unitn.it/etype#istatCode> "022040" .
+<http://knowdive.disi.unitn.it/thf/municipality/022040> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022040> <http://knowdive.disi.unitn.it/etype#name> "Capriana" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022042> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q260905" .
+<http://knowdive.disi.unitn.it/thf/municipality/022042> <http://knowdive.disi.unitn.it/etype#istatCode> "022042" .
+<http://knowdive.disi.unitn.it/thf/municipality/022042> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022042> <http://knowdive.disi.unitn.it/etype#latitude> "46.1691"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022042> <http://knowdive.disi.unitn.it/etype#longitude> "10.763769444"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022042> <http://knowdive.disi.unitn.it/etype#name> "Carisolo" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022043> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022043> <http://knowdive.disi.unitn.it/etype#name> "Carzano" .
+<http://knowdive.disi.unitn.it/thf/municipality/022043> <http://knowdive.disi.unitn.it/etype#longitude> "11.49379"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022043> <http://knowdive.disi.unitn.it/etype#latitude> "46.07091"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022043> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q264716" .
+<http://knowdive.disi.unitn.it/thf/municipality/022043> <http://knowdive.disi.unitn.it/etype#istatCode> "022043" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022045> <http://knowdive.disi.unitn.it/etype#longitude> "10.6"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022045> <http://knowdive.disi.unitn.it/etype#latitude> "45.916666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022045> <http://knowdive.disi.unitn.it/etype#name> "Castel Condino" .
+<http://knowdive.disi.unitn.it/thf/municipality/022045> <http://knowdive.disi.unitn.it/etype#istatCode> "022045" .
+<http://knowdive.disi.unitn.it/thf/municipality/022045> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022045> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q264747" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022047> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q177170" .
+<http://knowdive.disi.unitn.it/thf/municipality/022047> <http://knowdive.disi.unitn.it/etype#longitude> "11.4172"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022047> <http://knowdive.disi.unitn.it/etype#istatCode> "022047" .
+<http://knowdive.disi.unitn.it/thf/municipality/022047> <http://knowdive.disi.unitn.it/etype#latitude> "46.27208"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022047> <http://knowdive.disi.unitn.it/etype#name> "Castello-Molina di Fiemme" .
+<http://knowdive.disi.unitn.it/thf/municipality/022047> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022048> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022048> <http://knowdive.disi.unitn.it/etype#longitude> "11.63331"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022048> <http://knowdive.disi.unitn.it/etype#latitude> "46.06343"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022048> <http://knowdive.disi.unitn.it/etype#name> "Castello Tesino" .
+<http://knowdive.disi.unitn.it/thf/municipality/022048> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q264885" .
+<http://knowdive.disi.unitn.it/thf/municipality/022048> <http://knowdive.disi.unitn.it/etype#istatCode> "022048" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022049> <http://knowdive.disi.unitn.it/etype#istatCode> "022049" .
+<http://knowdive.disi.unitn.it/thf/municipality/022049> <http://knowdive.disi.unitn.it/etype#longitude> "11.49421"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022049> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022049> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q265003" .
+<http://knowdive.disi.unitn.it/thf/municipality/022049> <http://knowdive.disi.unitn.it/etype#name> "Castelnuovo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022049> <http://knowdive.disi.unitn.it/etype#latitude> "46.05192"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022050> <http://knowdive.disi.unitn.it/etype#longitude> "11.460555555"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022050> <http://knowdive.disi.unitn.it/etype#name> "Cavalese" .
+<http://knowdive.disi.unitn.it/thf/municipality/022050> <http://knowdive.disi.unitn.it/etype#istatCode> "022050" .
+<http://knowdive.disi.unitn.it/thf/municipality/022050> <http://knowdive.disi.unitn.it/etype#latitude> "46.291111111"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022050> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q265227" .
+<http://knowdive.disi.unitn.it/thf/municipality/022050> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022051> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q265097" .
+<http://knowdive.disi.unitn.it/thf/municipality/022051> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022051> <http://knowdive.disi.unitn.it/etype#name> "Cavareno" .
+<http://knowdive.disi.unitn.it/thf/municipality/022051> <http://knowdive.disi.unitn.it/etype#istatCode> "022051" .
+<http://knowdive.disi.unitn.it/thf/municipality/022051> <http://knowdive.disi.unitn.it/etype#longitude> "11.138073"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022051> <http://knowdive.disi.unitn.it/etype#latitude> "46.408412"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022052> <http://knowdive.disi.unitn.it/etype#name> "Cavedago" .
+<http://knowdive.disi.unitn.it/thf/municipality/022052> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q265159" .
+<http://knowdive.disi.unitn.it/thf/municipality/022052> <http://knowdive.disi.unitn.it/etype#longitude> "11.033333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022052> <http://knowdive.disi.unitn.it/etype#istatCode> "022052" .
+<http://knowdive.disi.unitn.it/thf/municipality/022052> <http://knowdive.disi.unitn.it/etype#latitude> "46.183333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022052> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022053> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022053> <http://knowdive.disi.unitn.it/etype#name> "Cavedine" .
+<http://knowdive.disi.unitn.it/thf/municipality/022053> <http://knowdive.disi.unitn.it/etype#istatCode> "022053" .
+<http://knowdive.disi.unitn.it/thf/municipality/022053> <http://knowdive.disi.unitn.it/etype#longitude> "10.966666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022053> <http://knowdive.disi.unitn.it/etype#latitude> "46"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022053> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q265651" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022054> <http://knowdive.disi.unitn.it/etype#istatCode> "022054" .
+<http://knowdive.disi.unitn.it/thf/municipality/022054> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q266420" .
+<http://knowdive.disi.unitn.it/thf/municipality/022054> <http://knowdive.disi.unitn.it/etype#name> "Cavizzana" .
+<http://knowdive.disi.unitn.it/thf/municipality/022054> <http://knowdive.disi.unitn.it/etype#latitude> "46.3675013"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022054> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022054> <http://knowdive.disi.unitn.it/etype#longitude> "10.957923"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022058> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022058> <http://knowdive.disi.unitn.it/etype#latitude> "45.97902"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022058> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q267843" .
+<http://knowdive.disi.unitn.it/thf/municipality/022058> <http://knowdive.disi.unitn.it/etype#istatCode> "022058" .
+<http://knowdive.disi.unitn.it/thf/municipality/022058> <http://knowdive.disi.unitn.it/etype#name> "Cimone" .
+<http://knowdive.disi.unitn.it/thf/municipality/022058> <http://knowdive.disi.unitn.it/etype#longitude> "11.0699"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022059> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q268071" .
+<http://knowdive.disi.unitn.it/thf/municipality/022059> <http://knowdive.disi.unitn.it/etype#name> "Cinte Tesino" .
+<http://knowdive.disi.unitn.it/thf/municipality/022059> <http://knowdive.disi.unitn.it/etype#longitude> "11.61547"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022059> <http://knowdive.disi.unitn.it/etype#latitude> "46.05611"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022059> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022059> <http://knowdive.disi.unitn.it/etype#istatCode> "022059" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022060> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q268240" .
+<http://knowdive.disi.unitn.it/thf/municipality/022060> <http://knowdive.disi.unitn.it/etype#name> "Cis" .
+<http://knowdive.disi.unitn.it/thf/municipality/022060> <http://knowdive.disi.unitn.it/etype#istatCode> "022060" .
+<http://knowdive.disi.unitn.it/thf/municipality/022060> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022060> <http://knowdive.disi.unitn.it/etype#latitude> "46.3996927"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022060> <http://knowdive.disi.unitn.it/etype#longitude> "11.0015868"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022061> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q268345" .
+<http://knowdive.disi.unitn.it/thf/municipality/022061> <http://knowdive.disi.unitn.it/etype#longitude> "11.1816349"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022061> <http://knowdive.disi.unitn.it/etype#name> "Civezzano" .
+<http://knowdive.disi.unitn.it/thf/municipality/022061> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022061> <http://knowdive.disi.unitn.it/etype#istatCode> "022061" .
+<http://knowdive.disi.unitn.it/thf/municipality/022061> <http://knowdive.disi.unitn.it/etype#latitude> "46.1001472"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022062> <http://knowdive.disi.unitn.it/etype#istatCode> "022062" .
+<http://knowdive.disi.unitn.it/thf/municipality/022062> <http://knowdive.disi.unitn.it/etype#name> "Cles" .
+<http://knowdive.disi.unitn.it/thf/municipality/022062> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q268459" .
+<http://knowdive.disi.unitn.it/thf/municipality/022062> <http://knowdive.disi.unitn.it/etype#longitude> "11.033333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022062> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022062> <http://knowdive.disi.unitn.it/etype#latitude> "46.366666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022064> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022064> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q269023" .
+<http://knowdive.disi.unitn.it/thf/municipality/022064> <http://knowdive.disi.unitn.it/etype#latitude> "46.316666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022064> <http://knowdive.disi.unitn.it/etype#name> "Commezzadura" .
+<http://knowdive.disi.unitn.it/thf/municipality/022064> <http://knowdive.disi.unitn.it/etype#longitude> "10.833333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022064> <http://knowdive.disi.unitn.it/etype#istatCode> "022064" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022068> <http://knowdive.disi.unitn.it/etype#latitude> "46.3447169"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022068> <http://knowdive.disi.unitn.it/etype#istatCode> "022068" .
+<http://knowdive.disi.unitn.it/thf/municipality/022068> <http://knowdive.disi.unitn.it/etype#name> "Croviana" .
+<http://knowdive.disi.unitn.it/thf/municipality/022068> <http://knowdive.disi.unitn.it/etype#longitude> "10.9044349"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022068> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022068> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q269923" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022071> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q124417" .
+<http://knowdive.disi.unitn.it/thf/municipality/022071> <http://knowdive.disi.unitn.it/etype#latitude> "46.4"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022071> <http://knowdive.disi.unitn.it/etype#istatCode> "022071" .
+<http://knowdive.disi.unitn.it/thf/municipality/022071> <http://knowdive.disi.unitn.it/etype#name> "Dambel" .
+<http://knowdive.disi.unitn.it/thf/municipality/022071> <http://knowdive.disi.unitn.it/etype#longitude> "11.1"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022071> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022074> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022074> <http://knowdive.disi.unitn.it/etype#latitude> "46.283333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022074> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q270602" .
+<http://knowdive.disi.unitn.it/thf/municipality/022074> <http://knowdive.disi.unitn.it/etype#longitude> "11.05"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022074> <http://knowdive.disi.unitn.it/etype#istatCode> "022074" .
+<http://knowdive.disi.unitn.it/thf/municipality/022074> <http://knowdive.disi.unitn.it/etype#name> "Denno" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022078> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q271150" .
+<http://knowdive.disi.unitn.it/thf/municipality/022078> <http://knowdive.disi.unitn.it/etype#istatCode> "022078" .
+<http://knowdive.disi.unitn.it/thf/municipality/022078> <http://knowdive.disi.unitn.it/etype#name> "Drena" .
+<http://knowdive.disi.unitn.it/thf/municipality/022078> <http://knowdive.disi.unitn.it/etype#longitude> "10.95"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022078> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022078> <http://knowdive.disi.unitn.it/etype#latitude> "45.966666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022079> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022079> <http://knowdive.disi.unitn.it/etype#name> "Dro" .
+<http://knowdive.disi.unitn.it/thf/municipality/022079> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q286424" .
+<http://knowdive.disi.unitn.it/thf/municipality/022079> <http://knowdive.disi.unitn.it/etype#latitude> "45.966666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022079> <http://knowdive.disi.unitn.it/etype#istatCode> "022079" .
+<http://knowdive.disi.unitn.it/thf/municipality/022079> <http://knowdive.disi.unitn.it/etype#longitude> "10.916666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022081> <http://knowdive.disi.unitn.it/etype#istatCode> "022081" .
+<http://knowdive.disi.unitn.it/thf/municipality/022081> <http://knowdive.disi.unitn.it/etype#longitude> "11.066666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022081> <http://knowdive.disi.unitn.it/etype#latitude> "46.183333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022081> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022081> <http://knowdive.disi.unitn.it/etype#name> "Fai della Paganella" .
+<http://knowdive.disi.unitn.it/thf/municipality/022081> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q286597" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022083> <http://knowdive.disi.unitn.it/etype#name> "Fiavé" .
+<http://knowdive.disi.unitn.it/thf/municipality/022083> <http://knowdive.disi.unitn.it/etype#istatCode> "022083" .
+<http://knowdive.disi.unitn.it/thf/municipality/022083> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q286808" .
+<http://knowdive.disi.unitn.it/thf/municipality/022083> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022083> <http://knowdive.disi.unitn.it/etype#latitude> "46.004444444"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022083> <http://knowdive.disi.unitn.it/etype#longitude> "10.842222222"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022085> <http://knowdive.disi.unitn.it/etype#latitude> "46.111083333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022085> <http://knowdive.disi.unitn.it/etype#name> "Fierozzo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022085> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q286931" .
+<http://knowdive.disi.unitn.it/thf/municipality/022085> <http://knowdive.disi.unitn.it/etype#longitude> "11.318277777"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022085> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022085> <http://knowdive.disi.unitn.it/etype#istatCode> "022085" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022087> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022087> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q287093" .
+<http://knowdive.disi.unitn.it/thf/municipality/022087> <http://knowdive.disi.unitn.it/etype#istatCode> "022087" .
+<http://knowdive.disi.unitn.it/thf/municipality/022087> <http://knowdive.disi.unitn.it/etype#latitude> "45.916666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022087> <http://knowdive.disi.unitn.it/etype#longitude> "11.183333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022087> <http://knowdive.disi.unitn.it/etype#name> "Folgaria" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022089> <http://knowdive.disi.unitn.it/etype#istatCode> "022089" .
+<http://knowdive.disi.unitn.it/thf/municipality/022089> <http://knowdive.disi.unitn.it/etype#latitude> "46.11805"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022089> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q288151" .
+<http://knowdive.disi.unitn.it/thf/municipality/022089> <http://knowdive.disi.unitn.it/etype#longitude> "11.20751"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022089> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022089> <http://knowdive.disi.unitn.it/etype#name> "Fornace" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022090> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022090> <http://knowdive.disi.unitn.it/etype#latitude> "46.083333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022090> <http://knowdive.disi.unitn.it/etype#name> "Frassilongo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022090> <http://knowdive.disi.unitn.it/etype#longitude> "11.3"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022090> <http://knowdive.disi.unitn.it/etype#istatCode> "022090" .
+<http://knowdive.disi.unitn.it/thf/municipality/022090> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q288314" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022091> <http://knowdive.disi.unitn.it/etype#name> "Garniga Terme" .
+<http://knowdive.disi.unitn.it/thf/municipality/022091> <http://knowdive.disi.unitn.it/etype#istatCode> "022091" .
+<http://knowdive.disi.unitn.it/thf/municipality/022091> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022091> <http://knowdive.disi.unitn.it/etype#latitude> "46.00253"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022091> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q288262" .
+<http://knowdive.disi.unitn.it/thf/municipality/022091> <http://knowdive.disi.unitn.it/etype#longitude> "11.08706"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022092> <http://knowdive.disi.unitn.it/etype#longitude> "11.152777777"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022092> <http://knowdive.disi.unitn.it/etype#istatCode> "022092" .
+<http://knowdive.disi.unitn.it/thf/municipality/022092> <http://knowdive.disi.unitn.it/etype#name> "Giovo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022092> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q288775" .
+<http://knowdive.disi.unitn.it/thf/municipality/022092> <http://knowdive.disi.unitn.it/etype#latitude> "46.155833333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022092> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022093> <http://knowdive.disi.unitn.it/etype#name> "Giustino" .
+<http://knowdive.disi.unitn.it/thf/municipality/022093> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022093> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q289675" .
+<http://knowdive.disi.unitn.it/thf/municipality/022093> <http://knowdive.disi.unitn.it/etype#latitude> "46.14996"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022093> <http://knowdive.disi.unitn.it/etype#longitude> "10.76801"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022093> <http://knowdive.disi.unitn.it/etype#istatCode> "022093" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022095> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022095> <http://knowdive.disi.unitn.it/etype#name> "Grigno" .
+<http://knowdive.disi.unitn.it/thf/municipality/022095> <http://knowdive.disi.unitn.it/etype#latitude> "46.01601"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022095> <http://knowdive.disi.unitn.it/etype#longitude> "11.63379"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022095> <http://knowdive.disi.unitn.it/etype#istatCode> "022095" .
+<http://knowdive.disi.unitn.it/thf/municipality/022095> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q290077" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022097> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022097> <http://knowdive.disi.unitn.it/etype#latitude> "46.152038888"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022097> <http://knowdive.disi.unitn.it/etype#istatCode> "022097" .
+<http://knowdive.disi.unitn.it/thf/municipality/022097> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q290510" .
+<http://knowdive.disi.unitn.it/thf/municipality/022097> <http://knowdive.disi.unitn.it/etype#name> "Imer" .
+<http://knowdive.disi.unitn.it/thf/municipality/022097> <http://knowdive.disi.unitn.it/etype#longitude> "11.797338888"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022098> <http://knowdive.disi.unitn.it/etype#name> "Isera" .
+<http://knowdive.disi.unitn.it/thf/municipality/022098> <http://knowdive.disi.unitn.it/etype#longitude> "11.016666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022098> <http://knowdive.disi.unitn.it/etype#istatCode> "022098" .
+<http://knowdive.disi.unitn.it/thf/municipality/022098> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022098> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q290754" .
+<http://knowdive.disi.unitn.it/thf/municipality/022098> <http://knowdive.disi.unitn.it/etype#latitude> "45.883333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022102> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q247734" .
+<http://knowdive.disi.unitn.it/thf/municipality/022102> <http://knowdive.disi.unitn.it/etype#name> "Lavarone" .
+<http://knowdive.disi.unitn.it/thf/municipality/022102> <http://knowdive.disi.unitn.it/etype#longitude> "11.266666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022102> <http://knowdive.disi.unitn.it/etype#istatCode> "022102" .
+<http://knowdive.disi.unitn.it/thf/municipality/022102> <http://knowdive.disi.unitn.it/etype#latitude> "45.933333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022102> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022103> <http://knowdive.disi.unitn.it/etype#name> "Lavis" .
+<http://knowdive.disi.unitn.it/thf/municipality/022103> <http://knowdive.disi.unitn.it/etype#longitude> "11.11226"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022103> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022103> <http://knowdive.disi.unitn.it/etype#istatCode> "022103" .
+<http://knowdive.disi.unitn.it/thf/municipality/022103> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q291902" .
+<http://knowdive.disi.unitn.it/thf/municipality/022103> <http://knowdive.disi.unitn.it/etype#latitude> "46.13901"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022104> <http://knowdive.disi.unitn.it/etype#longitude> "11.3"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022104> <http://knowdive.disi.unitn.it/etype#name> "Levico Terme" .
+<http://knowdive.disi.unitn.it/thf/municipality/022104> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q294678" .
+<http://knowdive.disi.unitn.it/thf/municipality/022104> <http://knowdive.disi.unitn.it/etype#istatCode> "022104" .
+<http://knowdive.disi.unitn.it/thf/municipality/022104> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022104> <http://knowdive.disi.unitn.it/etype#latitude> "46.016666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022106> <http://knowdive.disi.unitn.it/etype#istatCode> "022106" .
+<http://knowdive.disi.unitn.it/thf/municipality/022106> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q294810" .
+<http://knowdive.disi.unitn.it/thf/municipality/022106> <http://knowdive.disi.unitn.it/etype#latitude> "46.4"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022106> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022106> <http://knowdive.disi.unitn.it/etype#name> "Livo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022106> <http://knowdive.disi.unitn.it/etype#longitude> "11.016666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022108> <http://knowdive.disi.unitn.it/etype#name> "Lona-Lases" .
+<http://knowdive.disi.unitn.it/thf/municipality/022108> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022108> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q200925" .
+<http://knowdive.disi.unitn.it/thf/municipality/022108> <http://knowdive.disi.unitn.it/etype#longitude> "11.216666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022108> <http://knowdive.disi.unitn.it/etype#latitude> "46.15"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022108> <http://knowdive.disi.unitn.it/etype#istatCode> "022108" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022109> <http://knowdive.disi.unitn.it/etype#latitude> "45.9225"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022109> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q120272" .
+<http://knowdive.disi.unitn.it/thf/municipality/022109> <http://knowdive.disi.unitn.it/etype#istatCode> "022109" .
+<http://knowdive.disi.unitn.it/thf/municipality/022109> <http://knowdive.disi.unitn.it/etype#longitude> "11.323611111"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022109> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022109> <http://knowdive.disi.unitn.it/etype#name> "Luserna" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022110> <http://knowdive.disi.unitn.it/etype#name> "Malé" .
+<http://knowdive.disi.unitn.it/thf/municipality/022110> <http://knowdive.disi.unitn.it/etype#latitude> "46.353611111"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022110> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q295126" .
+<http://knowdive.disi.unitn.it/thf/municipality/022110> <http://knowdive.disi.unitn.it/etype#istatCode> "022110" .
+<http://knowdive.disi.unitn.it/thf/municipality/022110> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022110> <http://knowdive.disi.unitn.it/etype#longitude> "10.9125"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022112> <http://knowdive.disi.unitn.it/etype#istatCode> "022112" .
+<http://knowdive.disi.unitn.it/thf/municipality/022112> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022112> <http://knowdive.disi.unitn.it/etype#longitude> "10.7735"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022112> <http://knowdive.disi.unitn.it/etype#latitude> "46.14149"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022112> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q3498" .
+<http://knowdive.disi.unitn.it/thf/municipality/022112> <http://knowdive.disi.unitn.it/etype#name> "Massimeno" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022113> <http://knowdive.disi.unitn.it/etype#longitude> "11.729688"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022113> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022113> <http://knowdive.disi.unitn.it/etype#name> "Mazzin" .
+<http://knowdive.disi.unitn.it/thf/municipality/022113> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q295297" .
+<http://knowdive.disi.unitn.it/thf/municipality/022113> <http://knowdive.disi.unitn.it/etype#latitude> "46.470115"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022113> <http://knowdive.disi.unitn.it/etype#istatCode> "022113" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022114> <http://knowdive.disi.unitn.it/etype#longitude> "10.8"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022114> <http://knowdive.disi.unitn.it/etype#istatCode> "022114" .
+<http://knowdive.disi.unitn.it/thf/municipality/022114> <http://knowdive.disi.unitn.it/etype#name> "Mezzana" .
+<http://knowdive.disi.unitn.it/thf/municipality/022114> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q295374" .
+<http://knowdive.disi.unitn.it/thf/municipality/022114> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022114> <http://knowdive.disi.unitn.it/etype#latitude> "46.316666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022115> <http://knowdive.disi.unitn.it/etype#latitude> "46.15393"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022115> <http://knowdive.disi.unitn.it/etype#longitude> "11.80876"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022115> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022115> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q295486" .
+<http://knowdive.disi.unitn.it/thf/municipality/022115> <http://knowdive.disi.unitn.it/etype#name> "Mezzano" .
+<http://knowdive.disi.unitn.it/thf/municipality/022115> <http://knowdive.disi.unitn.it/etype#istatCode> "022115" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022116> <http://knowdive.disi.unitn.it/etype#longitude> "11.116666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022116> <http://knowdive.disi.unitn.it/etype#latitude> "46.216666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022116> <http://knowdive.disi.unitn.it/etype#name> "Mezzocorona" .
+<http://knowdive.disi.unitn.it/thf/municipality/022116> <http://knowdive.disi.unitn.it/etype#istatCode> "022116" .
+<http://knowdive.disi.unitn.it/thf/municipality/022116> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022116> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q295562" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022117> <http://knowdive.disi.unitn.it/etype#latitude> "46.209722222"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022117> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q295602" .
+<http://knowdive.disi.unitn.it/thf/municipality/022117> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022117> <http://knowdive.disi.unitn.it/etype#istatCode> "022117" .
+<http://knowdive.disi.unitn.it/thf/municipality/022117> <http://knowdive.disi.unitn.it/etype#longitude> "11.097777777"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022117> <http://knowdive.disi.unitn.it/etype#name> "Mezzolombardo" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022118> <http://knowdive.disi.unitn.it/etype#latitude> "46.3768257"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022118> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022118> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q60050" .
+<http://knowdive.disi.unitn.it/thf/municipality/022118> <http://knowdive.disi.unitn.it/etype#name> "Moena" .
+<http://knowdive.disi.unitn.it/thf/municipality/022118> <http://knowdive.disi.unitn.it/etype#istatCode> "022118" .
+<http://knowdive.disi.unitn.it/thf/municipality/022118> <http://knowdive.disi.unitn.it/etype#longitude> "11.6593511"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022120> <http://knowdive.disi.unitn.it/etype#name> "Molveno" .
+<http://knowdive.disi.unitn.it/thf/municipality/022120> <http://knowdive.disi.unitn.it/etype#istatCode> "022120" .
+<http://knowdive.disi.unitn.it/thf/municipality/022120> <http://knowdive.disi.unitn.it/etype#latitude> "46.143055555"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022120> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022120> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q295782" .
+<http://knowdive.disi.unitn.it/thf/municipality/022120> <http://knowdive.disi.unitn.it/etype#longitude> "10.964722222"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022123> <http://knowdive.disi.unitn.it/etype#latitude> "45.8513"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022123> <http://knowdive.disi.unitn.it/etype#longitude> "10.9817"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022123> <http://knowdive.disi.unitn.it/etype#name> "Mori" .
+<http://knowdive.disi.unitn.it/thf/municipality/022123> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q296217" .
+<http://knowdive.disi.unitn.it/thf/municipality/022123> <http://knowdive.disi.unitn.it/etype#istatCode> "022123" .
+<http://knowdive.disi.unitn.it/thf/municipality/022123> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022124> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q296262" .
+<http://knowdive.disi.unitn.it/thf/municipality/022124> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022124> <http://knowdive.disi.unitn.it/etype#latitude> "45.875833333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022124> <http://knowdive.disi.unitn.it/etype#name> "Nago-Torbole" .
+<http://knowdive.disi.unitn.it/thf/municipality/022124> <http://knowdive.disi.unitn.it/etype#istatCode> "022124" .
+<http://knowdive.disi.unitn.it/thf/municipality/022124> <http://knowdive.disi.unitn.it/etype#longitude> "10.891111111"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022127> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q175406" .
+<http://knowdive.disi.unitn.it/thf/municipality/022127> <http://knowdive.disi.unitn.it/etype#istatCode> "022127" .
+<http://knowdive.disi.unitn.it/thf/municipality/022127> <http://knowdive.disi.unitn.it/etype#latitude> "45.908864"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022127> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022127> <http://knowdive.disi.unitn.it/etype#name> "Nogaredo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022127> <http://knowdive.disi.unitn.it/etype#longitude> "11.01997545"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022128> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022128> <http://knowdive.disi.unitn.it/etype#latitude> "45.933333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022128> <http://knowdive.disi.unitn.it/etype#istatCode> "022128" .
+<http://knowdive.disi.unitn.it/thf/municipality/022128> <http://knowdive.disi.unitn.it/etype#name> "Nomi" .
+<http://knowdive.disi.unitn.it/thf/municipality/022128> <http://knowdive.disi.unitn.it/etype#longitude> "11.066666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022128> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q296869" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022129> <http://knowdive.disi.unitn.it/etype#latitude> "46.016666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022129> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q296977" .
+<http://knowdive.disi.unitn.it/thf/municipality/022129> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022129> <http://knowdive.disi.unitn.it/etype#longitude> "11.366666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022129> <http://knowdive.disi.unitn.it/etype#name> "Novaledo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022129> <http://knowdive.disi.unitn.it/etype#istatCode> "022129" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022130> <http://knowdive.disi.unitn.it/etype#istatCode> "022130" .
+<http://knowdive.disi.unitn.it/thf/municipality/022130> <http://knowdive.disi.unitn.it/etype#latitude> "46.04349"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022130> <http://knowdive.disi.unitn.it/etype#longitude> "11.55291"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022130> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022130> <http://knowdive.disi.unitn.it/etype#name> "Ospedaletto" .
+<http://knowdive.disi.unitn.it/thf/municipality/022130> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q296995" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022131> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022131> <http://knowdive.disi.unitn.it/etype#longitude> "10.733333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022131> <http://knowdive.disi.unitn.it/etype#name> "Ossana" .
+<http://knowdive.disi.unitn.it/thf/municipality/022131> <http://knowdive.disi.unitn.it/etype#istatCode> "022131" .
+<http://knowdive.disi.unitn.it/thf/municipality/022131> <http://knowdive.disi.unitn.it/etype#latitude> "46.3"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022131> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q297133" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022133> <http://knowdive.disi.unitn.it/etype#latitude> "46.133333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022133> <http://knowdive.disi.unitn.it/etype#longitude> "11.35"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022133> <http://knowdive.disi.unitn.it/etype#istatCode> "022133" .
+<http://knowdive.disi.unitn.it/thf/municipality/022133> <http://knowdive.disi.unitn.it/etype#name> "Palù del Fersina" .
+<http://knowdive.disi.unitn.it/thf/municipality/022133> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022133> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q297290" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022134> <http://knowdive.disi.unitn.it/etype#name> "Panchià" .
+<http://knowdive.disi.unitn.it/thf/municipality/022134> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q297577" .
+<http://knowdive.disi.unitn.it/thf/municipality/022134> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022134> <http://knowdive.disi.unitn.it/etype#istatCode> "022134" .
+<http://knowdive.disi.unitn.it/thf/municipality/022134> <http://knowdive.disi.unitn.it/etype#longitude> "11.5419719"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022134> <http://knowdive.disi.unitn.it/etype#latitude> "46.285889"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022135> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q301043" .
+<http://knowdive.disi.unitn.it/thf/municipality/022135> <http://knowdive.disi.unitn.it/etype#longitude> "10.950555555"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022135> <http://knowdive.disi.unitn.it/etype#istatCode> "022135" .
+<http://knowdive.disi.unitn.it/thf/municipality/022135> <http://knowdive.disi.unitn.it/etype#name> "Ronzo-Chienis" .
+<http://knowdive.disi.unitn.it/thf/municipality/022135> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022135> <http://knowdive.disi.unitn.it/etype#latitude> "45.891111111"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022136> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022136> <http://knowdive.disi.unitn.it/etype#longitude> "10.689166666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022136> <http://knowdive.disi.unitn.it/etype#istatCode> "022136" .
+<http://knowdive.disi.unitn.it/thf/municipality/022136> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q297851" .
+<http://knowdive.disi.unitn.it/thf/municipality/022136> <http://knowdive.disi.unitn.it/etype#name> "Peio" .
+<http://knowdive.disi.unitn.it/thf/municipality/022136> <http://knowdive.disi.unitn.it/etype#latitude> "46.355277777"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022137> <http://knowdive.disi.unitn.it/etype#name> "Pellizzano" .
+<http://knowdive.disi.unitn.it/thf/municipality/022137> <http://knowdive.disi.unitn.it/etype#latitude> "46.3097017"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022137> <http://knowdive.disi.unitn.it/etype#longitude> "10.7596278"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022137> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q144801" .
+<http://knowdive.disi.unitn.it/thf/municipality/022137> <http://knowdive.disi.unitn.it/etype#istatCode> "022137" .
+<http://knowdive.disi.unitn.it/thf/municipality/022137> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022138> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022138> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q298248" .
+<http://knowdive.disi.unitn.it/thf/municipality/022138> <http://knowdive.disi.unitn.it/etype#istatCode> "022138" .
+<http://knowdive.disi.unitn.it/thf/municipality/022138> <http://knowdive.disi.unitn.it/etype#name> "Pelugo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022138> <http://knowdive.disi.unitn.it/etype#longitude> "10.72324"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022138> <http://knowdive.disi.unitn.it/etype#latitude> "46.08798"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022139> <http://knowdive.disi.unitn.it/etype#latitude> "46.066666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022139> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q298424" .
+<http://knowdive.disi.unitn.it/thf/municipality/022139> <http://knowdive.disi.unitn.it/etype#istatCode> "022139" .
+<http://knowdive.disi.unitn.it/thf/municipality/022139> <http://knowdive.disi.unitn.it/etype#name> "Pergine Valsugana" .
+<http://knowdive.disi.unitn.it/thf/municipality/022139> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022139> <http://knowdive.disi.unitn.it/etype#longitude> "11.233333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022142> <http://knowdive.disi.unitn.it/etype#name> "Pieve Tesino" .
+<http://knowdive.disi.unitn.it/thf/municipality/022142> <http://knowdive.disi.unitn.it/etype#latitude> "46.06906"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022142> <http://knowdive.disi.unitn.it/etype#longitude> "11.60908"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022142> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022142> <http://knowdive.disi.unitn.it/etype#istatCode> "022142" .
+<http://knowdive.disi.unitn.it/thf/municipality/022142> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q298712" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022143> <http://knowdive.disi.unitn.it/etype#istatCode> "022143" .
+<http://knowdive.disi.unitn.it/thf/municipality/022143> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q299141" .
+<http://knowdive.disi.unitn.it/thf/municipality/022143> <http://knowdive.disi.unitn.it/etype#name> "Pinzolo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022143> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022143> <http://knowdive.disi.unitn.it/etype#longitude> "10.766"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022143> <http://knowdive.disi.unitn.it/etype#latitude> "46.1599"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022144> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022144> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q299972" .
+<http://knowdive.disi.unitn.it/thf/municipality/022144> <http://knowdive.disi.unitn.it/etype#name> "Pomarolo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022144> <http://knowdive.disi.unitn.it/etype#istatCode> "022144" .
+<http://knowdive.disi.unitn.it/thf/municipality/022144> <http://knowdive.disi.unitn.it/etype#latitude> "45.9281"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022144> <http://knowdive.disi.unitn.it/etype#longitude> "11.04308"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022147> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q300010" .
+<http://knowdive.disi.unitn.it/thf/municipality/022147> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022147> <http://knowdive.disi.unitn.it/etype#longitude> "11.6"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022147> <http://knowdive.disi.unitn.it/etype#istatCode> "022147" .
+<http://knowdive.disi.unitn.it/thf/municipality/022147> <http://knowdive.disi.unitn.it/etype#latitude> "46.316666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022147> <http://knowdive.disi.unitn.it/etype#name> "Predazzo" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022150> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q300313" .
+<http://knowdive.disi.unitn.it/thf/municipality/022150> <http://knowdive.disi.unitn.it/etype#longitude> "10.85"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022150> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022150> <http://knowdive.disi.unitn.it/etype#name> "Rabbi" .
+<http://knowdive.disi.unitn.it/thf/municipality/022150> <http://knowdive.disi.unitn.it/etype#latitude> "46.4"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022150> <http://knowdive.disi.unitn.it/etype#istatCode> "022150" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022153> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q194136" .
+<http://knowdive.disi.unitn.it/thf/municipality/022153> <http://knowdive.disi.unitn.it/etype#longitude> "10.85"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022153> <http://knowdive.disi.unitn.it/etype#name> "Riva del Garda" .
+<http://knowdive.disi.unitn.it/thf/municipality/022153> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022153> <http://knowdive.disi.unitn.it/etype#istatCode> "022153" .
+<http://knowdive.disi.unitn.it/thf/municipality/022153> <http://knowdive.disi.unitn.it/etype#latitude> "45.883333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022155> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022155> <http://knowdive.disi.unitn.it/etype#name> "Romeno" .
+<http://knowdive.disi.unitn.it/thf/municipality/022155> <http://knowdive.disi.unitn.it/etype#istatCode> "022155" .
+<http://knowdive.disi.unitn.it/thf/municipality/022155> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q300957" .
+<http://knowdive.disi.unitn.it/thf/municipality/022155> <http://knowdive.disi.unitn.it/etype#longitude> "11.116666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022155> <http://knowdive.disi.unitn.it/etype#latitude> "46.4"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022156> <http://knowdive.disi.unitn.it/etype#istatCode> "022156" .
+<http://knowdive.disi.unitn.it/thf/municipality/022156> <http://knowdive.disi.unitn.it/etype#latitude> "46.050833333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022156> <http://knowdive.disi.unitn.it/etype#name> "Roncegno Terme" .
+<http://knowdive.disi.unitn.it/thf/municipality/022156> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022156> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q300962" .
+<http://knowdive.disi.unitn.it/thf/municipality/022156> <http://knowdive.disi.unitn.it/etype#longitude> "11.41"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022157> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q300979" .
+<http://knowdive.disi.unitn.it/thf/municipality/022157> <http://knowdive.disi.unitn.it/etype#name> "Ronchi Valsugana" .
+<http://knowdive.disi.unitn.it/thf/municipality/022157> <http://knowdive.disi.unitn.it/etype#istatCode> "022157" .
+<http://knowdive.disi.unitn.it/thf/municipality/022157> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022157> <http://knowdive.disi.unitn.it/etype#longitude> "11.433333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022157> <http://knowdive.disi.unitn.it/etype#latitude> "46.066666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022159> <http://knowdive.disi.unitn.it/etype#istatCode> "022159" .
+<http://knowdive.disi.unitn.it/thf/municipality/022159> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q301067" .
+<http://knowdive.disi.unitn.it/thf/municipality/022159> <http://knowdive.disi.unitn.it/etype#longitude> "11.148899"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022159> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022159> <http://knowdive.disi.unitn.it/etype#name> "Ronzone" .
+<http://knowdive.disi.unitn.it/thf/municipality/022159> <http://knowdive.disi.unitn.it/etype#latitude> "46.423073"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022160> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022160> <http://knowdive.disi.unitn.it/etype#longitude> "11.166666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022160> <http://knowdive.disi.unitn.it/etype#latitude> "46.25"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022160> <http://knowdive.disi.unitn.it/etype#name> "Roveré della Luna" .
+<http://knowdive.disi.unitn.it/thf/municipality/022160> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q301246" .
+<http://knowdive.disi.unitn.it/thf/municipality/022160> <http://knowdive.disi.unitn.it/etype#istatCode> "022160" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022161> <http://knowdive.disi.unitn.it/etype#latitude> "45.883333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022161> <http://knowdive.disi.unitn.it/etype#longitude> "11.034166666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022161> <http://knowdive.disi.unitn.it/etype#name> "Rovereto" .
+<http://knowdive.disi.unitn.it/thf/municipality/022161> <http://knowdive.disi.unitn.it/etype#istatCode> "022161" .
+<http://knowdive.disi.unitn.it/thf/municipality/022161> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q279373" .
+<http://knowdive.disi.unitn.it/thf/municipality/022161> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022162> <http://knowdive.disi.unitn.it/etype#latitude> "46.414813"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022162> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q301386" .
+<http://knowdive.disi.unitn.it/thf/municipality/022162> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022162> <http://knowdive.disi.unitn.it/etype#istatCode> "022162" .
+<http://knowdive.disi.unitn.it/thf/municipality/022162> <http://knowdive.disi.unitn.it/etype#name> "Ruffré-Mendola" .
+<http://knowdive.disi.unitn.it/thf/municipality/022162> <http://knowdive.disi.unitn.it/etype#longitude> "11.177774"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022163> <http://knowdive.disi.unitn.it/etype#latitude> "46.44265"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022163> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q301492" .
+<http://knowdive.disi.unitn.it/thf/municipality/022163> <http://knowdive.disi.unitn.it/etype#name> "Rumo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022163> <http://knowdive.disi.unitn.it/etype#longitude> "11.016557"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022163> <http://knowdive.disi.unitn.it/etype#istatCode> "022163" .
+<http://knowdive.disi.unitn.it/thf/municipality/022163> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022164> <http://knowdive.disi.unitn.it/etype#longitude> "11.9442"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022164> <http://knowdive.disi.unitn.it/etype#istatCode> "022164" .
+<http://knowdive.disi.unitn.it/thf/municipality/022164> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022164> <http://knowdive.disi.unitn.it/etype#latitude> "46.1956"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022164> <http://knowdive.disi.unitn.it/etype#name> "Sagron Mis" .
+<http://knowdive.disi.unitn.it/thf/municipality/022164> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q3505" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022165> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022165> <http://knowdive.disi.unitn.it/etype#longitude> "11.52278"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022165> <http://knowdive.disi.unitn.it/etype#name> "Samone" .
+<http://knowdive.disi.unitn.it/thf/municipality/022165> <http://knowdive.disi.unitn.it/etype#latitude> "46.08157"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022165> <http://knowdive.disi.unitn.it/etype#istatCode> "022165" .
+<http://knowdive.disi.unitn.it/thf/municipality/022165> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q301724" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022167> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q301866" .
+<http://knowdive.disi.unitn.it/thf/municipality/022167> <http://knowdive.disi.unitn.it/etype#latitude> "46.1938"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022167> <http://knowdive.disi.unitn.it/etype#istatCode> "022167" .
+<http://knowdive.disi.unitn.it/thf/municipality/022167> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022167> <http://knowdive.disi.unitn.it/etype#name> "San Michele all'Adige" .
+<http://knowdive.disi.unitn.it/thf/municipality/022167> <http://knowdive.disi.unitn.it/etype#longitude> "11.1346"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022168> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q301950" .
+<http://knowdive.disi.unitn.it/thf/municipality/022168> <http://knowdive.disi.unitn.it/etype#latitude> "46.116666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022168> <http://knowdive.disi.unitn.it/etype#longitude> "11.3"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022168> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022168> <http://knowdive.disi.unitn.it/etype#istatCode> "022168" .
+<http://knowdive.disi.unitn.it/thf/municipality/022168> <http://knowdive.disi.unitn.it/etype#name> "Sant'Orsola Terme" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022169> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q303226" .
+<http://knowdive.disi.unitn.it/thf/municipality/022169> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022169> <http://knowdive.disi.unitn.it/etype#name> "Sanzeno" .
+<http://knowdive.disi.unitn.it/thf/municipality/022169> <http://knowdive.disi.unitn.it/etype#longitude> "11.066666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022169> <http://knowdive.disi.unitn.it/etype#latitude> "46.366666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022169> <http://knowdive.disi.unitn.it/etype#istatCode> "022169" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022170> <http://knowdive.disi.unitn.it/etype#longitude> "11.140792"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022170> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022170> <http://knowdive.disi.unitn.it/etype#name> "Sarnonico" .
+<http://knowdive.disi.unitn.it/thf/municipality/022170> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q303743" .
+<http://knowdive.disi.unitn.it/thf/municipality/022170> <http://knowdive.disi.unitn.it/etype#istatCode> "022170" .
+<http://knowdive.disi.unitn.it/thf/municipality/022170> <http://knowdive.disi.unitn.it/etype#latitude> "46.418728"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022171> <http://knowdive.disi.unitn.it/etype#latitude> "46.06511"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022171> <http://knowdive.disi.unitn.it/etype#istatCode> "022171" .
+<http://knowdive.disi.unitn.it/thf/municipality/022171> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q303941" .
+<http://knowdive.disi.unitn.it/thf/municipality/022171> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022171> <http://knowdive.disi.unitn.it/etype#name> "Scurelle" .
+<http://knowdive.disi.unitn.it/thf/municipality/022171> <http://knowdive.disi.unitn.it/etype#longitude> "11.50653"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022172> <http://knowdive.disi.unitn.it/etype#istatCode> "022172" .
+<http://knowdive.disi.unitn.it/thf/municipality/022172> <http://knowdive.disi.unitn.it/etype#longitude> "11.266666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022172> <http://knowdive.disi.unitn.it/etype#latitude> "46.183333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022172> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022172> <http://knowdive.disi.unitn.it/etype#name> "Segonzano" .
+<http://knowdive.disi.unitn.it/thf/municipality/022172> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q304120" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022173> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q304382" .
+<http://knowdive.disi.unitn.it/thf/municipality/022173> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022173> <http://knowdive.disi.unitn.it/etype#name> "Sfruz" .
+<http://knowdive.disi.unitn.it/thf/municipality/022173> <http://knowdive.disi.unitn.it/etype#istatCode> "022173" .
+<http://knowdive.disi.unitn.it/thf/municipality/022173> <http://knowdive.disi.unitn.it/etype#latitude> "46.333333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022173> <http://knowdive.disi.unitn.it/etype#longitude> "11.116666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022176> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022176> <http://knowdive.disi.unitn.it/etype#latitude> "46.39593"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022176> <http://knowdive.disi.unitn.it/etype#longitude> "11.66822"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022176> <http://knowdive.disi.unitn.it/etype#istatCode> "022176" .
+<http://knowdive.disi.unitn.it/thf/municipality/022176> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q305698" .
+<http://knowdive.disi.unitn.it/thf/municipality/022176> <http://knowdive.disi.unitn.it/etype#name> "Soraga di Fassa" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022177> <http://knowdive.disi.unitn.it/etype#istatCode> "022177" .
+<http://knowdive.disi.unitn.it/thf/municipality/022177> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q305780" .
+<http://knowdive.disi.unitn.it/thf/municipality/022177> <http://knowdive.disi.unitn.it/etype#latitude> "46.216666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022177> <http://knowdive.disi.unitn.it/etype#longitude> "11.316666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022177> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022177> <http://knowdive.disi.unitn.it/etype#name> "Sover" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022179> <http://knowdive.disi.unitn.it/etype#latitude> "46.1036"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022179> <http://knowdive.disi.unitn.it/etype#name> "Spiazzo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022179> <http://knowdive.disi.unitn.it/etype#longitude> "10.73937"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022179> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022179> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q306109" .
+<http://knowdive.disi.unitn.it/thf/municipality/022179> <http://knowdive.disi.unitn.it/etype#istatCode> "022179" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022180> <http://knowdive.disi.unitn.it/etype#longitude> "11.05"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022180> <http://knowdive.disi.unitn.it/etype#istatCode> "022180" .
+<http://knowdive.disi.unitn.it/thf/municipality/022180> <http://knowdive.disi.unitn.it/etype#name> "Spormaggiore" .
+<http://knowdive.disi.unitn.it/thf/municipality/022180> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022180> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q306731" .
+<http://knowdive.disi.unitn.it/thf/municipality/022180> <http://knowdive.disi.unitn.it/etype#latitude> "46.216666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022181> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q323857" .
+<http://knowdive.disi.unitn.it/thf/municipality/022181> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022181> <http://knowdive.disi.unitn.it/etype#longitude> "11.033333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022181> <http://knowdive.disi.unitn.it/etype#istatCode> "022181" .
+<http://knowdive.disi.unitn.it/thf/municipality/022181> <http://knowdive.disi.unitn.it/etype#name> "Sporminore" .
+<http://knowdive.disi.unitn.it/thf/municipality/022181> <http://knowdive.disi.unitn.it/etype#latitude> "46.233333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022182> <http://knowdive.disi.unitn.it/etype#longitude> "10.85"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022182> <http://knowdive.disi.unitn.it/etype#latitude> "46.05"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022182> <http://knowdive.disi.unitn.it/etype#name> "Stenico" .
+<http://knowdive.disi.unitn.it/thf/municipality/022182> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q323892" .
+<http://knowdive.disi.unitn.it/thf/municipality/022182> <http://knowdive.disi.unitn.it/etype#istatCode> "022182" .
+<http://knowdive.disi.unitn.it/thf/municipality/022182> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022183> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022183> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q241855" .
+<http://knowdive.disi.unitn.it/thf/municipality/022183> <http://knowdive.disi.unitn.it/etype#istatCode> "022183" .
+<http://knowdive.disi.unitn.it/thf/municipality/022183> <http://knowdive.disi.unitn.it/etype#longitude> "10.580277777"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022183> <http://knowdive.disi.unitn.it/etype#latitude> "45.848888888"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022183> <http://knowdive.disi.unitn.it/etype#name> "Storo" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022184> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q326753" .
+<http://knowdive.disi.unitn.it/thf/municipality/022184> <http://knowdive.disi.unitn.it/etype#latitude> "46.116666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022184> <http://knowdive.disi.unitn.it/etype#istatCode> "022184" .
+<http://knowdive.disi.unitn.it/thf/municipality/022184> <http://knowdive.disi.unitn.it/etype#longitude> "10.75"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022184> <http://knowdive.disi.unitn.it/etype#name> "Strembo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022184> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022188> <http://knowdive.disi.unitn.it/etype#istatCode> "022188" .
+<http://knowdive.disi.unitn.it/thf/municipality/022188> <http://knowdive.disi.unitn.it/etype#latitude> "46.066666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022188> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022188> <http://knowdive.disi.unitn.it/etype#longitude> "11.483333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022188> <http://knowdive.disi.unitn.it/etype#name> "Telve" .
+<http://knowdive.disi.unitn.it/thf/municipality/022188> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q326883" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022189> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q326913" .
+<http://knowdive.disi.unitn.it/thf/municipality/022189> <http://knowdive.disi.unitn.it/etype#longitude> "11.466666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022189> <http://knowdive.disi.unitn.it/etype#istatCode> "022189" .
+<http://knowdive.disi.unitn.it/thf/municipality/022189> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022189> <http://knowdive.disi.unitn.it/etype#latitude> "46.066666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022189> <http://knowdive.disi.unitn.it/etype#name> "Telve di Sopra" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022190> <http://knowdive.disi.unitn.it/etype#latitude> "46.016666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022190> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q326941" .
+<http://knowdive.disi.unitn.it/thf/municipality/022190> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022190> <http://knowdive.disi.unitn.it/etype#name> "Tenna" .
+<http://knowdive.disi.unitn.it/thf/municipality/022190> <http://knowdive.disi.unitn.it/etype#istatCode> "022190" .
+<http://knowdive.disi.unitn.it/thf/municipality/022190> <http://knowdive.disi.unitn.it/etype#longitude> "11.266666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022191> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022191> <http://knowdive.disi.unitn.it/etype#longitude> "10.832222222"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022191> <http://knowdive.disi.unitn.it/etype#istatCode> "022191" .
+<http://knowdive.disi.unitn.it/thf/municipality/022191> <http://knowdive.disi.unitn.it/etype#latitude> "45.919444444"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022191> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q326968" .
+<http://knowdive.disi.unitn.it/thf/municipality/022191> <http://knowdive.disi.unitn.it/etype#name> "Tenno" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022193> <http://knowdive.disi.unitn.it/etype#latitude> "45.883333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022193> <http://knowdive.disi.unitn.it/etype#istatCode> "022193" .
+<http://knowdive.disi.unitn.it/thf/municipality/022193> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022193> <http://knowdive.disi.unitn.it/etype#name> "Terragnolo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022193> <http://knowdive.disi.unitn.it/etype#longitude> "11.15"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022193> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q327034" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022195> <http://knowdive.disi.unitn.it/etype#name> "Terzolas" .
+<http://knowdive.disi.unitn.it/thf/municipality/022195> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022195> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q327111" .
+<http://knowdive.disi.unitn.it/thf/municipality/022195> <http://knowdive.disi.unitn.it/etype#longitude> "10.926108"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022195> <http://knowdive.disi.unitn.it/etype#latitude> "46.361309"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022195> <http://knowdive.disi.unitn.it/etype#istatCode> "022195" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022196> <http://knowdive.disi.unitn.it/etype#name> "Tesero" .
+<http://knowdive.disi.unitn.it/thf/municipality/022196> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022196> <http://knowdive.disi.unitn.it/etype#istatCode> "022196" .
+<http://knowdive.disi.unitn.it/thf/municipality/022196> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q327161" .
+<http://knowdive.disi.unitn.it/thf/municipality/022196> <http://knowdive.disi.unitn.it/etype#longitude> "11.51134"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022196> <http://knowdive.disi.unitn.it/etype#latitude> "46.289338"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022199> <http://knowdive.disi.unitn.it/etype#name> "Tione di Trento" .
+<http://knowdive.disi.unitn.it/thf/municipality/022199> <http://knowdive.disi.unitn.it/etype#longitude> "10.7231947"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022199> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022199> <http://knowdive.disi.unitn.it/etype#istatCode> "022199" .
+<http://knowdive.disi.unitn.it/thf/municipality/022199> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q327207" .
+<http://knowdive.disi.unitn.it/thf/municipality/022199> <http://knowdive.disi.unitn.it/etype#latitude> "46.00936265"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022200> <http://knowdive.disi.unitn.it/etype#istatCode> "022200" .
+<http://knowdive.disi.unitn.it/thf/municipality/022200> <http://knowdive.disi.unitn.it/etype#latitude> "46.266666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022200> <http://knowdive.disi.unitn.it/etype#longitude> "11.083333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022200> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022200> <http://knowdive.disi.unitn.it/etype#name> "Ton" .
+<http://knowdive.disi.unitn.it/thf/municipality/022200> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q327236" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022202> <http://knowdive.disi.unitn.it/etype#longitude> "11.45"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022202> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q327341" .
+<http://knowdive.disi.unitn.it/thf/municipality/022202> <http://knowdive.disi.unitn.it/etype#latitude> "46.066666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022202> <http://knowdive.disi.unitn.it/etype#name> "Torcegno" .
+<http://knowdive.disi.unitn.it/thf/municipality/022202> <http://knowdive.disi.unitn.it/etype#istatCode> "022202" .
+<http://knowdive.disi.unitn.it/thf/municipality/022202> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022203> <http://knowdive.disi.unitn.it/etype#latitude> "45.8345948"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022203> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022203> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q327371" .
+<http://knowdive.disi.unitn.it/thf/municipality/022203> <http://knowdive.disi.unitn.it/etype#istatCode> "022203" .
+<http://knowdive.disi.unitn.it/thf/municipality/022203> <http://knowdive.disi.unitn.it/etype#longitude> "11.1256775"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022203> <http://knowdive.disi.unitn.it/etype#name> "Trambileno" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://knowdive.disi.unitn.it/etype#name> "Trento" .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://knowdive.disi.unitn.it/etype#istatCode> "022205" .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://knowdive.disi.unitn.it/etype#latitude> "46.06666667"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q3376" .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://knowdive.disi.unitn.it/etype#longitude> "11.11666667"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022209> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022209> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q327609" .
+<http://knowdive.disi.unitn.it/thf/municipality/022209> <http://knowdive.disi.unitn.it/etype#longitude> "11.35"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022209> <http://knowdive.disi.unitn.it/etype#name> "Valfloriana" .
+<http://knowdive.disi.unitn.it/thf/municipality/022209> <http://knowdive.disi.unitn.it/etype#istatCode> "022209" .
+<http://knowdive.disi.unitn.it/thf/municipality/022209> <http://knowdive.disi.unitn.it/etype#latitude> "46.25"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022210> <http://knowdive.disi.unitn.it/etype#latitude> "45.7828"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022210> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022210> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q327644" .
+<http://knowdive.disi.unitn.it/thf/municipality/022210> <http://knowdive.disi.unitn.it/etype#istatCode> "022210" .
+<http://knowdive.disi.unitn.it/thf/municipality/022210> <http://knowdive.disi.unitn.it/etype#name> "Vallarsa" .
+<http://knowdive.disi.unitn.it/thf/municipality/022210> <http://knowdive.disi.unitn.it/etype#longitude> "11.11788"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022213> <http://knowdive.disi.unitn.it/etype#latitude> "46.3"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022213> <http://knowdive.disi.unitn.it/etype#istatCode> "022213" .
+<http://knowdive.disi.unitn.it/thf/municipality/022213> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022213> <http://knowdive.disi.unitn.it/etype#name> "Vermiglio" .
+<http://knowdive.disi.unitn.it/thf/municipality/022213> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q327731" .
+<http://knowdive.disi.unitn.it/thf/municipality/022213> <http://knowdive.disi.unitn.it/etype#longitude> "10.683333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022216> <http://knowdive.disi.unitn.it/etype#latitude> "46.04436"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022216> <http://knowdive.disi.unitn.it/etype#istatCode> "022216" .
+<http://knowdive.disi.unitn.it/thf/municipality/022216> <http://knowdive.disi.unitn.it/etype#longitude> "11.27738"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022216> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022216> <http://knowdive.disi.unitn.it/etype#name> "Vignola-Falesina" .
+<http://knowdive.disi.unitn.it/thf/municipality/022216> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q3501" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022222> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022222> <http://knowdive.disi.unitn.it/etype#name> "Villa Lagarina" .
+<http://knowdive.disi.unitn.it/thf/municipality/022222> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q328037" .
+<http://knowdive.disi.unitn.it/thf/municipality/022222> <http://knowdive.disi.unitn.it/etype#istatCode> "022222" .
+<http://knowdive.disi.unitn.it/thf/municipality/022222> <http://knowdive.disi.unitn.it/etype#longitude> "11.033333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022222> <http://knowdive.disi.unitn.it/etype#latitude> "45.916666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022224> <http://knowdive.disi.unitn.it/etype#istatCode> "022224" .
+<http://knowdive.disi.unitn.it/thf/municipality/022224> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022224> <http://knowdive.disi.unitn.it/etype#name> "Volano" .
+<http://knowdive.disi.unitn.it/thf/municipality/022224> <http://knowdive.disi.unitn.it/etype#longitude> "11.06351"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022224> <http://knowdive.disi.unitn.it/etype#latitude> "45.91718"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022224> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q328098" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022226> <http://knowdive.disi.unitn.it/etype#name> "Ziano di Fiemme" .
+<http://knowdive.disi.unitn.it/thf/municipality/022226> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q198320" .
+<http://knowdive.disi.unitn.it/thf/municipality/022226> <http://knowdive.disi.unitn.it/etype#latitude> "46.286445"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022226> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022226> <http://knowdive.disi.unitn.it/etype#longitude> "11.561278055"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022226> <http://knowdive.disi.unitn.it/etype#istatCode> "022226" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022228> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q268913" .
+<http://knowdive.disi.unitn.it/thf/municipality/022228> <http://knowdive.disi.unitn.it/etype#name> "Comano Terme" .
+<http://knowdive.disi.unitn.it/thf/municipality/022228> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022228> <http://knowdive.disi.unitn.it/etype#latitude> "46.0563442"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022228> <http://knowdive.disi.unitn.it/etype#longitude> "10.8652094"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022228> <http://knowdive.disi.unitn.it/etype#istatCode> "022228" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022229> <http://knowdive.disi.unitn.it/etype#istatCode> "022229" .
+<http://knowdive.disi.unitn.it/thf/municipality/022229> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022229> <http://knowdive.disi.unitn.it/etype#latitude> "45.883333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022229> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q292045" .
+<http://knowdive.disi.unitn.it/thf/municipality/022229> <http://knowdive.disi.unitn.it/etype#longitude> "10.733333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022229> <http://knowdive.disi.unitn.it/etype#name> "Ledro" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022230> <http://knowdive.disi.unitn.it/etype#name> "Predaia" .
+<http://knowdive.disi.unitn.it/thf/municipality/022230> <http://knowdive.disi.unitn.it/etype#latitude> "46.30194"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022230> <http://knowdive.disi.unitn.it/etype#istatCode> "022230" .
+<http://knowdive.disi.unitn.it/thf/municipality/022230> <http://knowdive.disi.unitn.it/etype#longitude> "11.08048"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022230> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q18483407" .
+<http://knowdive.disi.unitn.it/thf/municipality/022230> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022231> <http://knowdive.disi.unitn.it/etype#name> "San Lorenzo Dorsino" .
+<http://knowdive.disi.unitn.it/thf/municipality/022231> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q18601851" .
+<http://knowdive.disi.unitn.it/thf/municipality/022231> <http://knowdive.disi.unitn.it/etype#longitude> "10.9095"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022231> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022231> <http://knowdive.disi.unitn.it/etype#latitude> "46.0775"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022231> <http://knowdive.disi.unitn.it/etype#istatCode> "022231" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022232> <http://knowdive.disi.unitn.it/etype#name> "Valdaone" .
+<http://knowdive.disi.unitn.it/thf/municipality/022232> <http://knowdive.disi.unitn.it/etype#longitude> "10.6221"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022232> <http://knowdive.disi.unitn.it/etype#latitude> "45.9481"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022232> <http://knowdive.disi.unitn.it/etype#istatCode> "022232" .
+<http://knowdive.disi.unitn.it/thf/municipality/022232> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q18602863" .
+<http://knowdive.disi.unitn.it/thf/municipality/022232> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022233> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q21965022" .
+<http://knowdive.disi.unitn.it/thf/municipality/022233> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022233> <http://knowdive.disi.unitn.it/etype#name> "Dimaro Folgarida" .
+<http://knowdive.disi.unitn.it/thf/municipality/022233> <http://knowdive.disi.unitn.it/etype#longitude> "10.874379"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022233> <http://knowdive.disi.unitn.it/etype#istatCode> "022233" .
+<http://knowdive.disi.unitn.it/thf/municipality/022233> <http://knowdive.disi.unitn.it/etype#latitude> "46.325938"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022234> <http://knowdive.disi.unitn.it/etype#name> "Pieve di Bono-Prezzo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022234> <http://knowdive.disi.unitn.it/etype#istatCode> "022234" .
+<http://knowdive.disi.unitn.it/thf/municipality/022234> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q21994001" .
+<http://knowdive.disi.unitn.it/thf/municipality/022234> <http://knowdive.disi.unitn.it/etype#latitude> "45.943055555"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022234> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022234> <http://knowdive.disi.unitn.it/etype#longitude> "10.641388888"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022235> <http://knowdive.disi.unitn.it/etype#latitude> "46.183333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022235> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022235> <http://knowdive.disi.unitn.it/etype#name> "Altavalle" .
+<http://knowdive.disi.unitn.it/thf/municipality/022235> <http://knowdive.disi.unitn.it/etype#istatCode> "022235" .
+<http://knowdive.disi.unitn.it/thf/municipality/022235> <http://knowdive.disi.unitn.it/etype#longitude> "11.233333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022235> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q21993934" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022236> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q21970558" .
+<http://knowdive.disi.unitn.it/thf/municipality/022236> <http://knowdive.disi.unitn.it/etype#name> "Altopiano della Vigolana" .
+<http://knowdive.disi.unitn.it/thf/municipality/022236> <http://knowdive.disi.unitn.it/etype#longitude> "11.2"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022236> <http://knowdive.disi.unitn.it/etype#latitude> "46"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022236> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022236> <http://knowdive.disi.unitn.it/etype#istatCode> "022236" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022237> <http://knowdive.disi.unitn.it/etype#istatCode> "022237" .
+<http://knowdive.disi.unitn.it/thf/municipality/022237> <http://knowdive.disi.unitn.it/etype#longitude> "11.15"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022237> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022237> <http://knowdive.disi.unitn.it/etype#latitude> "46.4"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022237> <http://knowdive.disi.unitn.it/etype#name> "Amblar-Don" .
+<http://knowdive.disi.unitn.it/thf/municipality/022237> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q21970561" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022238> <http://knowdive.disi.unitn.it/etype#latitude> "45.8906"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022238> <http://knowdive.disi.unitn.it/etype#name> "Borgo Chiese" .
+<http://knowdive.disi.unitn.it/thf/municipality/022238> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q21970567" .
+<http://knowdive.disi.unitn.it/thf/municipality/022238> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022238> <http://knowdive.disi.unitn.it/etype#istatCode> "022238" .
+<http://knowdive.disi.unitn.it/thf/municipality/022238> <http://knowdive.disi.unitn.it/etype#longitude> "10.6013"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022239> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q21994004" .
+<http://knowdive.disi.unitn.it/thf/municipality/022239> <http://knowdive.disi.unitn.it/etype#longitude> "10.752222222"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022239> <http://knowdive.disi.unitn.it/etype#latitude> "46.035277777"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022239> <http://knowdive.disi.unitn.it/etype#name> "Borgo Lares" .
+<http://knowdive.disi.unitn.it/thf/municipality/022239> <http://knowdive.disi.unitn.it/etype#istatCode> "022239" .
+<http://knowdive.disi.unitn.it/thf/municipality/022239> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022240> <http://knowdive.disi.unitn.it/etype#longitude> "11.52357"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022240> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022240> <http://knowdive.disi.unitn.it/etype#name> "Castel Ivano" .
+<http://knowdive.disi.unitn.it/thf/municipality/022240> <http://knowdive.disi.unitn.it/etype#istatCode> "022240" .
+<http://knowdive.disi.unitn.it/thf/municipality/022240> <http://knowdive.disi.unitn.it/etype#latitude> "46.06636"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022240> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q21970572" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022241> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q21994006" .
+<http://knowdive.disi.unitn.it/thf/municipality/022241> <http://knowdive.disi.unitn.it/etype#latitude> "46.183333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022241> <http://knowdive.disi.unitn.it/etype#longitude> "11.216666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022241> <http://knowdive.disi.unitn.it/etype#istatCode> "022241" .
+<http://knowdive.disi.unitn.it/thf/municipality/022241> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022241> <http://knowdive.disi.unitn.it/etype#name> "Cembra Lisignago" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022242> <http://knowdive.disi.unitn.it/etype#istatCode> "022242" .
+<http://knowdive.disi.unitn.it/thf/municipality/022242> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q21994003" .
+<http://knowdive.disi.unitn.it/thf/municipality/022242> <http://knowdive.disi.unitn.it/etype#longitude> "11.02671"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022242> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022242> <http://knowdive.disi.unitn.it/etype#name> "Contà" .
+<http://knowdive.disi.unitn.it/thf/municipality/022242> <http://knowdive.disi.unitn.it/etype#latitude> "46.29814"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022243> <http://knowdive.disi.unitn.it/etype#istatCode> "022243" .
+<http://knowdive.disi.unitn.it/thf/municipality/022243> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022243> <http://knowdive.disi.unitn.it/etype#name> "Madruzzo" .
+<http://knowdive.disi.unitn.it/thf/municipality/022243> <http://knowdive.disi.unitn.it/etype#longitude> "10.981956466"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022243> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q21970583" .
+<http://knowdive.disi.unitn.it/thf/municipality/022243> <http://knowdive.disi.unitn.it/etype#latitude> "46.040672455"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022244> <http://knowdive.disi.unitn.it/etype#longitude> "10.71613"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022244> <http://knowdive.disi.unitn.it/etype#latitude> "46.07902"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022244> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022244> <http://knowdive.disi.unitn.it/etype#name> "Porte di Rendena" .
+<http://knowdive.disi.unitn.it/thf/municipality/022244> <http://knowdive.disi.unitn.it/etype#istatCode> "022244" .
+<http://knowdive.disi.unitn.it/thf/municipality/022244> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q21970588" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022245> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022245> <http://knowdive.disi.unitn.it/etype#istatCode> "022245" .
+<http://knowdive.disi.unitn.it/thf/municipality/022245> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q21913138" .
+<http://knowdive.disi.unitn.it/thf/municipality/022245> <http://knowdive.disi.unitn.it/etype#name> "Primiero San Martino di Castrozza" .
+<http://knowdive.disi.unitn.it/thf/municipality/022245> <http://knowdive.disi.unitn.it/etype#longitude> "11.8298"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022245> <http://knowdive.disi.unitn.it/etype#latitude> "46.1771"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022246> <http://knowdive.disi.unitn.it/etype#latitude> "45.984166666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022246> <http://knowdive.disi.unitn.it/etype#longitude> "10.669444444"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022246> <http://knowdive.disi.unitn.it/etype#name> "Sella Giudicarie" .
+<http://knowdive.disi.unitn.it/thf/municipality/022246> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q21922238" .
+<http://knowdive.disi.unitn.it/thf/municipality/022246> <http://knowdive.disi.unitn.it/etype#istatCode> "022246" .
+<http://knowdive.disi.unitn.it/thf/municipality/022246> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022247> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022247> <http://knowdive.disi.unitn.it/etype#name> "Tre Ville" .
+<http://knowdive.disi.unitn.it/thf/municipality/022247> <http://knowdive.disi.unitn.it/etype#longitude> "10.75"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022247> <http://knowdive.disi.unitn.it/etype#istatCode> "022247" .
+<http://knowdive.disi.unitn.it/thf/municipality/022247> <http://knowdive.disi.unitn.it/etype#latitude> "46.066666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022247> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q21970597" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022248> <http://knowdive.disi.unitn.it/etype#istatCode> "022248" .
+<http://knowdive.disi.unitn.it/thf/municipality/022248> <http://knowdive.disi.unitn.it/etype#longitude> "10.983333333"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022248> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022248> <http://knowdive.disi.unitn.it/etype#latitude> "46.066666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022248> <http://knowdive.disi.unitn.it/etype#name> "Vallelaghi" .
+<http://knowdive.disi.unitn.it/thf/municipality/022248> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q21970602" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022249> <http://knowdive.disi.unitn.it/etype#name> "Ville d'Anaunia" .
+<http://knowdive.disi.unitn.it/thf/municipality/022249> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022249> <http://knowdive.disi.unitn.it/etype#latitude> "46.316666666"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022249> <http://knowdive.disi.unitn.it/etype#istatCode> "022249" .
+<http://knowdive.disi.unitn.it/thf/municipality/022249> <http://knowdive.disi.unitn.it/etype#longitude> "11.05"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022249> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q21970604" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022250> <http://knowdive.disi.unitn.it/etype#istatCode> "022250" .
+<http://knowdive.disi.unitn.it/thf/municipality/022250> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022250> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q44834809" .
+<http://knowdive.disi.unitn.it/thf/municipality/022250> <http://knowdive.disi.unitn.it/etype#latitude> "46.430262"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022250> <http://knowdive.disi.unitn.it/etype#name> "San Giovanni di Fassa" .
+<http://knowdive.disi.unitn.it/thf/municipality/022250> <http://knowdive.disi.unitn.it/etype#longitude> "11.686795"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022251> <http://knowdive.disi.unitn.it/etype#name> "Terre d'Adige" .
+<http://knowdive.disi.unitn.it/thf/municipality/022251> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q59417360" .
+<http://knowdive.disi.unitn.it/thf/municipality/022251> <http://knowdive.disi.unitn.it/etype#istatCode> "022251" .
+<http://knowdive.disi.unitn.it/thf/municipality/022251> <http://knowdive.disi.unitn.it/etype#longitude> "11.09722"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022251> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022251> <http://knowdive.disi.unitn.it/etype#latitude> "46.15161"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022252> <http://knowdive.disi.unitn.it/etype#name> "Borgo d'Anaunia" .
+<http://knowdive.disi.unitn.it/thf/municipality/022252> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022252> <http://knowdive.disi.unitn.it/etype#longitude> "11.137331"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022252> <http://knowdive.disi.unitn.it/etype#latitude> "46.438853"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022252> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q80522716" .
+<http://knowdive.disi.unitn.it/thf/municipality/022252> <http://knowdive.disi.unitn.it/etype#istatCode> "022252" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022253> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022253> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q80522975" .
+<http://knowdive.disi.unitn.it/thf/municipality/022253> <http://knowdive.disi.unitn.it/etype#istatCode> "022253" .
+<http://knowdive.disi.unitn.it/thf/municipality/022253> <http://knowdive.disi.unitn.it/etype#latitude> "46.39122"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022253> <http://knowdive.disi.unitn.it/etype#longitude> "11.05843"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022253> <http://knowdive.disi.unitn.it/etype#name> "Novella" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022254> <http://knowdive.disi.unitn.it/etype#name> "Ville di Fiemme" .
+<http://knowdive.disi.unitn.it/thf/municipality/022254> <http://knowdive.disi.unitn.it/etype#latitude> "46.3007"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022254> <http://knowdive.disi.unitn.it/etype#wikidataId> "Q80523200" .
+<http://knowdive.disi.unitn.it/thf/municipality/022254> <http://knowdive.disi.unitn.it/etype#longitude> "11.4478"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022254> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/municipality/022254> <http://knowdive.disi.unitn.it/etype#istatCode> "022254" .
+

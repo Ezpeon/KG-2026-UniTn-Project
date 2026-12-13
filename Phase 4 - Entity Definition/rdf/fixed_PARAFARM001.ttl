@@ -1,0 +1,330 @@
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002507> <http://knowdive.disi.unitn.it/etype#name> "COOP SUPERSTORE CENTRO COMM.DIR.TRENTO SUD" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002507> <http://knowdive.disi.unitn.it/etype#code> "PFA042101002507" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002507> <http://knowdive.disi.unitn.it/etype#latitude> "46.14863"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002507> <http://knowdive.disi.unitn.it/etype#longitude> "11.0950399"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002507> <http://knowdive.disi.unitn.it/etype#address> "VIA DE GASPERI 1-11-12-13-17" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002507> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002507> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002507> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://knowdive.disi.unitn.it/etype#longitude> "11.021257749762"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://knowdive.disi.unitn.it/etype#code> "PFA042101002508" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022161> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://knowdive.disi.unitn.it/etype#latitude> "45.8725985975744"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://knowdive.disi.unitn.it/etype#name> "COOP SUPERSTORE MILLENIUM" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101002508> <http://knowdive.disi.unitn.it/etype#address> "VIA DEL GARDA 95" .
+<http://knowdive.disi.unitn.it/thf/municipality/022161> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003394> <http://knowdive.disi.unitn.it/etype#longitude> "11.2376773447364"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003394> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003394> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003394> <http://knowdive.disi.unitn.it/etype#address> "VIA REGENSBURGER 43" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003394> <http://knowdive.disi.unitn.it/etype#code> "PFA042101003394" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003394> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022139> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003394> <http://knowdive.disi.unitn.it/etype#name> "ERBORISTERIA ANCUSA" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003394> <http://knowdive.disi.unitn.it/etype#latitude> "46.0702663118121"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022139> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003686> <http://knowdive.disi.unitn.it/etype#address> "VIA MARCONI 20" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003686> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003686> <http://knowdive.disi.unitn.it/etype#longitude> "10.7632459687159"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003686> <http://knowdive.disi.unitn.it/etype#name> "ARS MEDICA DI LAURA BALDUCCI & LORENZA VENTURA SNC" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003686> <http://knowdive.disi.unitn.it/etype#code> "PFA042101003686" .
+<http://knowdive.disi.unitn.it/thf/municipality/022143> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003686> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022143> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003686> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003686> <http://knowdive.disi.unitn.it/etype#latitude> "46.1590562564702"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://knowdive.disi.unitn.it/etype#name> "PARAFARMACIA DOTT.SSA SITTONI ANGELA" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022139> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://knowdive.disi.unitn.it/etype#address> "VIA 3 NOVEMBRE NR. 1" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://knowdive.disi.unitn.it/etype#code> "PFA042101003915" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://knowdive.disi.unitn.it/etype#longitude> "11.241801"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022139> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101003915> <http://knowdive.disi.unitn.it/etype#latitude> "46.060829"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://knowdive.disi.unitn.it/etype#longitude> "11.2398474"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022139> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://knowdive.disi.unitn.it/etype#address> "VIA TAMARISI 2" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://knowdive.disi.unitn.it/etype#name> "DARMA IL FARMASTORE" .
+<http://knowdive.disi.unitn.it/thf/municipality/022139> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://knowdive.disi.unitn.it/etype#code> "PFA042101004180" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004180> <http://knowdive.disi.unitn.it/etype#latitude> "46.0616404"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://knowdive.disi.unitn.it/etype#latitude> "45.88637199999999"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022153> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://knowdive.disi.unitn.it/etype#longitude> "10.842593"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://knowdive.disi.unitn.it/etype#name> "FARMA SRL" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/municipality/022153> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://knowdive.disi.unitn.it/etype#code> "PFA042101004198" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004198> <http://knowdive.disi.unitn.it/etype#address> "VIALE DANTE 30" .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004590> <http://knowdive.disi.unitn.it/etype#name> "PARAFARMACIA ESSERE BENESSERE" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004590> <http://knowdive.disi.unitn.it/etype#code> "PFA042101004590" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004590> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004590> <http://knowdive.disi.unitn.it/etype#address> "STREDA DOLOMITES 103" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004590> <http://knowdive.disi.unitn.it/etype#longitude> "11.74418"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022039> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004590> <http://knowdive.disi.unitn.it/etype#latitude> "46.47726"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004590> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101004590> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022039> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#code> "PFA042101006268" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#name> "FARMA SRL" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#address> "VIA ROSMINI 50" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#longitude> "11.0384953"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#latitude> "45.8915375"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022161> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006268> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/municipality/022161> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#name> "DARMA IL FARMASTORE" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#latitude> "46.0427575586414"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#address> "VIALE VERONA 67/69" .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#code> "PFA042101006752" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://knowdive.disi.unitn.it/etype#longitude> "11.1314631169961"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101006752> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://knowdive.disi.unitn.it/etype#name> "PARAFARMACIA" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://knowdive.disi.unitn.it/etype#longitude> "10.8249051653774"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://knowdive.disi.unitn.it/etype#latitude> "46.2330224772044"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://knowdive.disi.unitn.it/etype#code> "PFA042101007773" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://knowdive.disi.unitn.it/etype#address> "VIA CIMA TOSA, 49/B MADONNA DI CAMPIGLIO" .
+<http://knowdive.disi.unitn.it/thf/municipality/022143> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007773> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022143> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007978> <http://knowdive.disi.unitn.it/etype#latitude> "46.2696363876654"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007978> <http://knowdive.disi.unitn.it/etype#code> "PFA042101007978" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007978> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007978> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/municipality/022226> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007978> <http://knowdive.disi.unitn.it/etype#address> "VIA DELL' ISCHIA 8" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007978> <http://knowdive.disi.unitn.it/etype#longitude> "11.5827165518511"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007978> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022226> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101007978> <http://knowdive.disi.unitn.it/etype#name> "A FIOR DI PELLE" .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022087> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101008788> <http://knowdive.disi.unitn.it/etype#latitude> "45.9156012850045"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101008788> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101008788> <http://knowdive.disi.unitn.it/etype#longitude> "11.1722331817432"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101008788> <http://knowdive.disi.unitn.it/etype#code> "PFA042101008788" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101008788> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101008788> <http://knowdive.disi.unitn.it/etype#name> "PHARMAVITAE SRL" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101008788> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022087> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101008788> <http://knowdive.disi.unitn.it/etype#address> "VIA ROMA 27" .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#address> "CORSO 3 NOVEMBRE 57" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#latitude> "46.060919"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#code> "PFA042101009866" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#name> "CORNER PARAFARMACIA C/O SUPERMERCATI POLI MARAMEO" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101009866> <http://knowdive.disi.unitn.it/etype#longitude> "11.125327"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010198> <http://knowdive.disi.unitn.it/etype#longitude> "11.182382"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022061> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010198> <http://knowdive.disi.unitn.it/etype#address> "LOCALITÀ MOCHENA, 5" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010198> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010198> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010198> <http://knowdive.disi.unitn.it/etype#name> "ANIMAL STORE MOLINO PONTALTI SRL" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010198> <http://knowdive.disi.unitn.it/etype#code> "PFA042101010198" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010198> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022061> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010198> <http://knowdive.disi.unitn.it/etype#latitude> "46.088711"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010308> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010308> <http://knowdive.disi.unitn.it/etype#longitude> "10.872680"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010308> <http://knowdive.disi.unitn.it/etype#code> "PFA042101010308" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010308> <http://knowdive.disi.unitn.it/etype#latitude> "45.910875"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010308> <http://knowdive.disi.unitn.it/etype#name> "GRANDI MAGAZZINI REGINA" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010308> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022006> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010308> <http://knowdive.disi.unitn.it/etype#address> "VIA S. CATERINA, 78" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010308> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010690> <http://knowdive.disi.unitn.it/etype#latitude> "46.376587"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022118> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010690> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022118> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010690> <http://knowdive.disi.unitn.it/etype#longitude> "11.661125"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010690> <http://knowdive.disi.unitn.it/etype#name> "PARAFARMACIA FESTA DEL DOTT. CANDEAGO ALESSANDRO S.A.S" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010690> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010690> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010690> <http://knowdive.disi.unitn.it/etype#code> "PFA042101010690" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101010690> <http://knowdive.disi.unitn.it/etype#address> "PIAZZALE PIAZ DE RAMON, 54" .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011443> <http://knowdive.disi.unitn.it/etype#code> "PFA042101011443" .
+<http://knowdive.disi.unitn.it/thf/municipality/022006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011443> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011443> <http://knowdive.disi.unitn.it/etype#longitude> "10.8770976"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011443> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011443> <http://knowdive.disi.unitn.it/etype#latitude> "45.9140202"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011443> <http://knowdive.disi.unitn.it/etype#name> "CORNER PARAFARMACIA C/O GRANDI MAGAZZINI REGINA" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011443> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022006> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011443> <http://knowdive.disi.unitn.it/etype#address> "VIA SANTA CATERINA, 78" .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://knowdive.disi.unitn.it/etype#latitude> "45.8828899"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://knowdive.disi.unitn.it/etype#name> "PARAFARMACIA RIVA DEL GARDA" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://knowdive.disi.unitn.it/etype#address> "VIA PADOVA, 5" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://knowdive.disi.unitn.it/etype#longitude> "10.8546121"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022153> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022153> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011453> <http://knowdive.disi.unitn.it/etype#code> "PFA042101011453" .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#longitude> "11.11685"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#address> "VIA GIUSEPPE CANESTRINI, 25" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#latitude> "46.06804"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#name> "PARAFARMACIA DR. ROBERTO GIUS" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011463> <http://knowdive.disi.unitn.it/etype#code> "PFA042101011463" .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#name> "CONAD" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022161> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#longitude> "11.0390078"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#address> "CORSO ROSMINI, 31" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#code> "PFA042101011470" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/municipality/022161> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011470> <http://knowdive.disi.unitn.it/etype#latitude> "45.8909429"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022050> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#latitude> "46.0747793"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#code> "PFA042101011481" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#longitude> "11.1217486"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#address> "PIAZZA SCOPOLI, 5" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011481> <http://knowdive.disi.unitn.it/etype#name> "PARAFARMACIA LAGORAI DI VALERIA MANGIAFICO" .
+<http://knowdive.disi.unitn.it/thf/municipality/022050> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/municipality/022118> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022118> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#code> "PFA042101011575" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#name> "PARAFARMACIA LA PERLA DI RIGONI LUCA" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#longitude> "11.1217486"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#latitude> "46.0747793"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011575> <http://knowdive.disi.unitn.it/etype#address> "PIAZZA SOTEGRAVA, 15" .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011625> <http://knowdive.disi.unitn.it/etype#code> "PFA042101011625" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011625> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022022> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011625> <http://knowdive.disi.unitn.it/etype#name> "PARAFARMACIA IL FARMACISTA DEL CENTRO" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011625> <http://knowdive.disi.unitn.it/etype#latitude> "46.05285"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011625> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011625> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011625> <http://knowdive.disi.unitn.it/etype#address> "CORSO VICENZA, 47" .
+<http://knowdive.disi.unitn.it/thf/municipality/022022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011625> <http://knowdive.disi.unitn.it/etype#longitude> "11.49125"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011706> <http://knowdive.disi.unitn.it/etype#latitude> "46.1520044"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011706> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011706> <http://knowdive.disi.unitn.it/etype#name> "PARAFARMACIA CAMPAGNOLA" .
+<http://knowdive.disi.unitn.it/thf/municipality/022117> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011706> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011706> <http://knowdive.disi.unitn.it/etype#address> "VIA TRENTO, 65/A" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011706> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022117> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011706> <http://knowdive.disi.unitn.it/etype#code> "PFA042101011706" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101011706> <http://knowdive.disi.unitn.it/etype#longitude> "11.0987156"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#code> "PFA042101012096" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#name> "COLORVISION OUTLET SRL" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#latitude> "46.085055"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#address> "VIA DEI SOLTERI, 4/3" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012096> <http://knowdive.disi.unitn.it/etype#longitude> "11.122887"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#code> "PFA042101012158" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#latitude> "46.0747793"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#address> "VIA SS. TRINITA', 12" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#name> "FARMASI'" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012158> <http://knowdive.disi.unitn.it/etype#longitude> "11.1217486"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/municipality/022245> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012403> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022245> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012403> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012403> <http://knowdive.disi.unitn.it/etype#name> "PARAFARMACIA SAN MARTINO" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012403> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012403> <http://knowdive.disi.unitn.it/etype#address> "VIA PASSO ROLLE, 108" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012403> <http://knowdive.disi.unitn.it/etype#code> "PFA042101012403" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012403> <http://knowdive.disi.unitn.it/etype#longitude> "11.79999"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012403> <http://knowdive.disi.unitn.it/etype#latitude> "46.26158"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012650> <http://knowdive.disi.unitn.it/etype#code> "PFA042101012650" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012650> <http://knowdive.disi.unitn.it/etype#address> "VIA G. GALILEI, 31" .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012650> <http://knowdive.disi.unitn.it/etype#longitude> "11.092278599999986"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012650> <http://knowdive.disi.unitn.it/etype#latitude> "46.1363523"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012650> <http://knowdive.disi.unitn.it/etype#name> "PARAFARMACIA GALILEI" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012650> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012650> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012650> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012836> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022117> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012836> <http://knowdive.disi.unitn.it/etype#code> "PFA042101012836" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012836> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012836> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/municipality/022117> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012836> <http://knowdive.disi.unitn.it/etype#latitude> "46.208961433417734"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012836> <http://knowdive.disi.unitn.it/etype#name> "FARMAFREE MEZZOLOMBARDO" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012836> <http://knowdive.disi.unitn.it/etype#address> "VIA GUIDO FIORINI, 10" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101012836> <http://knowdive.disi.unitn.it/etype#longitude> "11.101486086845398"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022205> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://knowdive.disi.unitn.it/etype#latitude> "46.0887749"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://knowdive.disi.unitn.it/etype#address> "VIA GUETTI, 38" .
+<http://knowdive.disi.unitn.it/thf/municipality/022205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://knowdive.disi.unitn.it/etype#name> "PARAFARMACIA VETERINARIATRIDENTINA" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://knowdive.disi.unitn.it/etype#code> "PFA042101013008" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://knowdive.disi.unitn.it/etype#longitude> "11.108602399999995"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013008> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013134> <http://knowdive.disi.unitn.it/etype#name> "PARAFARMACIA BENESSERE" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013134> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013134> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022139> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013134> <http://knowdive.disi.unitn.it/etype#code> "PFA042101013134" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013134> <http://knowdive.disi.unitn.it/etype#latitude> "46.0674676"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/municipality/022139> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013134> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013134> <http://knowdive.disi.unitn.it/etype#address> "VIA TAMARISI, 2" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013134> <http://knowdive.disi.unitn.it/etype#longitude> "11.223397900000009"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013225> <http://knowdive.disi.unitn.it/etype#code> "PFA042101013225" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013225> <http://knowdive.disi.unitn.it/etype#withinWalkingRange> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013225> <http://knowdive.disi.unitn.it/etype#longitude> "11.461171289291883"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013225> <http://knowdive.disi.unitn.it/etype#latitude> "46.291186956566094"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013225> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Parapharmacy> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013225> <http://knowdive.disi.unitn.it/etype#name> "PARAFARMACIA LA PERLA DI RIGONI LUCA" .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013225> <http://knowdive.disi.unitn.it/etype#locatedIn> <http://knowdive.disi.unitn.it/thf/municipality/022050> .
+<http://knowdive.disi.unitn.it/thf/parapharmacy/PFA042101013225> <http://knowdive.disi.unitn.it/etype#address> "VIA FRATELLI BRONZETTI, 11" .
+<http://knowdive.disi.unitn.it/thf/municipality/022050> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+

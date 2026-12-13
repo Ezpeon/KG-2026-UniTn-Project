@@ -1,0 +1,977 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1k9nkrapvx1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "fixed_SANSTRUT001.csv" ;
+	km-dev:modelPublicationTime "1797163690813"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"STRUTTURA\"}],[{\"columnName\":\"COD_STRUTTURA\"}],[{\"columnName\":\"INDIRIZZO\"}],[{\"columnName\":\"within_walking_range\"}],[{\"columnName\":\"LONGITUDINE_P\"}],[{\"columnName\":\"ASSISTENZA\"}],[{\"columnName\":\"TELEFONO\"}],[{\"columnName\":\"LATITUDINE_P\"}],[{\"columnName\":\"COD_COMUNE\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"STRUTTURA\"}],[{\"columnName\":\"COD_STRUTTURA\"}],[{\"columnName\":\"structure_iri\"}],[{\"columnName\":\"INDIRIZZO\"}],[{\"columnName\":\"within_walking_range\"}],[{\"columnName\":\"LONGITUDINE_P\"}],[{\"columnName\":\"municipality_iri\"}],[{\"columnName\":\"ASSISTENZA\"}],[{\"columnName\":\"TELEFONO\"}],[{\"columnName\":\"LATITUDINE_P\"}]]" ;
+	km-dev:hasModelLabel "fixed_SANSTRUT001.csv" ;
+	km-dev:hasBaseURI "http://localhost:8080/source/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"COD_STRUTTURA\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"structure_iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"return \\\"http://knowdive.disi.unitn.it/thf/healthstructure/\\\" + getValue(\\\"COD_STRUTTURA\\\")\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"COD_STRUTTURA\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"structure_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"COD_COMUNE\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"municipality_iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"return \\\"http://knowdive.disi.unitn.it/thf/municipality/\\\" + getValue(\\\"COD_COMUNE\\\")\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"COD_COMUNE\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"municipality_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"structure_iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#HealthStructure\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#HealthStructure1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#HealthStructure\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#HealthStructure1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thf:HealthStructure1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"structure_iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"structure_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"municipality_iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Municipality\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Municipality1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thf:Municipality1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"municipality_iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"municipality_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"COD_STRUTTURA\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#HealthStructure\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#HealthStructure1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#code\",
+                    \"DomainLabel\": \"thf:HealthStructure1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"COD_STRUTTURA\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"COD_STRUTTURA\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"LATITUDINE_P\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#HealthStructure\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#HealthStructure1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#latitude\",
+                    \"DomainLabel\": \"thf:HealthStructure1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"LATITUDINE_P\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"LATITUDINE_P\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"STRUTTURA\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#HealthStructure\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#HealthStructure1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#name\",
+                    \"DomainLabel\": \"thf:HealthStructure1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"STRUTTURA\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"STRUTTURA\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"INDIRIZZO\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#HealthStructure\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#HealthStructure1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#address\",
+                    \"DomainLabel\": \"thf:HealthStructure1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"INDIRIZZO\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"INDIRIZZO\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"TELEFONO\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#HealthStructure\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#HealthStructure1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#phone\",
+                    \"DomainLabel\": \"thf:HealthStructure1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"TELEFONO\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"TELEFONO\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"ASSISTENZA\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#HealthStructure\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#HealthStructure1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#careType\",
+                    \"DomainLabel\": \"thf:HealthStructure1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"ASSISTENZA\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"ASSISTENZA\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"LONGITUDINE_P\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#HealthStructure\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#HealthStructure1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#longitude\",
+                    \"DomainLabel\": \"thf:HealthStructure1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"LONGITUDINE_P\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"LONGITUDINE_P\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"within_walking_range\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#HealthStructure\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#HealthStructure1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#withinWalkingRange\",
+                    \"DomainLabel\": \"thf:HealthStructure1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:boolean\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"within_walking_range\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"within_walking_range\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#locatedIn\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#HealthStructure1\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#HealthStructure\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_380717eb-3b08-4dfa-bcc8-07f8a40a8268 a rr:TriplesMap .
+
+_:node1k9nkrapvx1 km-dev:hasTriplesMap km-dev:TriplesMap_380717eb-3b08-4dfa-bcc8-07f8a40a8268 .
+
+km-dev:TriplesMap_380717eb-3b08-4dfa-bcc8-07f8a40a8268 km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx2 rr:tableName "fixed_SANSTRUT001.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasLogicalTable _:node1k9nkrapvx2 .
+
+km-dev:TriplesMap_380717eb-3b08-4dfa-bcc8-07f8a40a8268 rr:logicalTable _:node1k9nkrapvx2 ;
+	rr:subjectMap _:node1k9nkrapvx3 .
+
+_:node1k9nkrapvx1 km-dev:hasSubjectMap _:node1k9nkrapvx3 .
+
+_:node1k9nkrapvx3 km-dev:isPartOfMapping _:node1k9nkrapvx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#HealthStructure1" ;
+	rr:class <http://knowdive.disi.unitn.it/etype#HealthStructure> ;
+	rr:template "http://knowdive.disi.unitn.it/thf/healthstructure/{COD_STRUTTURA}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_8b9b290f-2d65-43f2-81fd-32c49573894f rr:predicate <http://knowdive.disi.unitn.it/etype#locatedIn> .
+
+km-dev:RefObjectMap_6bbd340f-946f-4105-b81f-34f783a6606f a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_2a83f8d5-89b2-41a0-925a-151da71c9784 ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasObjectMap km-dev:RefObjectMap_6bbd340f-946f-4105-b81f-34f783a6606f .
+
+km-dev:PredicateObjectMap_8b9b290f-2d65-43f2-81fd-32c49573894f rr:objectMap km-dev:RefObjectMap_6bbd340f-946f-4105-b81f-34f783a6606f .
+
+km-dev:TriplesMap_380717eb-3b08-4dfa-bcc8-07f8a40a8268 rr:predicateObjectMap km-dev:PredicateObjectMap_8b9b290f-2d65-43f2-81fd-32c49573894f .
+
+km-dev:PredicateObjectMap_8b9b290f-2d65-43f2-81fd-32c49573894f a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_8b9b290f-2d65-43f2-81fd-32c49573894f .
+
+km-dev:PredicateObjectMap_95119c3e-52c6-4ad6-a899-64b38089d523 rr:predicate <http://knowdive.disi.unitn.it/etype#name> .
+
+_:node1k9nkrapvx4 rr:column "STRUTTURA" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasObjectMap _:node1k9nkrapvx4 .
+
+km-dev:PredicateObjectMap_95119c3e-52c6-4ad6-a899-64b38089d523 rr:objectMap _:node1k9nkrapvx4 .
+
+km-dev:TriplesMap_380717eb-3b08-4dfa-bcc8-07f8a40a8268 rr:predicateObjectMap km-dev:PredicateObjectMap_95119c3e-52c6-4ad6-a899-64b38089d523 .
+
+km-dev:PredicateObjectMap_95119c3e-52c6-4ad6-a899-64b38089d523 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_95119c3e-52c6-4ad6-a899-64b38089d523 .
+
+km-dev:PredicateObjectMap_be796569-c875-4f44-84da-dc5271a153c1 rr:predicate <http://knowdive.disi.unitn.it/etype#code> .
+
+_:node1k9nkrapvx5 rr:column "COD_STRUTTURA" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasObjectMap _:node1k9nkrapvx5 .
+
+km-dev:PredicateObjectMap_be796569-c875-4f44-84da-dc5271a153c1 rr:objectMap _:node1k9nkrapvx5 .
+
+km-dev:TriplesMap_380717eb-3b08-4dfa-bcc8-07f8a40a8268 rr:predicateObjectMap km-dev:PredicateObjectMap_be796569-c875-4f44-84da-dc5271a153c1 .
+
+km-dev:PredicateObjectMap_be796569-c875-4f44-84da-dc5271a153c1 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_be796569-c875-4f44-84da-dc5271a153c1 .
+
+km-dev:PredicateObjectMap_8bf53775-cdbc-4344-b61e-da9e8991887d rr:predicate <http://knowdive.disi.unitn.it/etype#address> .
+
+_:node1k9nkrapvx6 rr:column "INDIRIZZO" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasObjectMap _:node1k9nkrapvx6 .
+
+km-dev:PredicateObjectMap_8bf53775-cdbc-4344-b61e-da9e8991887d rr:objectMap _:node1k9nkrapvx6 .
+
+km-dev:TriplesMap_380717eb-3b08-4dfa-bcc8-07f8a40a8268 rr:predicateObjectMap km-dev:PredicateObjectMap_8bf53775-cdbc-4344-b61e-da9e8991887d .
+
+km-dev:PredicateObjectMap_8bf53775-cdbc-4344-b61e-da9e8991887d a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_8bf53775-cdbc-4344-b61e-da9e8991887d .
+
+km-dev:PredicateObjectMap_0644ab5a-7451-401e-8815-2289d34cc0cc rr:predicate <http://knowdive.disi.unitn.it/etype#withinWalkingRange> .
+
+_:node1k9nkrapvx7 rr:column "within_walking_range" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#boolean" ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasObjectMap _:node1k9nkrapvx7 .
+
+km-dev:PredicateObjectMap_0644ab5a-7451-401e-8815-2289d34cc0cc rr:objectMap _:node1k9nkrapvx7 .
+
+km-dev:TriplesMap_380717eb-3b08-4dfa-bcc8-07f8a40a8268 rr:predicateObjectMap km-dev:PredicateObjectMap_0644ab5a-7451-401e-8815-2289d34cc0cc .
+
+km-dev:PredicateObjectMap_0644ab5a-7451-401e-8815-2289d34cc0cc a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_0644ab5a-7451-401e-8815-2289d34cc0cc .
+
+km-dev:PredicateObjectMap_206e88f0-93f3-4ce1-8b8a-4bed51f1a343 rr:predicate <http://knowdive.disi.unitn.it/etype#longitude> .
+
+_:node1k9nkrapvx8 rr:column "LONGITUDINE_P" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasObjectMap _:node1k9nkrapvx8 .
+
+km-dev:PredicateObjectMap_206e88f0-93f3-4ce1-8b8a-4bed51f1a343 rr:objectMap _:node1k9nkrapvx8 .
+
+km-dev:TriplesMap_380717eb-3b08-4dfa-bcc8-07f8a40a8268 rr:predicateObjectMap km-dev:PredicateObjectMap_206e88f0-93f3-4ce1-8b8a-4bed51f1a343 .
+
+km-dev:PredicateObjectMap_206e88f0-93f3-4ce1-8b8a-4bed51f1a343 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_206e88f0-93f3-4ce1-8b8a-4bed51f1a343 .
+
+km-dev:PredicateObjectMap_7d7d057f-64ca-4c99-a3a8-af843887f05a rr:predicate <http://knowdive.disi.unitn.it/etype#careType> .
+
+_:node1k9nkrapvx9 rr:column "ASSISTENZA" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasObjectMap _:node1k9nkrapvx9 .
+
+km-dev:PredicateObjectMap_7d7d057f-64ca-4c99-a3a8-af843887f05a rr:objectMap _:node1k9nkrapvx9 .
+
+km-dev:TriplesMap_380717eb-3b08-4dfa-bcc8-07f8a40a8268 rr:predicateObjectMap km-dev:PredicateObjectMap_7d7d057f-64ca-4c99-a3a8-af843887f05a .
+
+km-dev:PredicateObjectMap_7d7d057f-64ca-4c99-a3a8-af843887f05a a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_7d7d057f-64ca-4c99-a3a8-af843887f05a .
+
+km-dev:PredicateObjectMap_a714538d-d7db-4aa1-a573-ebf44d78be7a rr:predicate <http://knowdive.disi.unitn.it/etype#phone> .
+
+_:node1k9nkrapvx10 rr:column "TELEFONO" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasObjectMap _:node1k9nkrapvx10 .
+
+km-dev:PredicateObjectMap_a714538d-d7db-4aa1-a573-ebf44d78be7a rr:objectMap _:node1k9nkrapvx10 .
+
+km-dev:TriplesMap_380717eb-3b08-4dfa-bcc8-07f8a40a8268 rr:predicateObjectMap km-dev:PredicateObjectMap_a714538d-d7db-4aa1-a573-ebf44d78be7a .
+
+km-dev:PredicateObjectMap_a714538d-d7db-4aa1-a573-ebf44d78be7a a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_a714538d-d7db-4aa1-a573-ebf44d78be7a .
+
+km-dev:PredicateObjectMap_1062c3d4-d5bb-4a60-b68c-7d749f87433a rr:predicate <http://knowdive.disi.unitn.it/etype#latitude> .
+
+_:node1k9nkrapvx11 rr:column "LATITUDINE_P" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasObjectMap _:node1k9nkrapvx11 .
+
+km-dev:PredicateObjectMap_1062c3d4-d5bb-4a60-b68c-7d749f87433a rr:objectMap _:node1k9nkrapvx11 .
+
+km-dev:TriplesMap_380717eb-3b08-4dfa-bcc8-07f8a40a8268 rr:predicateObjectMap km-dev:PredicateObjectMap_1062c3d4-d5bb-4a60-b68c-7d749f87433a .
+
+km-dev:PredicateObjectMap_1062c3d4-d5bb-4a60-b68c-7d749f87433a a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_1062c3d4-d5bb-4a60-b68c-7d749f87433a .
+
+km-dev:TriplesMap_2a83f8d5-89b2-41a0-925a-151da71c9784 a rr:TriplesMap .
+
+_:node1k9nkrapvx1 km-dev:hasTriplesMap km-dev:TriplesMap_2a83f8d5-89b2-41a0-925a-151da71c9784 .
+
+km-dev:TriplesMap_2a83f8d5-89b2-41a0-925a-151da71c9784 km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx12 rr:tableName "fixed_SANSTRUT001.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9nkrapvx1 .
+
+_:node1k9nkrapvx1 km-dev:hasLogicalTable _:node1k9nkrapvx12 .
+
+km-dev:TriplesMap_2a83f8d5-89b2-41a0-925a-151da71c9784 rr:logicalTable _:node1k9nkrapvx12 ;
+	rr:subjectMap _:node1k9nkrapvx13 .
+
+_:node1k9nkrapvx1 km-dev:hasSubjectMap _:node1k9nkrapvx13 .
+
+_:node1k9nkrapvx13 km-dev:isPartOfMapping _:node1k9nkrapvx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Municipality1" ;
+	rr:class <http://knowdive.disi.unitn.it/etype#Municipality> ;
+	rr:template "http://knowdive.disi.unitn.it/thf/municipality/{COD_COMUNE}" .
